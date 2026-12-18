@@ -1,0 +1,1386 @@
+[
+ {
+  "value": "ABX",
+  "label": "Abbey Wood"
+ },
+ {
+  "value": "ABW",
+  "label": "Abbey Wood (London)"
+ },
+ {
+  "value": "ACC",
+  "label": "Acton Central"
+ },
+ {
+  "value": "AML",
+  "label": "Acton Main Line"
+ },
+ {
+  "value": "AYP",
+  "label": "Albany Park"
+ },
+ {
+  "value": "AAP",
+  "label": "Alexandra Palace"
+ },
+ {
+  "value": "ANZ",
+  "label": "Anerley"
+ },
+ {
+  "value": "BAL",
+  "label": "Balham"
+ },
+ {
+  "value": "BKG",
+  "label": "Barking"
+ },
+ {
+  "value": "BGV",
+  "label": "Barking Riverside"
+ },
+ {
+  "value": "BNH",
+  "label": "Barnehurst"
+ },
+ {
+  "value": "BNS",
+  "label": "Barnes"
+ },
+ {
+  "value": "BNI",
+  "label": "Barnes Bridge"
+ },
+ {
+  "value": "BAK",
+  "label": "Battersea Park"
+ },
+ {
+  "value": "BEC",
+  "label": "Beckenham Hill"
+ },
+ {
+  "value": "BKJ",
+  "label": "Beckenham Junction"
+ },
+ {
+  "value": "BGM",
+  "label": "Bellingham"
+ },
+ {
+  "value": "BLM",
+  "label": "Belmont"
+ },
+ {
+  "value": "BVD",
+  "label": "Belvedere"
+ },
+ {
+  "value": "BRS",
+  "label": "Berrylands"
+ },
+ {
+  "value": "BET",
+  "label": "Bethnal Green"
+ },
+ {
+  "value": "BXY",
+  "label": "Bexley"
+ },
+ {
+  "value": "BXH",
+  "label": "Bexleyheath"
+ },
+ {
+  "value": "BKL",
+  "label": "Bickley"
+ },
+ {
+  "value": "BIK",
+  "label": "Birkbeck"
+ },
+ {
+  "value": "BKH",
+  "label": "Blackheath"
+ },
+ {
+  "value": "BHO",
+  "label": "Blackhorse Road"
+ },
+ {
+  "value": "BDS",
+  "label": "Bond Street"
+ },
+ {
+  "value": "BOP",
+  "label": "Bowes Park"
+ },
+ {
+  "value": "BCZ",
+  "label": "Brent Cross West"
+ },
+ {
+  "value": "BFD",
+  "label": "Brentford"
+ },
+ {
+  "value": "BMD",
+  "label": "Brimsdown"
+ },
+ {
+  "value": "BRX",
+  "label": "Brixton"
+ },
+ {
+  "value": "BCY",
+  "label": "Brockley"
+ },
+ {
+  "value": "BMN",
+  "label": "Bromley North"
+ },
+ {
+  "value": "BMS",
+  "label": "Bromley South"
+ },
+ {
+  "value": "BSY",
+  "label": "Brondesbury"
+ },
+ {
+  "value": "BSP",
+  "label": "Brondesbury Park"
+ },
+ {
+  "value": "BCV",
+  "label": "Bruce Grove"
+ },
+ {
+  "value": "BHK",
+  "label": "Bush Hill Park"
+ },
+ {
+  "value": "CIR",
+  "label": "Caledonian Road & Barnsbury"
+ },
+ {
+  "value": "CBH",
+  "label": "Cambridge Heath (London)"
+ },
+ {
+  "value": "CMD",
+  "label": "Camden Road"
+ },
+ {
+  "value": "ZCW",
+  "label": "Canada Water"
+ },
+ {
+  "value": "CWX",
+  "label": "Canary Wharf"
+ },
+ {
+  "value": "CNN",
+  "label": "Canonbury"
+ },
+ {
+  "value": "CSH",
+  "label": "Carshalton"
+ },
+ {
+  "value": "CSB",
+  "label": "Carshalton Beeches"
+ },
+ {
+  "value": "CBP",
+  "label": "Castle Bar Park"
+ },
+ {
+  "value": "CTF",
+  "label": "Catford"
+ },
+ {
+  "value": "CFB",
+  "label": "Catford Bridge"
+ },
+ {
+  "value": "CTH",
+  "label": "Chadwell Heath"
+ },
+ {
+  "value": "CTN",
+  "label": "Charlton"
+ },
+ {
+  "value": "CHE",
+  "label": "Cheam"
+ },
+ {
+  "value": "CLD",
+  "label": "Chelsfield"
+ },
+ {
+  "value": "CSN",
+  "label": "Chessington North"
+ },
+ {
+  "value": "CSS",
+  "label": "Chessington South"
+ },
+ {
+  "value": "CHI",
+  "label": "Chingford"
+ },
+ {
+  "value": "CIT",
+  "label": "Chislehurst"
+ },
+ {
+  "value": "CHK",
+  "label": "Chiswick"
+ },
+ {
+  "value": "CTK",
+  "label": "City Thameslink"
+ },
+ {
+  "value": "CLP",
+  "label": "Clapham High Street"
+ },
+ {
+  "value": "CLJ",
+  "label": "Clapham Junction"
+ },
+ {
+  "value": "CPT",
+  "label": "Clapton"
+ },
+ {
+  "value": "CLK",
+  "label": "Clock House"
+ },
+ {
+  "value": "CDS",
+  "label": "Coulsdon South"
+ },
+ {
+  "value": "CDN",
+  "label": "Coulsdon Town"
+ },
+ {
+  "value": "CRY",
+  "label": "Crayford"
+ },
+ {
+  "value": "CWH",
+  "label": "Crews Hill"
+ },
+ {
+  "value": "CRI",
+  "label": "Cricklewood"
+ },
+ {
+  "value": "CFT",
+  "label": "Crofton Park"
+ },
+ {
+  "value": "CRH",
+  "label": "Crouch Hill"
+ },
+ {
+  "value": "CYP",
+  "label": "Crystal Palace"
+ },
+ {
+  "value": "CUS",
+  "label": "Custom House"
+ },
+ {
+  "value": "DDK",
+  "label": "Dagenham Dock"
+ },
+ {
+  "value": "DLJ",
+  "label": "Dalston Junction"
+ },
+ {
+  "value": "DLK",
+  "label": "Dalston Kingsland"
+ },
+ {
+  "value": "DMK",
+  "label": "Denmark Hill"
+ },
+ {
+  "value": "DEP",
+  "label": "Deptford"
+ },
+ {
+  "value": "DRG",
+  "label": "Drayton Green"
+ },
+ {
+  "value": "DYP",
+  "label": "Drayton Park"
+ },
+ {
+  "value": "EAL",
+  "label": "Ealing Broadway"
+ },
+ {
+  "value": "EAD",
+  "label": "Earlsfield"
+ },
+ {
+  "value": "ECR",
+  "label": "East Croydon"
+ },
+ {
+  "value": "EDW",
+  "label": "East Dulwich"
+ },
+ {
+  "value": "EDN",
+  "label": "Eden Park"
+ },
+ {
+  "value": "EDR",
+  "label": "Edmonton Green"
+ },
+ {
+  "value": "EPH",
+  "label": "Elephant & Castle"
+ },
+ {
+  "value": "ELE",
+  "label": "Elmers End"
+ },
+ {
+  "value": "ESD",
+  "label": "Elmstead Woods"
+ },
+ {
+  "value": "ELW",
+  "label": "Eltham"
+ },
+ {
+  "value": "EMP",
+  "label": "Emerson Park"
+ },
+ {
+  "value": "ENC",
+  "label": "Enfield Chase"
+ },
+ {
+  "value": "ENL",
+  "label": "Enfield Lock"
+ },
+ {
+  "value": "ENF",
+  "label": "Enfield Town"
+ },
+ {
+  "value": "ERH",
+  "label": "Erith"
+ },
+ {
+  "value": "EXR",
+  "label": "Essex Road"
+ },
+ {
+  "value": "FCN",
+  "label": "Falconwood"
+ },
+ {
+  "value": "FDX",
+  "label": "Farringdon"
+ },
+ {
+  "value": "ZFD",
+  "label": "Farringdon (London)"
+ },
+ {
+  "value": "FEL",
+  "label": "Feltham"
+ },
+ {
+  "value": "FNY",
+  "label": "Finchley Road & Frognal"
+ },
+ {
+  "value": "FPK",
+  "label": "Finsbury Park"
+ },
+ {
+  "value": "FOG",
+  "label": "Forest Gate"
+ },
+ {
+  "value": "FOH",
+  "label": "Forest Hill"
+ },
+ {
+  "value": "FLW",
+  "label": "Fulwell"
+ },
+ {
+  "value": "GDP",
+  "label": "Gidea Park"
+ },
+ {
+  "value": "GIP",
+  "label": "Gipsy Hill"
+ },
+ {
+  "value": "GMY",
+  "label": "Goodmayes"
+ },
+ {
+  "value": "GDH",
+  "label": "Gordon Hill"
+ },
+ {
+  "value": "GPO",
+  "label": "Gospel Oak"
+ },
+ {
+  "value": "GPK",
+  "label": "Grange Park"
+ },
+ {
+  "value": "GFD",
+  "label": "Greenford"
+ },
+ {
+  "value": "GNW",
+  "label": "Greenwich"
+ },
+ {
+  "value": "GRP",
+  "label": "Grove Park"
+ },
+ {
+  "value": "GUN",
+  "label": "Gunnersbury"
+ },
+ {
+  "value": "HCB",
+  "label": "Hackbridge"
+ },
+ {
+  "value": "HKC",
+  "label": "Hackney Central"
+ },
+ {
+  "value": "HAC",
+  "label": "Hackney Downs"
+ },
+ {
+  "value": "HKW",
+  "label": "Hackney Wick"
+ },
+ {
+  "value": "HDW",
+  "label": "Hadley Wood"
+ },
+ {
+  "value": "HGG",
+  "label": "Haggerston"
+ },
+ {
+  "value": "HDH",
+  "label": "Hampstead Heath"
+ },
+ {
+  "value": "HMP",
+  "label": "Hampton (London)"
+ },
+ {
+  "value": "HMW",
+  "label": "Hampton Wick"
+ },
+ {
+  "value": "HAN",
+  "label": "Hanwell"
+ },
+ {
+  "value": "HDN",
+  "label": "Harlesden"
+ },
+ {
+  "value": "HRO",
+  "label": "Harold Wood"
+ },
+ {
+  "value": "HGY",
+  "label": "Harringay"
+ },
+ {
+  "value": "HRY",
+  "label": "Harringay Green Lanes"
+ },
+ {
+  "value": "HRW",
+  "label": "Harrow & Wealdstone"
+ },
+ {
+  "value": "HOH",
+  "label": "Harrow-on-the-Hill"
+ },
+ {
+  "value": "HTE",
+  "label": "Hatch End"
+ },
+ {
+  "value": "HYR",
+  "label": "Haydons Road"
+ },
+ {
+  "value": "HAY",
+  "label": "Hayes & Harlington"
+ },
+ {
+  "value": "HYS",
+  "label": "Hayes (Kent)"
+ },
+ {
+  "value": "HDL",
+  "label": "Headstone Lane"
+ },
+ {
+  "value": "HAF",
+  "label": "Heathrow Terminal 4"
+ },
+ {
+  "value": "HWV",
+  "label": "Heathrow Terminal 5"
+ },
+ {
+  "value": "HXX",
+  "label": "Heathrow Terminals 1-3"
+ },
+ {
+  "value": "HEN",
+  "label": "Hendon"
+ },
+ {
+  "value": "HNH",
+  "label": "Herne Hill"
+ },
+ {
+  "value": "HIP",
+  "label": "Highams Park"
+ },
+ {
+  "value": "HHY",
+  "label": "Highbury & Islington (HHY)"
+ },
+ {
+  "value": "HII",
+  "label": "Highbury & Islington (HII)"
+ },
+ {
+  "value": "HGR",
+  "label": "Hither Green"
+ },
+ {
+  "value": "HMN",
+  "label": "Homerton"
+ },
+ {
+  "value": "HPA",
+  "label": "Honor Oak Park"
+ },
+ {
+  "value": "HRN",
+  "label": "Hornsey"
+ },
+ {
+  "value": "HOU",
+  "label": "Hounslow"
+ },
+ {
+  "value": "HOX",
+  "label": "Hoxton"
+ },
+ {
+  "value": "IFD",
+  "label": "Ilford"
+ },
+ {
+  "value": "IMW",
+  "label": "Imperial Wharf"
+ },
+ {
+  "value": "ISL",
+  "label": "Isleworth"
+ },
+ {
+  "value": "KLY",
+  "label": "Kenley"
+ },
+ {
+  "value": "KNL",
+  "label": "Kensal Green"
+ },
+ {
+  "value": "KNR",
+  "label": "Kensal Rise"
+ },
+ {
+  "value": "KPA",
+  "label": "Kensington (Olympia)"
+ },
+ {
+  "value": "KTH",
+  "label": "Kent House"
+ },
+ {
+  "value": "KTN",
+  "label": "Kentish Town"
+ },
+ {
+  "value": "KTW",
+  "label": "Kentish Town West"
+ },
+ {
+  "value": "KNT",
+  "label": "Kenton"
+ },
+ {
+  "value": "KWB",
+  "label": "Kew Bridge"
+ },
+ {
+  "value": "KWG",
+  "label": "Kew Gardens"
+ },
+ {
+  "value": "KDB",
+  "label": "Kidbrooke"
+ },
+ {
+  "value": "KBN",
+  "label": "Kilburn High Road"
+ },
+ {
+  "value": "KNG",
+  "label": "Kingston"
+ },
+ {
+  "value": "LAD",
+  "label": "Ladywell"
+ },
+ {
+  "value": "LEB",
+  "label": "Lea Bridge"
+ },
+ {
+  "value": "LEE",
+  "label": "Lee"
+ },
+ {
+  "value": "LEW",
+  "label": "Lewisham"
+ },
+ {
+  "value": "LEM",
+  "label": "Leyton Midland Road"
+ },
+ {
+  "value": "LER",
+  "label": "Leytonstone High Road"
+ },
+ {
+  "value": "LHS",
+  "label": "Limehouse"
+ },
+ {
+  "value": "LSX",
+  "label": "Liverpool Street"
+ },
+ {
+  "value": "BFR",
+  "label": "London Blackfriars"
+ },
+ {
+  "value": "LBG",
+  "label": "London Bridge"
+ },
+ {
+  "value": "CST",
+  "label": "London Cannon Street"
+ },
+ {
+  "value": "CHX",
+  "label": "London Charing Cross"
+ },
+ {
+  "value": "EUS",
+  "label": "London Euston"
+ },
+ {
+  "value": "FST",
+  "label": "London Fenchurch Street"
+ },
+ {
+  "value": "LOF",
+  "label": "London Fields"
+ },
+ {
+  "value": "KGX",
+  "label": "London Kings Cross"
+ },
+ {
+  "value": "LST",
+  "label": "London Liverpool Street"
+ },
+ {
+  "value": "MYB",
+  "label": "London Marylebone"
+ },
+ {
+  "value": "PAD",
+  "label": "London Paddington"
+ },
+ {
+  "value": "STP",
+  "label": "London St Pancras International"
+ },
+ {
+  "value": "SPL",
+  "label": "London St Pancras International LL"
+ },
+ {
+  "value": "VIC",
+  "label": "London Victoria"
+ },
+ {
+  "value": "WAT",
+  "label": "London Waterloo"
+ },
+ {
+  "value": "WAE",
+  "label": "London Waterloo East"
+ },
+ {
+  "value": "LGJ",
+  "label": "Loughborough Junction"
+ },
+ {
+  "value": "LSY",
+  "label": "Lower Sydenham"
+ },
+ {
+  "value": "MAL",
+  "label": "Malden Manor"
+ },
+ {
+  "value": "MNP",
+  "label": "Manor Park"
+ },
+ {
+  "value": "MYL",
+  "label": "Maryland"
+ },
+ {
+  "value": "MZH",
+  "label": "Maze Hill"
+ },
+ {
+  "value": "MRW",
+  "label": "Meridian Water"
+ },
+ {
+  "value": "MIL",
+  "label": "Mill Hill Broadway"
+ },
+ {
+  "value": "MTC",
+  "label": "Mitcham Eastfields"
+ },
+ {
+  "value": "MIJ",
+  "label": "Mitcham Junction"
+ },
+ {
+  "value": "MOG",
+  "label": "Moorgate"
+ },
+ {
+  "value": "MDS",
+  "label": "Morden South"
+ },
+ {
+  "value": "MTL",
+  "label": "Mortlake"
+ },
+ {
+  "value": "MOT",
+  "label": "Motspur Park"
+ },
+ {
+  "value": "MTG",
+  "label": "Mottingham"
+ },
+ {
+  "value": "NBA",
+  "label": "New Barnet"
+ },
+ {
+  "value": "NBC",
+  "label": "New Beckenham"
+ },
+ {
+  "value": "NWX",
+  "label": "New Cross"
+ },
+ {
+  "value": "NXG",
+  "label": "New Cross Gate"
+ },
+ {
+  "value": "NEH",
+  "label": "New Eltham"
+ },
+ {
+  "value": "NEM",
+  "label": "New Malden"
+ },
+ {
+  "value": "NSG",
+  "label": "New Southgate"
+ },
+ {
+  "value": "NBT",
+  "label": "Norbiton"
+ },
+ {
+  "value": "NRB",
+  "label": "Norbury"
+ },
+ {
+  "value": "NDL",
+  "label": "North Dulwich"
+ },
+ {
+  "value": "NSH",
+  "label": "North Sheen"
+ },
+ {
+  "value": "NWB",
+  "label": "North Wembley"
+ },
+ {
+  "value": "NLT",
+  "label": "Northolt Park"
+ },
+ {
+  "value": "NUM",
+  "label": "Northumberland Park"
+ },
+ {
+  "value": "NWD",
+  "label": "Norwood Junction"
+ },
+ {
+  "value": "NHD",
+  "label": "Nunhead"
+ },
+ {
+  "value": "OKL",
+  "label": "Oakleigh Park"
+ },
+ {
+  "value": "OLD",
+  "label": "Old Street"
+ },
+ {
+  "value": "ORP",
+  "label": "Orpington"
+ },
+ {
+  "value": "PDX",
+  "label": "Paddington"
+ },
+ {
+  "value": "PAL",
+  "label": "Palmers Green"
+ },
+ {
+  "value": "PMR",
+  "label": "Peckham Rye"
+ },
+ {
+  "value": "PNE",
+  "label": "Penge East"
+ },
+ {
+  "value": "PNW",
+  "label": "Penge West"
+ },
+ {
+  "value": "PET",
+  "label": "Petts Wood"
+ },
+ {
+  "value": "PLU",
+  "label": "Plumstead"
+ },
+ {
+  "value": "PON",
+  "label": "Ponders End"
+ },
+ {
+  "value": "PUR",
+  "label": "Purley"
+ },
+ {
+  "value": "PUO",
+  "label": "Purley Oaks"
+ },
+ {
+  "value": "PUT",
+  "label": "Putney"
+ },
+ {
+  "value": "QPW",
+  "label": "Queens Park (London)"
+ },
+ {
+  "value": "QRP",
+  "label": "Queens Road Peckham"
+ },
+ {
+  "value": "QRB",
+  "label": "Queenstown Road (Battersea)"
+ },
+ {
+  "value": "RNM",
+  "label": "Rainham (London)"
+ },
+ {
+  "value": "RVB",
+  "label": "Ravensbourne"
+ },
+ {
+  "value": "RAY",
+  "label": "Raynes Park"
+ },
+ {
+  "value": "REC",
+  "label": "Rectory Road"
+ },
+ {
+  "value": "RHM",
+  "label": "Reedham (Surrey)"
+ },
+ {
+  "value": "RMD",
+  "label": "Richmond (London)"
+ },
+ {
+  "value": "RDD",
+  "label": "Riddlesdown"
+ },
+ {
+  "value": "RMF",
+  "label": "Romford"
+ },
+ {
+  "value": "ROE",
+  "label": "Rotherhithe"
+ },
+ {
+  "value": "SNR",
+  "label": "Sanderstead"
+ },
+ {
+  "value": "SRS",
+  "label": "Selhurst"
+ },
+ {
+  "value": "SVK",
+  "label": "Seven Kings"
+ },
+ {
+  "value": "SVS",
+  "label": "Seven Sisters"
+ },
+ {
+  "value": "SDE",
+  "label": "Shadwell"
+ },
+ {
+  "value": "SPB",
+  "label": "Shepherds Bush"
+ },
+ {
+  "value": "SDC",
+  "label": "Shoreditch High Street"
+ },
+ {
+  "value": "SRT",
+  "label": "Shortlands"
+ },
+ {
+  "value": "SID",
+  "label": "Sidcup"
+ },
+ {
+  "value": "SLV",
+  "label": "Silver Street"
+ },
+ {
+  "value": "SGR",
+  "label": "Slade Green"
+ },
+ {
+  "value": "SAT",
+  "label": "South Acton"
+ },
+ {
+  "value": "SBM",
+  "label": "South Bermondsey"
+ },
+ {
+  "value": "SCY",
+  "label": "South Croydon"
+ },
+ {
+  "value": "SGN",
+  "label": "South Greenford"
+ },
+ {
+  "value": "SOH",
+  "label": "South Hampstead"
+ },
+ {
+  "value": "SOK",
+  "label": "South Kenton"
+ },
+ {
+  "value": "SMO",
+  "label": "South Merton"
+ },
+ {
+  "value": "SRU",
+  "label": "South Ruislip"
+ },
+ {
+  "value": "STO",
+  "label": "South Tottenham"
+ },
+ {
+  "value": "STL",
+  "label": "Southall"
+ },
+ {
+  "value": "SBU",
+  "label": "Southbury"
+ },
+ {
+  "value": "SIH",
+  "label": "St Helier (London)"
+ },
+ {
+  "value": "SJS",
+  "label": "St James Street (London)"
+ },
+ {
+  "value": "SAJ",
+  "label": "St Johns (London)"
+ },
+ {
+  "value": "SMG",
+  "label": "St Margarets (London)"
+ },
+ {
+  "value": "SMY",
+  "label": "St Mary Cray"
+ },
+ {
+  "value": "SMH",
+  "label": "Stamford Hill"
+ },
+ {
+  "value": "SKW",
+  "label": "Stoke Newington"
+ },
+ {
+  "value": "SBP",
+  "label": "Stonebridge Park"
+ },
+ {
+  "value": "SRA",
+  "label": "Stratford (London)"
+ },
+ {
+  "value": "SFA",
+  "label": "Stratford International"
+ },
+ {
+  "value": "STW",
+  "label": "Strawberry Hill"
+ },
+ {
+  "value": "STE",
+  "label": "Streatham"
+ },
+ {
+  "value": "SRC",
+  "label": "Streatham Common"
+ },
+ {
+  "value": "SRH",
+  "label": "Streatham Hill"
+ },
+ {
+  "value": "SUD",
+  "label": "Sudbury & Harrow Road"
+ },
+ {
+  "value": "SDH",
+  "label": "Sudbury Hill Harrow"
+ },
+ {
+  "value": "SUP",
+  "label": "Sundridge Park"
+ },
+ {
+  "value": "SUR",
+  "label": "Surbiton"
+ },
+ {
+  "value": "SQE",
+  "label": "Surrey Quays"
+ },
+ {
+  "value": "SUO",
+  "label": "Sutton (London)"
+ },
+ {
+  "value": "SUC",
+  "label": "Sutton Common"
+ },
+ {
+  "value": "SYD",
+  "label": "Sydenham"
+ },
+ {
+  "value": "SYH",
+  "label": "Sydenham Hill"
+ },
+ {
+  "value": "SYL",
+  "label": "Syon Lane"
+ },
+ {
+  "value": "TED",
+  "label": "Teddington"
+ },
+ {
+  "value": "TTH",
+  "label": "Thornton Heath"
+ },
+ {
+  "value": "TOL",
+  "label": "Tolworth"
+ },
+ {
+  "value": "TOO",
+  "label": "Tooting"
+ },
+ {
+  "value": "TCR",
+  "label": "Tottenham Court Road"
+ },
+ {
+  "value": "TOM",
+  "label": "Tottenham Hale"
+ },
+ {
+  "value": "TUH",
+  "label": "Tulse Hill"
+ },
+ {
+  "value": "TUR",
+  "label": "Turkey Street"
+ },
+ {
+  "value": "TWI",
+  "label": "Twickenham"
+ },
+ {
+  "value": "UPM",
+  "label": "Upminster"
+ },
+ {
+  "value": "UHL",
+  "label": "Upper Holloway"
+ },
+ {
+  "value": "VXH",
+  "label": "Vauxhall"
+ },
+ {
+  "value": "WDO",
+  "label": "Waddon"
+ },
+ {
+  "value": "WLT",
+  "label": "Wallington"
+ },
+ {
+  "value": "WHC",
+  "label": "Walthamstow Central"
+ },
+ {
+  "value": "WMW",
+  "label": "Walthamstow Queens Road"
+ },
+ {
+  "value": "WSW",
+  "label": "Wandsworth Common"
+ },
+ {
+  "value": "WWR",
+  "label": "Wandsworth Road"
+ },
+ {
+  "value": "WNT",
+  "label": "Wandsworth Town"
+ },
+ {
+  "value": "WNP",
+  "label": "Wanstead Park"
+ },
+ {
+  "value": "WPE",
+  "label": "Wapping"
+ },
+ {
+  "value": "WLI",
+  "label": "Welling"
+ },
+ {
+  "value": "WMB",
+  "label": "Wembley Central"
+ },
+ {
+  "value": "WCX",
+  "label": "Wembley Stadium"
+ },
+ {
+  "value": "WBP",
+  "label": "West Brompton"
+ },
+ {
+  "value": "WCY",
+  "label": "West Croydon"
+ },
+ {
+  "value": "WDT",
+  "label": "West Drayton"
+ },
+ {
+  "value": "WDU",
+  "label": "West Dulwich"
+ },
+ {
+  "value": "WEA",
+  "label": "West Ealing"
+ },
+ {
+  "value": "WEH",
+  "label": "West Ham"
+ },
+ {
+  "value": "WHD",
+  "label": "West Hampstead"
+ },
+ {
+  "value": "WHP",
+  "label": "West Hampstead Thameslink"
+ },
+ {
+  "value": "WNW",
+  "label": "West Norwood"
+ },
+ {
+  "value": "WRU",
+  "label": "West Ruislip"
+ },
+ {
+  "value": "WSU",
+  "label": "West Sutton"
+ },
+ {
+  "value": "WWI",
+  "label": "West Wickham"
+ },
+ {
+  "value": "WCB",
+  "label": "Westcombe Park"
+ },
+ {
+  "value": "WHL",
+  "label": "White Hart Lane"
+ },
+ {
+  "value": "WHX",
+  "label": "Whitechapel (WHX)"
+ },
+ {
+  "value": "ZLW",
+  "label": "Whitechapel (ZLW)"
+ },
+ {
+  "value": "WTN",
+  "label": "Whitton"
+ },
+ {
+  "value": "WIJ",
+  "label": "Willesden Junction"
+ },
+ {
+  "value": "WIM",
+  "label": "Wimbledon"
+ },
+ {
+  "value": "WBO",
+  "label": "Wimbledon Chase"
+ },
+ {
+  "value": "WIH",
+  "label": "Winchmore Hill"
+ },
+ {
+  "value": "WST",
+  "label": "Wood Street"
+ },
+ {
+  "value": "WGR",
+  "label": "Woodgrange Park"
+ },
+ {
+  "value": "WME",
+  "label": "Woodmansterne"
+ },
+ {
+  "value": "WWC",
+  "label": "Woolwich"
+ },
+ {
+  "value": "WWA",
+  "label": "Woolwich Arsenal"
+ },
+ {
+  "value": "WWD",
+  "label": "Woolwich Dockyard"
+ },
+ {
+  "value": "WCP",
+  "label": "Worcester Park"
+ }
+]

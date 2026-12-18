@@ -1,0 +1,1470 @@
+[
+ {
+  "value": "ABD",
+  "label": "Aberdeen"
+ },
+ {
+  "value": "AUR",
+  "label": "Aberdour"
+ },
+ {
+  "value": "AAT",
+  "label": "Achanalt"
+ },
+ {
+  "value": "ACN",
+  "label": "Achnasheen"
+ },
+ {
+  "value": "ACH",
+  "label": "Achnashellach"
+ },
+ {
+  "value": "ADW",
+  "label": "Addiewell"
+ },
+ {
+  "value": "AIR",
+  "label": "Airbles"
+ },
+ {
+  "value": "ADR",
+  "label": "Airdrie"
+ },
+ {
+  "value": "AXP",
+  "label": "Alexandra Parade"
+ },
+ {
+  "value": "ALX",
+  "label": "Alexandria"
+ },
+ {
+  "value": "ALO",
+  "label": "Alloa"
+ },
+ {
+  "value": "ASS",
+  "label": "Alness"
+ },
+ {
+  "value": "ABC",
+  "label": "Altnabreac"
+ },
+ {
+  "value": "AND",
+  "label": "Anderston"
+ },
+ {
+  "value": "ANN",
+  "label": "Annan"
+ },
+ {
+  "value": "ANL",
+  "label": "Anniesland"
+ },
+ {
+  "value": "ARB",
+  "label": "Arbroath"
+ },
+ {
+  "value": "ARD",
+  "label": "Ardgay"
+ },
+ {
+  "value": "AUI",
+  "label": "Ardlui"
+ },
+ {
+  "value": "ADS",
+  "label": "Ardrossan Harbour"
+ },
+ {
+  "value": "ASB",
+  "label": "Ardrossan South Beach"
+ },
+ {
+  "value": "ADN",
+  "label": "Ardrossan Town"
+ },
+ {
+  "value": "AGS",
+  "label": "Argyle Street"
+ },
+ {
+  "value": "ARG",
+  "label": "Arisaig"
+ },
+ {
+  "value": "ARM",
+  "label": "Armadale (W Lothian)"
+ },
+ {
+  "value": "ART",
+  "label": "Arrochar & Tarbet"
+ },
+ {
+  "value": "ASF",
+  "label": "Ashfield"
+ },
+ {
+  "value": "ATT",
+  "label": "Attadale"
+ },
+ {
+  "value": "AUK",
+  "label": "Auchinleck"
+ },
+ {
+  "value": "AVM",
+  "label": "Aviemore"
+ },
+ {
+  "value": "AYR",
+  "label": "Ayr"
+ },
+ {
+  "value": "BIO",
+  "label": "Baillieston"
+ },
+ {
+  "value": "BGY",
+  "label": "Balgray"
+ },
+ {
+  "value": "BHC",
+  "label": "Balloch"
+ },
+ {
+  "value": "BSI",
+  "label": "Balmossie"
+ },
+ {
+  "value": "BNV",
+  "label": "Banavie"
+ },
+ {
+  "value": "BSS",
+  "label": "Barassie"
+ },
+ {
+  "value": "BGI",
+  "label": "Bargeddie"
+ },
+ {
+  "value": "BNL",
+  "label": "Barnhill"
+ },
+ {
+  "value": "BRR",
+  "label": "Barrhead"
+ },
+ {
+  "value": "BRL",
+  "label": "Barrhill"
+ },
+ {
+  "value": "BYL",
+  "label": "Barry Links"
+ },
+ {
+  "value": "BHG",
+  "label": "Bathgate"
+ },
+ {
+  "value": "BRN",
+  "label": "Bearsden"
+ },
+ {
+  "value": "BSL",
+  "label": "Beasdale"
+ },
+ {
+  "value": "BEL",
+  "label": "Beauly"
+ },
+ {
+  "value": "BLG",
+  "label": "Bellgrove"
+ },
+ {
+  "value": "BLH",
+  "label": "Bellshill"
+ },
+ {
+  "value": "BBG",
+  "label": "Bishopbriggs"
+ },
+ {
+  "value": "BPT",
+  "label": "Bishopton"
+ },
+ {
+  "value": "BKR",
+  "label": "Blackridge"
+ },
+ {
+  "value": "BLA",
+  "label": "Blair Atholl"
+ },
+ {
+  "value": "BAI",
+  "label": "Blairhill"
+ },
+ {
+  "value": "BLT",
+  "label": "Blantyre"
+ },
+ {
+  "value": "BGS",
+  "label": "Bogston"
+ },
+ {
+  "value": "BWG",
+  "label": "Bowling"
+ },
+ {
+  "value": "BCN",
+  "label": "Branchton"
+ },
+ {
+  "value": "BRC",
+  "label": "Breich"
+ },
+ {
+  "value": "BEA",
+  "label": "Bridge of Allan"
+ },
+ {
+  "value": "BRO",
+  "label": "Bridge of Orchy"
+ },
+ {
+  "value": "BDG",
+  "label": "Bridgeton"
+ },
+ {
+  "value": "BRA",
+  "label": "Brora"
+ },
+ {
+  "value": "BYF",
+  "label": "Broughty Ferry"
+ },
+ {
+  "value": "BSU",
+  "label": "Brunstane"
+ },
+ {
+  "value": "BUI",
+  "label": "Burnside (Strathclyde)"
+ },
+ {
+  "value": "BTS",
+  "label": "Burntisland"
+ },
+ {
+  "value": "BUS",
+  "label": "Busby"
+ },
+ {
+  "value": "CAC",
+  "label": "Caldercruix"
+ },
+ {
+  "value": "CBL",
+  "label": "Cambuslang"
+ },
+ {
+  "value": "CMO",
+  "label": "Camelon"
+ },
+ {
+  "value": "CBX",
+  "label": "Cameron Bridge"
+ },
+ {
+  "value": "CDD",
+  "label": "Cardenden"
+ },
+ {
+  "value": "CDO",
+  "label": "Cardonald"
+ },
+ {
+  "value": "CDR",
+  "label": "Cardross"
+ },
+ {
+  "value": "CRF",
+  "label": "Carfin"
+ },
+ {
+  "value": "CLU",
+  "label": "Carluke"
+ },
+ {
+  "value": "CML",
+  "label": "Carmyle"
+ },
+ {
+  "value": "CAN",
+  "label": "Carnoustie"
+ },
+ {
+  "value": "CAY",
+  "label": "Carntyne"
+ },
+ {
+  "value": "CAG",
+  "label": "Carrbridge"
+ },
+ {
+  "value": "CRS",
+  "label": "Carstairs"
+ },
+ {
+  "value": "CDY",
+  "label": "Cartsdyke"
+ },
+ {
+  "value": "CCT",
+  "label": "Cathcart"
+ },
+ {
+  "value": "CHC",
+  "label": "Charing Cross (Glasgow)"
+ },
+ {
+  "value": "CTE",
+  "label": "Chatelherault"
+ },
+ {
+  "value": "CKS",
+  "label": "Clarkston"
+ },
+ {
+  "value": "CEA",
+  "label": "Cleland"
+ },
+ {
+  "value": "CYK",
+  "label": "Clydebank"
+ },
+ {
+  "value": "CBC",
+  "label": "Coatbridge Central"
+ },
+ {
+  "value": "CBS",
+  "label": "Coatbridge Sunnyside"
+ },
+ {
+  "value": "COA",
+  "label": "Coatdyke"
+ },
+ {
+  "value": "CON",
+  "label": "Connel Ferry"
+ },
+ {
+  "value": "CBD",
+  "label": "Conon Bridge"
+ },
+ {
+  "value": "CKH",
+  "label": "Corkerhill"
+ },
+ {
+  "value": "CPA",
+  "label": "Corpach"
+ },
+ {
+  "value": "CRR",
+  "label": "Corrour"
+ },
+ {
+  "value": "COW",
+  "label": "Cowdenbeath"
+ },
+ {
+  "value": "CGD",
+  "label": "Craigendoran"
+ },
+ {
+  "value": "CNR",
+  "label": "Crianlarich"
+ },
+ {
+  "value": "CFF",
+  "label": "Croftfoot"
+ },
+ {
+  "value": "CKT",
+  "label": "Crookston"
+ },
+ {
+  "value": "COI",
+  "label": "Crosshill"
+ },
+ {
+  "value": "CMY",
+  "label": "Crossmyloof"
+ },
+ {
+  "value": "CRO",
+  "label": "Croy"
+ },
+ {
+  "value": "CUA",
+  "label": "Culrain"
+ },
+ {
+  "value": "CUB",
+  "label": "Cumbernauld"
+ },
+ {
+  "value": "CUP",
+  "label": "Cupar"
+ },
+ {
+  "value": "CUH",
+  "label": "Curriehill"
+ },
+ {
+  "value": "DAG",
+  "label": "Dalgety Bay"
+ },
+ {
+  "value": "DAL",
+  "label": "Dalmally"
+ },
+ {
+  "value": "DAK",
+  "label": "Dalmarnock"
+ },
+ {
+  "value": "DAM",
+  "label": "Dalmeny"
+ },
+ {
+  "value": "DMR",
+  "label": "Dalmuir"
+ },
+ {
+  "value": "DLR",
+  "label": "Dalreoch"
+ },
+ {
+  "value": "DLY",
+  "label": "Dalry"
+ },
+ {
+  "value": "DLW",
+  "label": "Dalwhinnie"
+ },
+ {
+  "value": "DIN",
+  "label": "Dingwall"
+ },
+ {
+  "value": "DRM",
+  "label": "Drem"
+ },
+ {
+  "value": "DMC",
+  "label": "Drumchapel"
+ },
+ {
+  "value": "DFR",
+  "label": "Drumfrochar"
+ },
+ {
+  "value": "DRU",
+  "label": "Drumgelloch"
+ },
+ {
+  "value": "DMY",
+  "label": "Drumry"
+ },
+ {
+  "value": "DRN",
+  "label": "Duirinish"
+ },
+ {
+  "value": "DST",
+  "label": "Duke Street"
+ },
+ {
+  "value": "DBC",
+  "label": "Dumbarton Central"
+ },
+ {
+  "value": "DBE",
+  "label": "Dumbarton East"
+ },
+ {
+  "value": "DUM",
+  "label": "Dumbreck"
+ },
+ {
+  "value": "DMF",
+  "label": "Dumfries"
+ },
+ {
+  "value": "DUN",
+  "label": "Dunbar"
+ },
+ {
+  "value": "DBL",
+  "label": "Dunblane"
+ },
+ {
+  "value": "DCG",
+  "label": "Duncraig"
+ },
+ {
+  "value": "DEE",
+  "label": "Dundee"
+ },
+ {
+  "value": "DFL",
+  "label": "Dunfermline Queen Margaret"
+ },
+ {
+  "value": "DFE",
+  "label": "Dunfermline Town"
+ },
+ {
+  "value": "DKD",
+  "label": "Dunkeld & Birnam"
+ },
+ {
+  "value": "DNL",
+  "label": "Dunlop"
+ },
+ {
+  "value": "DNO",
+  "label": "Dunrobin Castle"
+ },
+ {
+  "value": "DYC",
+  "label": "Dyce"
+ },
+ {
+  "value": "EKL",
+  "label": "East Kilbride"
+ },
+ {
+  "value": "ELT",
+  "label": "East Linton"
+ },
+ {
+  "value": "EST",
+  "label": "Easterhouse"
+ },
+ {
+  "value": "EDB",
+  "label": "Edinburgh"
+ },
+ {
+  "value": "EGY",
+  "label": "Edinburgh Gateway"
+ },
+ {
+  "value": "EDP",
+  "label": "Edinburgh Park"
+ },
+ {
+  "value": "ELG",
+  "label": "Elgin"
+ },
+ {
+  "value": "EKB",
+  "label": "Eskbank"
+ },
+ {
+  "value": "EXG",
+  "label": "Exhibition Centre (Glasgow)"
+ },
+ {
+  "value": "FRL",
+  "label": "Fairlie"
+ },
+ {
+  "value": "FKG",
+  "label": "Falkirk Grahamston"
+ },
+ {
+  "value": "FKK",
+  "label": "Falkirk High"
+ },
+ {
+  "value": "FOC",
+  "label": "Falls of Cruachan"
+ },
+ {
+  "value": "FLD",
+  "label": "Fauldhouse"
+ },
+ {
+  "value": "FRN",
+  "label": "Fearn"
+ },
+ {
+  "value": "FOR",
+  "label": "Forres"
+ },
+ {
+  "value": "FRS",
+  "label": "Forsinard"
+ },
+ {
+  "value": "FTM",
+  "label": "Fort Matilda"
+ },
+ {
+  "value": "FTW",
+  "label": "Fort William"
+ },
+ {
+  "value": "GAL",
+  "label": "Galashiels"
+ },
+ {
+  "value": "GCH",
+  "label": "Garelochhead"
+ },
+ {
+  "value": "GAR",
+  "label": "Garrowhill"
+ },
+ {
+  "value": "GRS",
+  "label": "Garscadden"
+ },
+ {
+  "value": "GRH",
+  "label": "Gartcosh"
+ },
+ {
+  "value": "GVE",
+  "label": "Garve"
+ },
+ {
+  "value": "GGJ",
+  "label": "Georgemas Junction"
+ },
+ {
+  "value": "GFN",
+  "label": "Giffnock"
+ },
+ {
+  "value": "GSC",
+  "label": "Gilshochill"
+ },
+ {
+  "value": "GIR",
+  "label": "Girvan"
+ },
+ {
+  "value": "GLC",
+  "label": "Glasgow Central"
+ },
+ {
+  "value": "GCL",
+  "label": "Glasgow Central Low Level"
+ },
+ {
+  "value": "GLQ",
+  "label": "Glasgow Queen Street"
+ },
+ {
+  "value": "GQL",
+  "label": "Glasgow Queen Street Low Level"
+ },
+ {
+  "value": "GLE",
+  "label": "Gleneagles"
+ },
+ {
+  "value": "GLF",
+  "label": "Glenfinnan"
+ },
+ {
+  "value": "GLG",
+  "label": "Glengarnock"
+ },
+ {
+  "value": "GLT",
+  "label": "Glenrothes with Thornton"
+ },
+ {
+  "value": "GOF",
+  "label": "Golf Street"
+ },
+ {
+  "value": "GOL",
+  "label": "Golspie"
+ },
+ {
+  "value": "GBG",
+  "label": "Gorebridge"
+ },
+ {
+  "value": "GRK",
+  "label": "Gourock"
+ },
+ {
+  "value": "GRL",
+  "label": "Greenfaulds"
+ },
+ {
+  "value": "GKC",
+  "label": "Greenock Central"
+ },
+ {
+  "value": "GKW",
+  "label": "Greenock West"
+ },
+ {
+  "value": "GEA",
+  "label": "Gretna Green"
+ },
+ {
+  "value": "HMY",
+  "label": "Hairmyres"
+ },
+ {
+  "value": "HNC",
+  "label": "Hamilton Central"
+ },
+ {
+  "value": "HNW",
+  "label": "Hamilton West"
+ },
+ {
+  "value": "HTW",
+  "label": "Hartwood"
+ },
+ {
+  "value": "HKH",
+  "label": "Hawkhead"
+ },
+ {
+  "value": "HYM",
+  "label": "Haymarket"
+ },
+ {
+  "value": "HLC",
+  "label": "Helensburgh Central"
+ },
+ {
+  "value": "HLU",
+  "label": "Helensburgh Upper"
+ },
+ {
+  "value": "HMS",
+  "label": "Helmsdale"
+ },
+ {
+  "value": "HST",
+  "label": "High Street (Glasgow)"
+ },
+ {
+  "value": "HLF",
+  "label": "Hillfoot"
+ },
+ {
+  "value": "HLE",
+  "label": "Hillington East"
+ },
+ {
+  "value": "HLW",
+  "label": "Hillington West"
+ },
+ {
+  "value": "HLY",
+  "label": "Holytown"
+ },
+ {
+  "value": "HOZ",
+  "label": "Howwood (Renfrewshire)"
+ },
+ {
+  "value": "HNT",
+  "label": "Huntly"
+ },
+ {
+  "value": "HYN",
+  "label": "Hyndland"
+ },
+ {
+  "value": "IBM",
+  "label": "IBM (Greenock)"
+ },
+ {
+  "value": "INS",
+  "label": "Insch"
+ },
+ {
+  "value": "IGD",
+  "label": "Invergordon"
+ },
+ {
+  "value": "ING",
+  "label": "Invergowrie"
+ },
+ {
+  "value": "INK",
+  "label": "Inverkeithing"
+ },
+ {
+  "value": "INP",
+  "label": "Inverkip"
+ },
+ {
+  "value": "INV",
+  "label": "Inverness"
+ },
+ {
+  "value": "IVA",
+  "label": "Inverness Airport"
+ },
+ {
+  "value": "INH",
+  "label": "Invershin"
+ },
+ {
+  "value": "INR",
+  "label": "Inverurie"
+ },
+ {
+  "value": "IRV",
+  "label": "Irvine"
+ },
+ {
+  "value": "JHN",
+  "label": "Johnstone"
+ },
+ {
+  "value": "JOR",
+  "label": "Jordanhill"
+ },
+ {
+  "value": "KEH",
+  "label": "Keith"
+ },
+ {
+  "value": "KVD",
+  "label": "Kelvindale"
+ },
+ {
+  "value": "KNS",
+  "label": "Kennishead"
+ },
+ {
+  "value": "KIL",
+  "label": "Kildonan"
+ },
+ {
+  "value": "KMK",
+  "label": "Kilmarnock"
+ },
+ {
+  "value": "KLM",
+  "label": "Kilmaurs"
+ },
+ {
+  "value": "KPT",
+  "label": "Kilpatrick"
+ },
+ {
+  "value": "KWN",
+  "label": "Kilwinning"
+ },
+ {
+  "value": "KBC",
+  "label": "Kinbrace"
+ },
+ {
+  "value": "KGH",
+  "label": "Kinghorn"
+ },
+ {
+  "value": "KGP",
+  "label": "Kings Park"
+ },
+ {
+  "value": "KGE",
+  "label": "Kingsknowe"
+ },
+ {
+  "value": "KIN",
+  "label": "Kingussie"
+ },
+ {
+  "value": "KTR",
+  "label": "Kintore"
+ },
+ {
+  "value": "KDY",
+  "label": "Kirkcaldy"
+ },
+ {
+  "value": "KRK",
+  "label": "Kirkconnel"
+ },
+ {
+  "value": "KKH",
+  "label": "Kirkhill"
+ },
+ {
+  "value": "KKN",
+  "label": "Kirknewton"
+ },
+ {
+  "value": "KWD",
+  "label": "Kirkwood"
+ },
+ {
+  "value": "KYL",
+  "label": "Kyle of Lochalsh"
+ },
+ {
+  "value": "LDY",
+  "label": "Ladybank"
+ },
+ {
+  "value": "LRG",
+  "label": "Lairg"
+ },
+ {
+  "value": "LNK",
+  "label": "Lanark"
+ },
+ {
+  "value": "LGB",
+  "label": "Langbank"
+ },
+ {
+  "value": "LGS",
+  "label": "Langside"
+ },
+ {
+  "value": "LBT",
+  "label": "Larbert"
+ },
+ {
+  "value": "LAR",
+  "label": "Largs"
+ },
+ {
+  "value": "LRH",
+  "label": "Larkhall"
+ },
+ {
+  "value": "LAU",
+  "label": "Laurencekirk"
+ },
+ {
+  "value": "LNZ",
+  "label": "Lenzie"
+ },
+ {
+  "value": "LEU",
+  "label": "Leuchars"
+ },
+ {
+  "value": "LEV",
+  "label": "Leven"
+ },
+ {
+  "value": "LIN",
+  "label": "Linlithgow"
+ },
+ {
+  "value": "LSN",
+  "label": "Livingston North"
+ },
+ {
+  "value": "LVG",
+  "label": "Livingston South"
+ },
+ {
+  "value": "LHA",
+  "label": "Loch Awe"
+ },
+ {
+  "value": "LHE",
+  "label": "Loch Eil Outward Bound"
+ },
+ {
+  "value": "LCL",
+  "label": "Lochailort"
+ },
+ {
+  "value": "LCS",
+  "label": "Locheilside"
+ },
+ {
+  "value": "LCG",
+  "label": "Lochgelly"
+ },
+ {
+  "value": "LCC",
+  "label": "Lochluichart"
+ },
+ {
+  "value": "LHW",
+  "label": "Lochwinnoch"
+ },
+ {
+  "value": "LOC",
+  "label": "Lockerbie"
+ },
+ {
+  "value": "LND",
+  "label": "Longniddry"
+ },
+ {
+  "value": "MLG",
+  "label": "Mallaig"
+ },
+ {
+  "value": "MNC",
+  "label": "Markinch"
+ },
+ {
+  "value": "MYH",
+  "label": "Maryhill"
+ },
+ {
+  "value": "MAX",
+  "label": "Maxwell Park"
+ },
+ {
+  "value": "MAY",
+  "label": "Maybole"
+ },
+ {
+  "value": "MEY",
+  "label": "Merryton"
+ },
+ {
+  "value": "MIN",
+  "label": "Milliken Park"
+ },
+ {
+  "value": "MLN",
+  "label": "Milngavie"
+ },
+ {
+  "value": "MON",
+  "label": "Monifieth"
+ },
+ {
+  "value": "MTS",
+  "label": "Montrose"
+ },
+ {
+  "value": "MRR",
+  "label": "Morar"
+ },
+ {
+  "value": "MPK",
+  "label": "Mosspark"
+ },
+ {
+  "value": "MTH",
+  "label": "Motherwell"
+ },
+ {
+  "value": "MFL",
+  "label": "Mount Florida"
+ },
+ {
+  "value": "MTV",
+  "label": "Mount Vernon"
+ },
+ {
+  "value": "MOO",
+  "label": "Muir of Ord"
+ },
+ {
+  "value": "MUI",
+  "label": "Muirend"
+ },
+ {
+  "value": "MUB",
+  "label": "Musselburgh"
+ },
+ {
+  "value": "NRN",
+  "label": "Nairn"
+ },
+ {
+  "value": "NEI",
+  "label": "Neilston"
+ },
+ {
+  "value": "NCK",
+  "label": "New Cumnock"
+ },
+ {
+  "value": "NEW",
+  "label": "Newcraighall"
+ },
+ {
+  "value": "NTN",
+  "label": "Newton (S Lanarks)"
+ },
+ {
+  "value": "NOA",
+  "label": "Newton-on-Ayr"
+ },
+ {
+  "value": "NEG",
+  "label": "Newtongrange"
+ },
+ {
+  "value": "NWR",
+  "label": "Newtonmore"
+ },
+ {
+  "value": "NIT",
+  "label": "Nitshill"
+ },
+ {
+  "value": "NBW",
+  "label": "North Berwick"
+ },
+ {
+  "value": "NQU",
+  "label": "North Queensferry"
+ },
+ {
+  "value": "OBN",
+  "label": "Oban"
+ },
+ {
+  "value": "PCN",
+  "label": "Paisley Canal"
+ },
+ {
+  "value": "PYG",
+  "label": "Paisley Gilmour Street"
+ },
+ {
+  "value": "PYJ",
+  "label": "Paisley St James"
+ },
+ {
+  "value": "PTK",
+  "label": "Partick"
+ },
+ {
+  "value": "PTT",
+  "label": "Patterton"
+ },
+ {
+  "value": "PTH",
+  "label": "Perth"
+ },
+ {
+  "value": "PIT",
+  "label": "Pitlochry"
+ },
+ {
+  "value": "PLK",
+  "label": "Plockton"
+ },
+ {
+  "value": "PWE",
+  "label": "Pollokshaws East"
+ },
+ {
+  "value": "PWW",
+  "label": "Pollokshaws West"
+ },
+ {
+  "value": "PLE",
+  "label": "Pollokshields East"
+ },
+ {
+  "value": "PLW",
+  "label": "Pollokshields West"
+ },
+ {
+  "value": "PMT",
+  "label": "Polmont"
+ },
+ {
+  "value": "PTG",
+  "label": "Port Glasgow"
+ },
+ {
+  "value": "PLN",
+  "label": "Portlethen"
+ },
+ {
+  "value": "PPK",
+  "label": "Possilpark & Parkhouse"
+ },
+ {
+  "value": "PST",
+  "label": "Prestonpans"
+ },
+ {
+  "value": "PTW",
+  "label": "Prestwick"
+ },
+ {
+  "value": "PRA",
+  "label": "Prestwick Intl Airport"
+ },
+ {
+  "value": "PTL",
+  "label": "Priesthill & Darnley"
+ },
+ {
+  "value": "QPK",
+  "label": "Queens Park (Glasgow)"
+ },
+ {
+  "value": "RAN",
+  "label": "Rannoch"
+ },
+ {
+  "value": "RTN",
+  "label": "Renton"
+ },
+ {
+  "value": "RSN",
+  "label": "Reston"
+ },
+ {
+  "value": "RRN",
+  "label": "Robroyston"
+ },
+ {
+  "value": "ROG",
+  "label": "Rogart"
+ },
+ {
+  "value": "ROS",
+  "label": "Rosyth"
+ },
+ {
+  "value": "RYB",
+  "label": "Roy Bridge"
+ },
+ {
+  "value": "RUT",
+  "label": "Rutherglen"
+ },
+ {
+  "value": "SLT",
+  "label": "Saltcoats"
+ },
+ {
+  "value": "SQH",
+  "label": "Sanquhar"
+ },
+ {
+  "value": "SCT",
+  "label": "Scotscalder"
+ },
+ {
+  "value": "SCH",
+  "label": "Scotstounhill"
+ },
+ {
+  "value": "SFI",
+  "label": "Shawfair"
+ },
+ {
+  "value": "SHL",
+  "label": "Shawlands"
+ },
+ {
+  "value": "SLS",
+  "label": "Shettleston"
+ },
+ {
+  "value": "SDM",
+  "label": "Shieldmuir"
+ },
+ {
+  "value": "SHS",
+  "label": "Shotts"
+ },
+ {
+  "value": "SIN",
+  "label": "Singer"
+ },
+ {
+  "value": "SLA",
+  "label": "Slateford"
+ },
+ {
+  "value": "SGL",
+  "label": "South Gyle"
+ },
+ {
+  "value": "SBR",
+  "label": "Spean Bridge"
+ },
+ {
+  "value": "SPR",
+  "label": "Springburn"
+ },
+ {
+  "value": "SPF",
+  "label": "Springfield"
+ },
+ {
+  "value": "SPS",
+  "label": "Stepps"
+ },
+ {
+  "value": "STV",
+  "label": "Stevenston"
+ },
+ {
+  "value": "STT",
+  "label": "Stewarton"
+ },
+ {
+  "value": "STG",
+  "label": "Stirling"
+ },
+ {
+  "value": "STN",
+  "label": "Stonehaven"
+ },
+ {
+  "value": "SOI",
+  "label": "Stow"
+ },
+ {
+  "value": "STR",
+  "label": "Stranraer"
+ },
+ {
+  "value": "STC",
+  "label": "Strathcarron"
+ },
+ {
+  "value": "STF",
+  "label": "Stromeferry"
+ },
+ {
+  "value": "SUM",
+  "label": "Summerston"
+ },
+ {
+  "value": "TAI",
+  "label": "Tain"
+ },
+ {
+  "value": "TAY",
+  "label": "Taynuilt"
+ },
+ {
+  "value": "THB",
+  "label": "Thornliebank"
+ },
+ {
+  "value": "THT",
+  "label": "Thorntonhall"
+ },
+ {
+  "value": "THS",
+  "label": "Thurso"
+ },
+ {
+  "value": "TRN",
+  "label": "Troon"
+ },
+ {
+  "value": "TUL",
+  "label": "Tulloch"
+ },
+ {
+  "value": "TWB",
+  "label": "Tweedbank"
+ },
+ {
+  "value": "TYL",
+  "label": "Tyndrum Lower"
+ },
+ {
+  "value": "UDD",
+  "label": "Uddingston"
+ },
+ {
+  "value": "UHA",
+  "label": "Uphall"
+ },
+ {
+  "value": "UTY",
+  "label": "Upper Tyndrum"
+ },
+ {
+  "value": "WAF",
+  "label": "Wallyford"
+ },
+ {
+  "value": "WMS",
+  "label": "Wemyss Bay"
+ },
+ {
+  "value": "WCL",
+  "label": "West Calder"
+ },
+ {
+  "value": "WKB",
+  "label": "West Kilbride"
+ },
+ {
+  "value": "WTA",
+  "label": "Wester Hailes"
+ },
+ {
+  "value": "WES",
+  "label": "Westerton"
+ },
+ {
+  "value": "WFF",
+  "label": "Whifflet"
+ },
+ {
+  "value": "WNL",
+  "label": "Whinhill"
+ },
+ {
+  "value": "WCR",
+  "label": "Whitecraigs"
+ },
+ {
+  "value": "WCK",
+  "label": "Wick"
+ },
+ {
+  "value": "WLM",
+  "label": "Williamwood"
+ },
+ {
+  "value": "WSH",
+  "label": "Wishaw"
+ },
+ {
+  "value": "WDL",
+  "label": "Woodhall"
+ },
+ {
+  "value": "YOK",
+  "label": "Yoker"
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "value": "ACK",
+  "label": "Acklington"
+ },
+ {
+  "value": "ALW",
+  "label": "Allens West"
+ },
+ {
+  "value": "ALM",
+  "label": "Alnmouth"
+ },
+ {
+  "value": "ASL",
+  "label": "Ashington"
+ },
+ {
+  "value": "BLL",
+  "label": "Bardon Mill"
+ },
+ {
+  "value": "BEJ",
+  "label": "Bedlington"
+ },
+ {
+  "value": "BWK",
+  "label": "Berwick-upon-Tweed"
+ },
+ {
+  "value": "BIL",
+  "label": "Billingham"
+ },
+ {
+  "value": "BIA",
+  "label": "Bishop Auckland"
+ },
+ {
+  "value": "BLO",
+  "label": "Blaydon"
+ },
+ {
+  "value": "BLI",
+  "label": "Blyth Bebside"
+ },
+ {
+  "value": "RBS",
+  "label": "British Steel Redcar"
+ },
+ {
+  "value": "BNR",
+  "label": "Brockley Whins"
+ },
+ {
+  "value": "CHT",
+  "label": "Chathill"
+ },
+ {
+  "value": "CLS",
+  "label": "Chester-le-Street"
+ },
+ {
+  "value": "CRB",
+  "label": "Corbridge"
+ },
+ {
+  "value": "CRM",
+  "label": "Cramlington"
+ },
+ {
+  "value": "DAR",
+  "label": "Darlington"
+ },
+ {
+  "value": "DND",
+  "label": "Dinsdale"
+ },
+ {
+  "value": "DOT",
+  "label": "Dunston"
+ },
+ {
+  "value": "DHM",
+  "label": "Durham"
+ },
+ {
+  "value": "EAG",
+  "label": "Eaglescliffe"
+ },
+ {
+  "value": "EBL",
+  "label": "East Boldon"
+ },
+ {
+  "value": "FRR",
+  "label": "Frosterley"
+ },
+ {
+  "value": "GYP",
+  "label": "Gypsy Lane"
+ },
+ {
+  "value": "HWH",
+  "label": "Haltwhistle"
+ },
+ {
+  "value": "HPL",
+  "label": "Hartlepool"
+ },
+ {
+  "value": "HDB",
+  "label": "Haydon Bridge"
+ },
+ {
+  "value": "HEI",
+  "label": "Heighington"
+ },
+ {
+  "value": "HEW",
+  "label": "Heworth"
+ },
+ {
+  "value": "HEX",
+  "label": "Hexham"
+ },
+ {
+  "value": "HRE",
+  "label": "Horden"
+ },
+ {
+  "value": "JCH",
+  "label": "James Cook University Hospital"
+ },
+ {
+  "value": "LGK",
+  "label": "Longbeck"
+ },
+ {
+  "value": "MAS",
+  "label": "Manors"
+ },
+ {
+  "value": "MSK",
+  "label": "Marske"
+ },
+ {
+  "value": "MTO",
+  "label": "Marton"
+ },
+ {
+  "value": "MCE",
+  "label": "Metrocentre"
+ },
+ {
+  "value": "MBR",
+  "label": "Middlesbrough"
+ },
+ {
+  "value": "MPT",
+  "label": "Morpeth"
+ },
+ {
+  "value": "NCL",
+  "label": "Newcastle"
+ },
+ {
+  "value": "APN",
+  "label": "Newcastle Airport Metro"
+ },
+ {
+  "value": "NWH",
+  "label": "Newsham"
+ },
+ {
+  "value": "NAY",
+  "label": "Newton Aycliffe"
+ },
+ {
+  "value": "NRD",
+  "label": "North Road"
+ },
+ {
+  "value": "NOP",
+  "label": "Northumberland Park (Tyne & Wear)"
+ },
+ {
+  "value": "NNT",
+  "label": "Nunthorpe"
+ },
+ {
+  "value": "PEG",
+  "label": "Pegswood"
+ },
+ {
+  "value": "PRU",
+  "label": "Prudhoe"
+ },
+ {
+  "value": "RCC",
+  "label": "Redcar Central"
+ },
+ {
+  "value": "RCE",
+  "label": "Redcar East"
+ },
+ {
+  "value": "RDM",
+  "label": "Riding Mill"
+ },
+ {
+  "value": "SLB",
+  "label": "Saltburn"
+ },
+ {
+  "value": "SEB",
+  "label": "Seaburn"
+ },
+ {
+  "value": "SEA",
+  "label": "Seaham"
+ },
+ {
+  "value": "SEC",
+  "label": "Seaton Carew"
+ },
+ {
+  "value": "SEJ",
+  "label": "Seaton Delaval"
+ },
+ {
+  "value": "SHD",
+  "label": "Shildon"
+ },
+ {
+  "value": "SBK",
+  "label": "South Bank"
+ },
+ {
+  "value": "STZ",
+  "label": "St Peters"
+ },
+ {
+  "value": "SNP",
+  "label": "Stanhope"
+ },
+ {
+  "value": "SKS",
+  "label": "Stocksfield"
+ },
+ {
+  "value": "STK",
+  "label": "Stockton"
+ },
+ {
+  "value": "SUN",
+  "label": "Sunderland"
+ },
+ {
+  "value": "TEA",
+  "label": "Tees-side Airport"
+ },
+ {
+  "value": "TBY",
+  "label": "Thornaby"
+ },
+ {
+  "value": "WDD",
+  "label": "Widdrington"
+ },
+ {
+  "value": "WLH",
+  "label": "Wolsingham"
+ },
+ {
+  "value": "WYM",
+  "label": "Wylam"
+ },
+ {
+  "value": "YRM",
+  "label": "Yarm"
+ }
+]

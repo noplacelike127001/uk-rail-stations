@@ -1,0 +1,28 @@
+{
+ "checkedAt": "2026-12-18T18:47:17+00:00",
+ "dataChanged": true,
+ "stationCount": 2639,
+ "regions": {
+  "east-anglia": 77,
+  "east-midlands": 130,
+  "london": 346,
+  "north-east": 70,
+  "north-west": 340,
+  "scotland": 367,
+  "south-east": 503,
+  "south-west": 246,
+  "wales": 227,
+  "west-midlands": 166,
+  "yorkshire": 167
+ },
+ "locationFallbacks": [
+  "WNC Windsor & Eton Central -> South East (near Datchet)",
+  "WNR Windsor & Eton Riverside -> South East (near Datchet)"
+ ],
+ "source": "Department for Transport NaPTAN and NPTG (Open Government Licence v3.0)",
+ "sourceUrls": [
+  "https://naptan.api.dft.gov.uk/v1/access-nodes?dataFormat=xml&atcoAreaCodes=910",
+  "https://naptan.api.dft.gov.uk/v1/nptg",
+  "https://naptan.api.dft.gov.uk/v1/nptg/localities"
+ ]
+}

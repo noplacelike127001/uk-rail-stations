@@ -1,0 +1,45 @@
+name: Update station lists
+
+on:
+  schedule:
+    # 04:17 UTC on the 1st of every month
+    - cron: "17 4 1 * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stations
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Build station lists from DfT NaPTAN and NPTG
+        run: python3 scripts/build_stations.py
+
+      - name: Commit the results
+        # last-checked.json changes on every run, so there is always a commit.
+        # That keeps the repository active, so GitHub never pauses this
+        # schedule for inactivity (it does that after 60 days without activity).
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data last-checked.json
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          if git diff --cached --name-only | grep -q '^data/'; then
+            msg="Update station lists ($(date -u +%Y-%m-%d))"
+          else
+            msg="Monthly check, no station changes ($(date -u +%Y-%m-%d))"
+          fi
+          git commit -m "$msg"
+          git push

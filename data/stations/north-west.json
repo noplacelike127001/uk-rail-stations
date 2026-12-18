@@ -1,0 +1,1362 @@
+[
+ {
+  "value": "ACR",
+  "label": "Accrington"
+ },
+ {
+  "value": "ACB",
+  "label": "Acton Bridge"
+ },
+ {
+  "value": "ADC",
+  "label": "Adlington (Cheshire)"
+ },
+ {
+  "value": "ADL",
+  "label": "Adlington (Lancs)"
+ },
+ {
+  "value": "AIG",
+  "label": "Aigburth"
+ },
+ {
+  "value": "ANS",
+  "label": "Ainsdale"
+ },
+ {
+  "value": "AIN",
+  "label": "Aintree"
+ },
+ {
+  "value": "ALD",
+  "label": "Alderley Edge"
+ },
+ {
+  "value": "ASG",
+  "label": "Alsager"
+ },
+ {
+  "value": "ZZT",
+  "label": "Alston"
+ },
+ {
+  "value": "ALT",
+  "label": "Altrincham"
+ },
+ {
+  "value": "AFV",
+  "label": "Ansdell & Fairhaven"
+ },
+ {
+  "value": "APP",
+  "label": "Appleby"
+ },
+ {
+  "value": "APB",
+  "label": "Appley Bridge"
+ },
+ {
+  "value": "ADK",
+  "label": "Ardwick"
+ },
+ {
+  "value": "AWT",
+  "label": "Armathwaite"
+ },
+ {
+  "value": "ARN",
+  "label": "Arnside"
+ },
+ {
+  "value": "ABY",
+  "label": "Ashburys"
+ },
+ {
+  "value": "ASY",
+  "label": "Ashley"
+ },
+ {
+  "value": "AHN",
+  "label": "Ashton-under-Lyne"
+ },
+ {
+  "value": "ASK",
+  "label": "Askam"
+ },
+ {
+  "value": "ASP",
+  "label": "Aspatria"
+ },
+ {
+  "value": "ATN",
+  "label": "Atherton"
+ },
+ {
+  "value": "AUG",
+  "label": "Aughton Park"
+ },
+ {
+  "value": "BAC",
+  "label": "Bache"
+ },
+ {
+  "value": "BMB",
+  "label": "Bamber Bridge"
+ },
+ {
+  "value": "BAH",
+  "label": "Bank Hall"
+ },
+ {
+  "value": "BAR",
+  "label": "Bare Lane"
+ },
+ {
+  "value": "BIF",
+  "label": "Barrow-in-Furness"
+ },
+ {
+  "value": "BEB",
+  "label": "Bebington"
+ },
+ {
+  "value": "BLV",
+  "label": "Belle Vue"
+ },
+ {
+  "value": "BES",
+  "label": "Bescar Lane"
+ },
+ {
+  "value": "BID",
+  "label": "Bidston"
+ },
+ {
+  "value": "BWD",
+  "label": "Birchwood"
+ },
+ {
+  "value": "BDL",
+  "label": "Birkdale"
+ },
+ {
+  "value": "BKC",
+  "label": "Birkenhead Central"
+ },
+ {
+  "value": "BKQ",
+  "label": "Birkenhead Hamilton Square"
+ },
+ {
+  "value": "BKN",
+  "label": "Birkenhead North"
+ },
+ {
+  "value": "BKP",
+  "label": "Birkenhead Park"
+ },
+ {
+  "value": "BBN",
+  "label": "Blackburn"
+ },
+ {
+  "value": "BPN",
+  "label": "Blackpool North"
+ },
+ {
+  "value": "BPB",
+  "label": "Blackpool Pleasure Beach"
+ },
+ {
+  "value": "BPS",
+  "label": "Blackpool South"
+ },
+ {
+  "value": "BLK",
+  "label": "Blackrod"
+ },
+ {
+  "value": "BLN",
+  "label": "Blundellsands & Crosby"
+ },
+ {
+  "value": "BON",
+  "label": "Bolton"
+ },
+ {
+  "value": "BOC",
+  "label": "Bootle (Cumbria)"
+ },
+ {
+  "value": "BNW",
+  "label": "Bootle New Strand"
+ },
+ {
+  "value": "BOT",
+  "label": "Bootle Oriel Road"
+ },
+ {
+  "value": "BML",
+  "label": "Bramhall"
+ },
+ {
+  "value": "BMP",
+  "label": "Brampton (Cumbria)"
+ },
+ {
+  "value": "BYS",
+  "label": "Braystones"
+ },
+ {
+  "value": "BDY",
+  "label": "Bredbury"
+ },
+ {
+  "value": "BRF",
+  "label": "Brierfield"
+ },
+ {
+  "value": "BNT",
+  "label": "Brinnington"
+ },
+ {
+  "value": "BGE",
+  "label": "Broad Green"
+ },
+ {
+  "value": "BDB",
+  "label": "Broadbottom"
+ },
+ {
+  "value": "BOM",
+  "label": "Bromborough"
+ },
+ {
+  "value": "BMR",
+  "label": "Bromborough Rake"
+ },
+ {
+  "value": "BMC",
+  "label": "Bromley Cross"
+ },
+ {
+  "value": "BRW",
+  "label": "Brunswick"
+ },
+ {
+  "value": "BYN",
+  "label": "Bryn"
+ },
+ {
+  "value": "BSV",
+  "label": "Buckshaw Parkway"
+ },
+ {
+  "value": "BNA",
+  "label": "Burnage"
+ },
+ {
+  "value": "BUD",
+  "label": "Burneside (Cumbria)"
+ },
+ {
+  "value": "BUB",
+  "label": "Burnley Barracks"
+ },
+ {
+  "value": "BNC",
+  "label": "Burnley Central"
+ },
+ {
+  "value": "BYM",
+  "label": "Burnley Manchester Road"
+ },
+ {
+  "value": "BCB",
+  "label": "Burscough Bridge"
+ },
+ {
+  "value": "BCJ",
+  "label": "Burscough Junction"
+ },
+ {
+  "value": "CPU",
+  "label": "Capenhurst"
+ },
+ {
+  "value": "CAK",
+  "label": "Cark"
+ },
+ {
+  "value": "CAR",
+  "label": "Carlisle"
+ },
+ {
+  "value": "CNF",
+  "label": "Carnforth"
+ },
+ {
+  "value": "CAS",
+  "label": "Castleton (Manchester)"
+ },
+ {
+  "value": "CSR",
+  "label": "Chassen Road"
+ },
+ {
+  "value": "CHU",
+  "label": "Cheadle Hulme"
+ },
+ {
+  "value": "CEL",
+  "label": "Chelford"
+ },
+ {
+  "value": "CYT",
+  "label": "Cherry Tree"
+ },
+ {
+  "value": "CTR",
+  "label": "Chester"
+ },
+ {
+  "value": "CRL",
+  "label": "Chorley"
+ },
+ {
+  "value": "CTW",
+  "label": "Church & Oswaldtwistle"
+ },
+ {
+  "value": "CLI",
+  "label": "Clifton (Manchester)"
+ },
+ {
+  "value": "CLH",
+  "label": "Clitheroe"
+ },
+ {
+  "value": "CNE",
+  "label": "Colne"
+ },
+ {
+  "value": "CNG",
+  "label": "Congleton"
+ },
+ {
+  "value": "CNP",
+  "label": "Conway Park"
+ },
+ {
+  "value": "CKL",
+  "label": "Corkickle"
+ },
+ {
+  "value": "CSG",
+  "label": "Cressington"
+ },
+ {
+  "value": "CRE",
+  "label": "Crewe"
+ },
+ {
+  "value": "CSO",
+  "label": "Croston"
+ },
+ {
+  "value": "CUD",
+  "label": "Cuddington"
+ },
+ {
+  "value": "DSY",
+  "label": "Daisy Hill"
+ },
+ {
+  "value": "DLS",
+  "label": "Dalston (Cumbria)"
+ },
+ {
+  "value": "DLT",
+  "label": "Dalton"
+ },
+ {
+  "value": "DWN",
+  "label": "Darwen"
+ },
+ {
+  "value": "DVN",
+  "label": "Davenport"
+ },
+ {
+  "value": "DGT",
+  "label": "Deansgate"
+ },
+ {
+  "value": "DLM",
+  "label": "Delamere"
+ },
+ {
+  "value": "DNT",
+  "label": "Dent"
+ },
+ {
+  "value": "DTN",
+  "label": "Denton"
+ },
+ {
+  "value": "DSL",
+  "label": "Disley"
+ },
+ {
+  "value": "DRI",
+  "label": "Drigg"
+ },
+ {
+  "value": "ERL",
+  "label": "Earlestown"
+ },
+ {
+  "value": "EDY",
+  "label": "East Didsbury"
+ },
+ {
+  "value": "ERA",
+  "label": "Eastham Rake"
+ },
+ {
+  "value": "ECC",
+  "label": "Eccles"
+ },
+ {
+  "value": "ECL",
+  "label": "Eccleston Park"
+ },
+ {
+  "value": "EDG",
+  "label": "Edge Hill"
+ },
+ {
+  "value": "ELP",
+  "label": "Ellesmere Port"
+ },
+ {
+  "value": "ENT",
+  "label": "Entwistle"
+ },
+ {
+  "value": "EBA",
+  "label": "Euxton Balshaw Lane"
+ },
+ {
+  "value": "FRF",
+  "label": "Fairfield"
+ },
+ {
+  "value": "FNW",
+  "label": "Farnworth"
+ },
+ {
+  "value": "FAZ",
+  "label": "Fazakerley"
+ },
+ {
+  "value": "FLM",
+  "label": "Flimby"
+ },
+ {
+  "value": "FLI",
+  "label": "Flixton"
+ },
+ {
+  "value": "FLF",
+  "label": "Flowery Field"
+ },
+ {
+  "value": "FBY",
+  "label": "Formby"
+ },
+ {
+  "value": "FOX",
+  "label": "Foxfield"
+ },
+ {
+  "value": "FRE",
+  "label": "Freshfield"
+ },
+ {
+  "value": "FRD",
+  "label": "Frodsham"
+ },
+ {
+  "value": "GSD",
+  "label": "Garsdale"
+ },
+ {
+  "value": "GSW",
+  "label": "Garswood"
+ },
+ {
+  "value": "GST",
+  "label": "Gathurst"
+ },
+ {
+  "value": "GTY",
+  "label": "Gatley"
+ },
+ {
+  "value": "GLZ",
+  "label": "Glazebrook"
+ },
+ {
+  "value": "GDL",
+  "label": "Godley"
+ },
+ {
+  "value": "GTR",
+  "label": "Goostrey"
+ },
+ {
+  "value": "GTO",
+  "label": "Gorton"
+ },
+ {
+  "value": "GOS",
+  "label": "Grange-over-Sands"
+ },
+ {
+  "value": "GNL",
+  "label": "Green Lane"
+ },
+ {
+  "value": "GNR",
+  "label": "Green Road"
+ },
+ {
+  "value": "GBK",
+  "label": "Greenbank"
+ },
+ {
+  "value": "GNF",
+  "label": "Greenfield"
+ },
+ {
+  "value": "GUI",
+  "label": "Guide Bridge"
+ },
+ {
+  "value": "HGF",
+  "label": "Hag Fold"
+ },
+ {
+  "value": "HAL",
+  "label": "Hale"
+ },
+ {
+  "value": "HED",
+  "label": "Halewood"
+ },
+ {
+  "value": "HID",
+  "label": "Hall i' th' Wood"
+ },
+ {
+  "value": "HLR",
+  "label": "Hall Road"
+ },
+ {
+  "value": "HTH",
+  "label": "Handforth"
+ },
+ {
+  "value": "HPN",
+  "label": "Hapton"
+ },
+ {
+  "value": "HRR",
+  "label": "Harrington"
+ },
+ {
+  "value": "HTF",
+  "label": "Hartford"
+ },
+ {
+  "value": "HTY",
+  "label": "Hattersley"
+ },
+ {
+  "value": "HAZ",
+  "label": "Hazel Grove"
+ },
+ {
+  "value": "HBL",
+  "label": "Headbolt Lane"
+ },
+ {
+  "value": "HDG",
+  "label": "Heald Green"
+ },
+ {
+  "value": "HTC",
+  "label": "Heaton Chapel"
+ },
+ {
+  "value": "HSB",
+  "label": "Helsby"
+ },
+ {
+  "value": "HSW",
+  "label": "Heswall"
+ },
+ {
+  "value": "HHB",
+  "label": "Heysham Port"
+ },
+ {
+  "value": "HTO",
+  "label": "Hightown"
+ },
+ {
+  "value": "HIL",
+  "label": "Hillside"
+ },
+ {
+  "value": "HIN",
+  "label": "Hindley"
+ },
+ {
+  "value": "HCH",
+  "label": "Holmes Chapel"
+ },
+ {
+  "value": "HOO",
+  "label": "Hooton"
+ },
+ {
+  "value": "HWI",
+  "label": "Horwich Parkway"
+ },
+ {
+  "value": "HSC",
+  "label": "Hoscar"
+ },
+ {
+  "value": "HGN",
+  "label": "Hough Green"
+ },
+ {
+  "value": "HYK",
+  "label": "Hoylake"
+ },
+ {
+  "value": "HUP",
+  "label": "Humphrey Park"
+ },
+ {
+  "value": "HCT",
+  "label": "Huncoat"
+ },
+ {
+  "value": "HNX",
+  "label": "Hunts Cross"
+ },
+ {
+  "value": "HUY",
+  "label": "Huyton"
+ },
+ {
+  "value": "HYC",
+  "label": "Hyde Central"
+ },
+ {
+  "value": "HYT",
+  "label": "Hyde North"
+ },
+ {
+  "value": "INE",
+  "label": "Ince & Elton"
+ },
+ {
+  "value": "INC",
+  "label": "Ince (Manchester)"
+ },
+ {
+  "value": "IRL",
+  "label": "Irlam"
+ },
+ {
+  "value": "KSL",
+  "label": "Kearsley"
+ },
+ {
+  "value": "KEN",
+  "label": "Kendal"
+ },
+ {
+  "value": "KBK",
+  "label": "Kents Bank"
+ },
+ {
+  "value": "KIR",
+  "label": "Kirkby"
+ },
+ {
+  "value": "KSW",
+  "label": "Kirkby Stephen"
+ },
+ {
+  "value": "KBF",
+  "label": "Kirkby-in-Furness"
+ },
+ {
+  "value": "KKD",
+  "label": "Kirkdale"
+ },
+ {
+  "value": "KKM",
+  "label": "Kirkham & Wesham"
+ },
+ {
+  "value": "KNF",
+  "label": "Knutsford"
+ },
+ {
+  "value": "LAN",
+  "label": "Lancaster"
+ },
+ {
+  "value": "LHO",
+  "label": "Langho"
+ },
+ {
+  "value": "LGW",
+  "label": "Langwathby"
+ },
+ {
+  "value": "LAY",
+  "label": "Layton (Lancs)"
+ },
+ {
+  "value": "LZB",
+  "label": "Lazonby & Kirkoswald"
+ },
+ {
+  "value": "LEG",
+  "label": "Lea Green"
+ },
+ {
+  "value": "LSW",
+  "label": "Leasowe"
+ },
+ {
+  "value": "LVM",
+  "label": "Levenshulme"
+ },
+ {
+  "value": "LEY",
+  "label": "Leyland"
+ },
+ {
+  "value": "LTT",
+  "label": "Little Sutton"
+ },
+ {
+  "value": "LTL",
+  "label": "Littleborough"
+ },
+ {
+  "value": "LVC",
+  "label": "Liverpool Central"
+ },
+ {
+  "value": "LVJ",
+  "label": "Liverpool James Street"
+ },
+ {
+  "value": "LIV",
+  "label": "Liverpool Lime Street"
+ },
+ {
+  "value": "LVL",
+  "label": "Liverpool Lime Street Low Level"
+ },
+ {
+  "value": "LPY",
+  "label": "Liverpool South Parkway"
+ },
+ {
+  "value": "LOT",
+  "label": "Lostock"
+ },
+ {
+  "value": "LTG",
+  "label": "Lostock Gralam"
+ },
+ {
+  "value": "LOH",
+  "label": "Lostock Hall"
+ },
+ {
+  "value": "LTM",
+  "label": "Lytham"
+ },
+ {
+  "value": "MAC",
+  "label": "Macclesfield"
+ },
+ {
+  "value": "MAG",
+  "label": "Maghull"
+ },
+ {
+  "value": "MNS",
+  "label": "Maghull North"
+ },
+ {
+  "value": "MIA",
+  "label": "Manchester Airport"
+ },
+ {
+  "value": "MCO",
+  "label": "Manchester Oxford Road"
+ },
+ {
+  "value": "MAN",
+  "label": "Manchester Piccadilly"
+ },
+ {
+  "value": "MUF",
+  "label": "Manchester United FC"
+ },
+ {
+  "value": "MCV",
+  "label": "Manchester Victoria"
+ },
+ {
+  "value": "MNR",
+  "label": "Manor Road"
+ },
+ {
+  "value": "MPL",
+  "label": "Marple"
+ },
+ {
+  "value": "MRY",
+  "label": "Maryport"
+ },
+ {
+  "value": "MAU",
+  "label": "Mauldeth Road"
+ },
+ {
+  "value": "MEO",
+  "label": "Meols"
+ },
+ {
+  "value": "MEC",
+  "label": "Meols Cop"
+ },
+ {
+  "value": "MDL",
+  "label": "Middlewood"
+ },
+ {
+  "value": "MLH",
+  "label": "Mill Hill (Lancs)"
+ },
+ {
+  "value": "MLM",
+  "label": "Millom"
+ },
+ {
+  "value": "MIH",
+  "label": "Mills Hill (Manchester)"
+ },
+ {
+  "value": "MOB",
+  "label": "Mobberley"
+ },
+ {
+  "value": "MRF",
+  "label": "Moorfields"
+ },
+ {
+  "value": "MSD",
+  "label": "Moorside"
+ },
+ {
+  "value": "MCM",
+  "label": "Morecambe"
+ },
+ {
+  "value": "MRT",
+  "label": "Moreton (Merseyside)"
+ },
+ {
+  "value": "MSS",
+  "label": "Moses Gate"
+ },
+ {
+  "value": "MOS",
+  "label": "Moss Side"
+ },
+ {
+  "value": "MSL",
+  "label": "Mossley (Manchester)"
+ },
+ {
+  "value": "MSH",
+  "label": "Mossley Hill"
+ },
+ {
+  "value": "MSO",
+  "label": "Moston"
+ },
+ {
+  "value": "MLD",
+  "label": "Mouldsworth"
+ },
+ {
+  "value": "NAN",
+  "label": "Nantwich"
+ },
+ {
+  "value": "NVR",
+  "label": "Navigation Road"
+ },
+ {
+  "value": "NEL",
+  "label": "Nelson"
+ },
+ {
+  "value": "NES",
+  "label": "Neston"
+ },
+ {
+  "value": "NRT",
+  "label": "Nethertown"
+ },
+ {
+  "value": "NBN",
+  "label": "New Brighton"
+ },
+ {
+  "value": "NLN",
+  "label": "New Lane"
+ },
+ {
+  "value": "NWN",
+  "label": "Newton for Hyde"
+ },
+ {
+  "value": "NLW",
+  "label": "Newton-le-Willows"
+ },
+ {
+  "value": "NWI",
+  "label": "Northwich"
+ },
+ {
+  "value": "ORN",
+  "label": "Old Roan"
+ },
+ {
+  "value": "OMS",
+  "label": "Ormskirk"
+ },
+ {
+  "value": "ORR",
+  "label": "Orrell"
+ },
+ {
+  "value": "OPK",
+  "label": "Orrell Park"
+ },
+ {
+  "value": "OVE",
+  "label": "Overpool"
+ },
+ {
+  "value": "OXN",
+  "label": "Oxenholme Lake District"
+ },
+ {
+  "value": "PDG",
+  "label": "Padgate"
+ },
+ {
+  "value": "PBL",
+  "label": "Parbold"
+ },
+ {
+  "value": "PRN",
+  "label": "Parton"
+ },
+ {
+  "value": "PAT",
+  "label": "Patricroft"
+ },
+ {
+  "value": "PEM",
+  "label": "Pemberton"
+ },
+ {
+  "value": "PNR",
+  "label": "Penrith North Lakes"
+ },
+ {
+  "value": "PLS",
+  "label": "Pleasington"
+ },
+ {
+  "value": "PLM",
+  "label": "Plumley"
+ },
+ {
+  "value": "PSL",
+  "label": "Port Sunlight"
+ },
+ {
+  "value": "PFY",
+  "label": "Poulton-le-Fylde"
+ },
+ {
+  "value": "PYT",
+  "label": "Poynton"
+ },
+ {
+  "value": "PSC",
+  "label": "Prescot"
+ },
+ {
+  "value": "PRB",
+  "label": "Prestbury"
+ },
+ {
+  "value": "PRE",
+  "label": "Preston"
+ },
+ {
+  "value": "RNF",
+  "label": "Rainford"
+ },
+ {
+  "value": "RNH",
+  "label": "Rainhill"
+ },
+ {
+  "value": "RGW",
+  "label": "Ramsgreave & Wilpshire"
+ },
+ {
+  "value": "RAV",
+  "label": "Ravenglass"
+ },
+ {
+  "value": "RDN",
+  "label": "Reddish North"
+ },
+ {
+  "value": "RDS",
+  "label": "Reddish South"
+ },
+ {
+  "value": "RIL",
+  "label": "Rice Lane"
+ },
+ {
+  "value": "RIS",
+  "label": "Rishton"
+ },
+ {
+  "value": "ROB",
+  "label": "Roby"
+ },
+ {
+  "value": "RCD",
+  "label": "Rochdale"
+ },
+ {
+  "value": "RFY",
+  "label": "Rock Ferry"
+ },
+ {
+  "value": "RML",
+  "label": "Romiley"
+ },
+ {
+  "value": "ROO",
+  "label": "Roose"
+ },
+ {
+  "value": "RSG",
+  "label": "Rose Grove"
+ },
+ {
+  "value": "RSH",
+  "label": "Rose Hill Marple"
+ },
+ {
+  "value": "RUF",
+  "label": "Rufford"
+ },
+ {
+  "value": "RUN",
+  "label": "Runcorn"
+ },
+ {
+  "value": "RUE",
+  "label": "Runcorn East"
+ },
+ {
+  "value": "RRB",
+  "label": "Ryder Brow"
+ },
+ {
+  "value": "SFD",
+  "label": "Salford Central"
+ },
+ {
+  "value": "SLD",
+  "label": "Salford Crescent"
+ },
+ {
+  "value": "SLW",
+  "label": "Salwick"
+ },
+ {
+  "value": "SDB",
+  "label": "Sandbach"
+ },
+ {
+  "value": "SDL",
+  "label": "Sandhills"
+ },
+ {
+  "value": "SNK",
+  "label": "Sankey for Penketh"
+ },
+ {
+  "value": "SFL",
+  "label": "Seaforth & Litherland"
+ },
+ {
+  "value": "SSC",
+  "label": "Seascale"
+ },
+ {
+  "value": "SEL",
+  "label": "Sellafield"
+ },
+ {
+  "value": "SIC",
+  "label": "Silecroft"
+ },
+ {
+  "value": "SVR",
+  "label": "Silverdale"
+ },
+ {
+  "value": "SMB",
+  "label": "Smithy Bridge"
+ },
+ {
+  "value": "SOP",
+  "label": "Southport"
+ },
+ {
+  "value": "SPI",
+  "label": "Spital"
+ },
+ {
+  "value": "SQU",
+  "label": "Squires Gate"
+ },
+ {
+  "value": "SAS",
+  "label": "St Annes-on-the-Sea"
+ },
+ {
+  "value": "SBS",
+  "label": "St Bees"
+ },
+ {
+  "value": "SNH",
+  "label": "St Helens Central"
+ },
+ {
+  "value": "SHJ",
+  "label": "St Helens Junction"
+ },
+ {
+  "value": "STM",
+  "label": "St Michaels"
+ },
+ {
+  "value": "SYB",
+  "label": "Stalybridge"
+ },
+ {
+  "value": "SNT",
+  "label": "Stanlow & Thornton"
+ },
+ {
+  "value": "SVL",
+  "label": "Staveley"
+ },
+ {
+  "value": "SPT",
+  "label": "Stockport"
+ },
+ {
+  "value": "SRN",
+  "label": "Strines"
+ },
+ {
+  "value": "SYA",
+  "label": "Styal"
+ },
+ {
+  "value": "SNN",
+  "label": "Swinton (Manchester)"
+ },
+ {
+  "value": "THH",
+  "label": "Thatto Heath"
+ },
+ {
+  "value": "TWN",
+  "label": "Town Green"
+ },
+ {
+  "value": "TRA",
+  "label": "Trafford Park"
+ },
+ {
+  "value": "ULV",
+  "label": "Ulverston"
+ },
+ {
+  "value": "UPL",
+  "label": "Upholland"
+ },
+ {
+  "value": "UPT",
+  "label": "Upton"
+ },
+ {
+  "value": "URM",
+  "label": "Urmston"
+ },
+ {
+  "value": "WKD",
+  "label": "Walkden"
+ },
+ {
+  "value": "WLG",
+  "label": "Wallasey Grove Road"
+ },
+ {
+  "value": "WLV",
+  "label": "Wallasey Village"
+ },
+ {
+  "value": "WAO",
+  "label": "Walton (Merseyside)"
+ },
+ {
+  "value": "WBQ",
+  "label": "Warrington Bank Quay"
+ },
+ {
+  "value": "WAC",
+  "label": "Warrington Central"
+ },
+ {
+  "value": "WAW",
+  "label": "Warrington West"
+ },
+ {
+  "value": "WLO",
+  "label": "Waterloo (Merseyside)"
+ },
+ {
+  "value": "WAV",
+  "label": "Wavertree Technology Park"
+ },
+ {
+  "value": "WNN",
+  "label": "Wennington"
+ },
+ {
+  "value": "WSA",
+  "label": "West Allerton"
+ },
+ {
+  "value": "WKI",
+  "label": "West Kirby"
+ },
+ {
+  "value": "WHG",
+  "label": "Westhoughton"
+ },
+ {
+  "value": "WRL",
+  "label": "Wetheral"
+ },
+ {
+  "value": "WHE",
+  "label": "Whalley"
+ },
+ {
+  "value": "WHN",
+  "label": "Whiston"
+ },
+ {
+  "value": "WTH",
+  "label": "Whitehaven"
+ },
+ {
+  "value": "WID",
+  "label": "Widnes"
+ },
+ {
+  "value": "WGN",
+  "label": "Wigan North Western"
+ },
+ {
+  "value": "WGW",
+  "label": "Wigan Wallgate"
+ },
+ {
+  "value": "WGT",
+  "label": "Wigton"
+ },
+ {
+  "value": "WML",
+  "label": "Wilmslow"
+ },
+ {
+  "value": "WDM",
+  "label": "Windermere"
+ },
+ {
+  "value": "WSF",
+  "label": "Winsford"
+ },
+ {
+  "value": "WLY",
+  "label": "Woodley"
+ },
+ {
+  "value": "WSR",
+  "label": "Woodsmoor"
+ },
+ {
+  "value": "WKG",
+  "label": "Workington"
+ },
+ {
+  "value": "WRE",
+  "label": "Wrenbury"
+ }
+]

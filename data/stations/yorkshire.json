@@ -1,0 +1,670 @@
+[
+ {
+  "value": "AWK",
+  "label": "Adwick"
+ },
+ {
+  "value": "APY",
+  "label": "Apperley Bridge"
+ },
+ {
+  "value": "ARR",
+  "label": "Arram"
+ },
+ {
+  "value": "BLD",
+  "label": "Baildon"
+ },
+ {
+  "value": "BNY",
+  "label": "Barnsley"
+ },
+ {
+  "value": "BTL",
+  "label": "Batley"
+ },
+ {
+  "value": "BTT",
+  "label": "Battersby"
+ },
+ {
+  "value": "BEM",
+  "label": "Bempton"
+ },
+ {
+  "value": "BEY",
+  "label": "Ben Rhydding"
+ },
+ {
+  "value": "BEN",
+  "label": "Bentham"
+ },
+ {
+  "value": "BYK",
+  "label": "Bentley (S Yorks)"
+ },
+ {
+  "value": "BBW",
+  "label": "Berry Brow"
+ },
+ {
+  "value": "BEV",
+  "label": "Beverley"
+ },
+ {
+  "value": "BIY",
+  "label": "Bingley"
+ },
+ {
+  "value": "BTD",
+  "label": "Bolton-Upon-Dearne"
+ },
+ {
+  "value": "BDQ",
+  "label": "Bradford Forster Square"
+ },
+ {
+  "value": "BDI",
+  "label": "Bradford Interchange"
+ },
+ {
+  "value": "BLE",
+  "label": "Bramley (West Yorks)"
+ },
+ {
+  "value": "BDT",
+  "label": "Bridlington"
+ },
+ {
+  "value": "BGH",
+  "label": "Brighouse"
+ },
+ {
+  "value": "BHS",
+  "label": "Brockholes"
+ },
+ {
+  "value": "BMF",
+  "label": "Broomfleet"
+ },
+ {
+  "value": "BUH",
+  "label": "Brough"
+ },
+ {
+  "value": "BUY",
+  "label": "Burley Park"
+ },
+ {
+  "value": "BUW",
+  "label": "Burley-in-Wharfedale"
+ },
+ {
+  "value": "CFD",
+  "label": "Castleford"
+ },
+ {
+  "value": "CSM",
+  "label": "Castleton Moor"
+ },
+ {
+  "value": "CTL",
+  "label": "Cattal"
+ },
+ {
+  "value": "CLN",
+  "label": "Chapeltown"
+ },
+ {
+  "value": "CHF",
+  "label": "Church Fenton"
+ },
+ {
+  "value": "CPY",
+  "label": "Clapham (N Yorks)"
+ },
+ {
+  "value": "COM",
+  "label": "Commondale"
+ },
+ {
+  "value": "CNS",
+  "label": "Conisbrough"
+ },
+ {
+  "value": "CEY",
+  "label": "Cononley"
+ },
+ {
+  "value": "CGM",
+  "label": "Cottingham"
+ },
+ {
+  "value": "COT",
+  "label": "Cottingley"
+ },
+ {
+  "value": "CRG",
+  "label": "Cross Gates"
+ },
+ {
+  "value": "CFL",
+  "label": "Crossflatts"
+ },
+ {
+  "value": "DNY",
+  "label": "Danby"
+ },
+ {
+  "value": "DAN",
+  "label": "Darnall"
+ },
+ {
+  "value": "DRT",
+  "label": "Darton"
+ },
+ {
+  "value": "DHN",
+  "label": "Deighton"
+ },
+ {
+  "value": "DBD",
+  "label": "Denby Dale"
+ },
+ {
+  "value": "DEW",
+  "label": "Dewsbury"
+ },
+ {
+  "value": "DOD",
+  "label": "Dodworth"
+ },
+ {
+  "value": "DON",
+  "label": "Doncaster"
+ },
+ {
+  "value": "DOR",
+  "label": "Dore & Totley"
+ },
+ {
+  "value": "DRF",
+  "label": "Driffield"
+ },
+ {
+  "value": "EGF",
+  "label": "East Garforth"
+ },
+ {
+  "value": "EGN",
+  "label": "Eastrington"
+ },
+ {
+  "value": "EGT",
+  "label": "Egton"
+ },
+ {
+  "value": "ELR",
+  "label": "Elsecar"
+ },
+ {
+  "value": "FEA",
+  "label": "Featherstone"
+ },
+ {
+  "value": "FRY",
+  "label": "Ferriby"
+ },
+ {
+  "value": "FIL",
+  "label": "Filey"
+ },
+ {
+  "value": "FZW",
+  "label": "Fitzwilliam"
+ },
+ {
+  "value": "FZH",
+  "label": "Frizinghall"
+ },
+ {
+  "value": "GRF",
+  "label": "Garforth"
+ },
+ {
+  "value": "GGV",
+  "label": "Gargrave"
+ },
+ {
+  "value": "GIG",
+  "label": "Giggleswick"
+ },
+ {
+  "value": "GBD",
+  "label": "Gilberdyke"
+ },
+ {
+  "value": "GLS",
+  "label": "Glaisdale"
+ },
+ {
+  "value": "GLH",
+  "label": "Glasshoughton"
+ },
+ {
+  "value": "GOE",
+  "label": "Goldthorpe"
+ },
+ {
+  "value": "GOO",
+  "label": "Goole"
+ },
+ {
+  "value": "GTA",
+  "label": "Great Ayton"
+ },
+ {
+  "value": "GMT",
+  "label": "Grosmont"
+ },
+ {
+  "value": "GSY",
+  "label": "Guiseley"
+ },
+ {
+  "value": "HFX",
+  "label": "Halifax"
+ },
+ {
+  "value": "HMM",
+  "label": "Hammerton"
+ },
+ {
+  "value": "HGT",
+  "label": "Harrogate"
+ },
+ {
+  "value": "HFS",
+  "label": "Hatfield & Stainforth"
+ },
+ {
+  "value": "HDY",
+  "label": "Headingley"
+ },
+ {
+  "value": "HBD",
+  "label": "Hebden Bridge"
+ },
+ {
+  "value": "HLD",
+  "label": "Hellifield"
+ },
+ {
+  "value": "HEL",
+  "label": "Hensall"
+ },
+ {
+  "value": "HES",
+  "label": "Hessle"
+ },
+ {
+  "value": "HOY",
+  "label": "Honley"
+ },
+ {
+  "value": "HBP",
+  "label": "Hornbeam Park"
+ },
+ {
+  "value": "HRS",
+  "label": "Horsforth"
+ },
+ {
+  "value": "HIR",
+  "label": "Horton-in-Ribblesdale"
+ },
+ {
+  "value": "HOW",
+  "label": "Howden"
+ },
+ {
+  "value": "HUD",
+  "label": "Huddersfield"
+ },
+ {
+  "value": "HUL",
+  "label": "Hull"
+ },
+ {
+  "value": "HUB",
+  "label": "Hunmanby"
+ },
+ {
+  "value": "HUT",
+  "label": "Hutton Cranswick"
+ },
+ {
+  "value": "ILK",
+  "label": "Ilkley"
+ },
+ {
+  "value": "KEI",
+  "label": "Keighley"
+ },
+ {
+  "value": "KLD",
+  "label": "Kildale"
+ },
+ {
+  "value": "KKS",
+  "label": "Kirk Sandall"
+ },
+ {
+  "value": "KLF",
+  "label": "Kirkstall Forge"
+ },
+ {
+  "value": "KIV",
+  "label": "Kiveton Bridge"
+ },
+ {
+  "value": "KVP",
+  "label": "Kiveton Park"
+ },
+ {
+  "value": "KNA",
+  "label": "Knaresborough"
+ },
+ {
+  "value": "KNO",
+  "label": "Knottingley"
+ },
+ {
+  "value": "LHM",
+  "label": "Lealholm"
+ },
+ {
+  "value": "LDS",
+  "label": "Leeds"
+ },
+ {
+  "value": "LCK",
+  "label": "Lockwood"
+ },
+ {
+  "value": "LPR",
+  "label": "Long Preston"
+ },
+ {
+  "value": "LMR",
+  "label": "Low Moor"
+ },
+ {
+  "value": "MLT",
+  "label": "Malton"
+ },
+ {
+  "value": "MSN",
+  "label": "Marsden"
+ },
+ {
+  "value": "MHS",
+  "label": "Meadowhall"
+ },
+ {
+  "value": "MNN",
+  "label": "Menston"
+ },
+ {
+  "value": "MEX",
+  "label": "Mexborough"
+ },
+ {
+  "value": "MIK",
+  "label": "Micklefield"
+ },
+ {
+  "value": "MIR",
+  "label": "Mirfield"
+ },
+ {
+  "value": "MRP",
+  "label": "Moorthorpe"
+ },
+ {
+  "value": "MLY",
+  "label": "Morley"
+ },
+ {
+  "value": "MYT",
+  "label": "Mytholmroyd"
+ },
+ {
+  "value": "NFN",
+  "label": "Nafferton"
+ },
+ {
+  "value": "NPD",
+  "label": "New Pudsey"
+ },
+ {
+  "value": "NOR",
+  "label": "Normanton"
+ },
+ {
+  "value": "NTR",
+  "label": "Northallerton"
+ },
+ {
+  "value": "OUT",
+  "label": "Outwood"
+ },
+ {
+  "value": "PNL",
+  "label": "Pannal"
+ },
+ {
+  "value": "PNS",
+  "label": "Penistone"
+ },
+ {
+  "value": "PFR",
+  "label": "Pontefract Baghill"
+ },
+ {
+  "value": "PFM",
+  "label": "Pontefract Monkhill"
+ },
+ {
+  "value": "POT",
+  "label": "Pontefract Tanshelf"
+ },
+ {
+  "value": "POP",
+  "label": "Poppleton"
+ },
+ {
+  "value": "RVN",
+  "label": "Ravensthorpe"
+ },
+ {
+  "value": "RWC",
+  "label": "Rawcliffe"
+ },
+ {
+  "value": "RHD",
+  "label": "Ribblehead"
+ },
+ {
+  "value": "RMC",
+  "label": "Rotherham Central"
+ },
+ {
+  "value": "RUS",
+  "label": "Ruswarp"
+ },
+ {
+  "value": "SAE",
+  "label": "Saltaire"
+ },
+ {
+  "value": "SAM",
+  "label": "Saltmarshe"
+ },
+ {
+  "value": "SNA",
+  "label": "Sandal & Agbrigg"
+ },
+ {
+  "value": "SCA",
+  "label": "Scarborough"
+ },
+ {
+  "value": "SEM",
+  "label": "Seamer"
+ },
+ {
+  "value": "SBY",
+  "label": "Selby"
+ },
+ {
+  "value": "SET",
+  "label": "Settle"
+ },
+ {
+  "value": "SHF",
+  "label": "Sheffield"
+ },
+ {
+  "value": "SPY",
+  "label": "Shepley"
+ },
+ {
+  "value": "SIE",
+  "label": "Sherburn-in-Elmet"
+ },
+ {
+  "value": "SHY",
+  "label": "Shipley"
+ },
+ {
+  "value": "SLK",
+  "label": "Silkstone Common"
+ },
+ {
+  "value": "SKI",
+  "label": "Skipton"
+ },
+ {
+  "value": "SWT",
+  "label": "Slaithwaite"
+ },
+ {
+  "value": "SLH",
+  "label": "Sleights"
+ },
+ {
+  "value": "SNI",
+  "label": "Snaith"
+ },
+ {
+  "value": "SES",
+  "label": "South Elmsall"
+ },
+ {
+  "value": "SOM",
+  "label": "South Milford"
+ },
+ {
+  "value": "SOW",
+  "label": "Sowerby Bridge"
+ },
+ {
+  "value": "SBE",
+  "label": "Starbeck"
+ },
+ {
+  "value": "SON",
+  "label": "Steeton & Silsden"
+ },
+ {
+  "value": "SSM",
+  "label": "Stocksmoor"
+ },
+ {
+  "value": "SHC",
+  "label": "Streethouse"
+ },
+ {
+  "value": "SWN",
+  "label": "Swinton (South Yorks)"
+ },
+ {
+  "value": "THI",
+  "label": "Thirsk"
+ },
+ {
+  "value": "TNN",
+  "label": "Thorne North"
+ },
+ {
+  "value": "TNS",
+  "label": "Thorne South"
+ },
+ {
+  "value": "THC",
+  "label": "Thurnscoe"
+ },
+ {
+  "value": "TOD",
+  "label": "Todmorden"
+ },
+ {
+  "value": "ULL",
+  "label": "Ulleskelf"
+ },
+ {
+  "value": "WKK",
+  "label": "Wakefield Kirkgate"
+ },
+ {
+  "value": "WKF",
+  "label": "Wakefield Westgate"
+ },
+ {
+  "value": "WDN",
+  "label": "Walsden"
+ },
+ {
+  "value": "WET",
+  "label": "Weeton"
+ },
+ {
+  "value": "WTB",
+  "label": "Whitby"
+ },
+ {
+  "value": "WBD",
+  "label": "Whitley Bridge"
+ },
+ {
+  "value": "WOM",
+  "label": "Wombwell"
+ },
+ {
+  "value": "WDH",
+  "label": "Woodhouse"
+ },
+ {
+  "value": "WDS",
+  "label": "Woodlesford"
+ },
+ {
+  "value": "WRS",
+  "label": "Wressle"
+ },
+ {
+  "value": "YRK",
+  "label": "York"
+ }
+]

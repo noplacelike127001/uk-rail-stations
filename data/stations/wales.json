@@ -1,0 +1,910 @@
+[
+ {
+  "value": "ABE",
+  "label": "Aber"
+ },
+ {
+  "value": "ACY",
+  "label": "Abercynon"
+ },
+ {
+  "value": "ABA",
+  "label": "Aberdare"
+ },
+ {
+  "value": "AVY",
+  "label": "Aberdovey"
+ },
+ {
+  "value": "ABH",
+  "label": "Abererch"
+ },
+ {
+  "value": "AGV",
+  "label": "Abergavenny"
+ },
+ {
+  "value": "AGL",
+  "label": "Abergele & Pensarn"
+ },
+ {
+  "value": "AYW",
+  "label": "Aberystwyth"
+ },
+ {
+  "value": "AMF",
+  "label": "Ammanford"
+ },
+ {
+  "value": "BAJ",
+  "label": "Baglan"
+ },
+ {
+  "value": "BNG",
+  "label": "Bangor (Gwynedd)"
+ },
+ {
+  "value": "BGD",
+  "label": "Bargoed"
+ },
+ {
+  "value": "BRM",
+  "label": "Barmouth"
+ },
+ {
+  "value": "BRY",
+  "label": "Barry"
+ },
+ {
+  "value": "BYD",
+  "label": "Barry Docks"
+ },
+ {
+  "value": "BYI",
+  "label": "Barry Island"
+ },
+ {
+  "value": "BYC",
+  "label": "Betws-y-Coed"
+ },
+ {
+  "value": "BCG",
+  "label": "Birchgrove"
+ },
+ {
+  "value": "BFF",
+  "label": "Blaenau Ffestiniog"
+ },
+ {
+  "value": "BOR",
+  "label": "Bodorgan"
+ },
+ {
+  "value": "BRH",
+  "label": "Borth"
+ },
+ {
+  "value": "BOW",
+  "label": "Bow Street"
+ },
+ {
+  "value": "BGN",
+  "label": "Bridgend"
+ },
+ {
+  "value": "BHD",
+  "label": "Brithdir"
+ },
+ {
+  "value": "BNF",
+  "label": "Briton Ferry"
+ },
+ {
+  "value": "BCK",
+  "label": "Buckley"
+ },
+ {
+  "value": "BHR",
+  "label": "Builth Road"
+ },
+ {
+  "value": "BUN",
+  "label": "Butetown"
+ },
+ {
+  "value": "BYE",
+  "label": "Bynea"
+ },
+ {
+  "value": "CAD",
+  "label": "Cadoxton"
+ },
+ {
+  "value": "CGW",
+  "label": "Caergwrle"
+ },
+ {
+  "value": "CPH",
+  "label": "Caerphilly"
+ },
+ {
+  "value": "CWS",
+  "label": "Caersws"
+ },
+ {
+  "value": "CDT",
+  "label": "Caldicot"
+ },
+ {
+  "value": "CDB",
+  "label": "Cardiff Bay"
+ },
+ {
+  "value": "CDF",
+  "label": "Cardiff Central"
+ },
+ {
+  "value": "CDQ",
+  "label": "Cardiff Queen Street"
+ },
+ {
+  "value": "CMN",
+  "label": "Carmarthen"
+ },
+ {
+  "value": "CYS",
+  "label": "Cathays"
+ },
+ {
+  "value": "CYB",
+  "label": "Cefn-y-Bedd"
+ },
+ {
+  "value": "CPW",
+  "label": "Chepstow"
+ },
+ {
+  "value": "CRK",
+  "label": "Chirk"
+ },
+ {
+  "value": "CIM",
+  "label": "Cilmeri"
+ },
+ {
+  "value": "CLR",
+  "label": "Clarbeston Road"
+ },
+ {
+  "value": "CUW",
+  "label": "Clunderwen"
+ },
+ {
+  "value": "CGN",
+  "label": "Cogan"
+ },
+ {
+  "value": "CWB",
+  "label": "Colwyn Bay"
+ },
+ {
+  "value": "CNW",
+  "label": "Conwy"
+ },
+ {
+  "value": "COY",
+  "label": "Coryton"
+ },
+ {
+  "value": "CCC",
+  "label": "Criccieth"
+ },
+ {
+  "value": "CKY",
+  "label": "Crosskeys"
+ },
+ {
+  "value": "CMH",
+  "label": "Cwmbach"
+ },
+ {
+  "value": "CWM",
+  "label": "Cwmbran"
+ },
+ {
+  "value": "CYN",
+  "label": "Cynghordy"
+ },
+ {
+  "value": "DCT",
+  "label": "Danescourt"
+ },
+ {
+  "value": "DGY",
+  "label": "Deganwy"
+ },
+ {
+  "value": "DMG",
+  "label": "Dinas (Rhondda)"
+ },
+ {
+  "value": "DNS",
+  "label": "Dinas Powys"
+ },
+ {
+  "value": "DGL",
+  "label": "Dingle Road"
+ },
+ {
+  "value": "DOL",
+  "label": "Dolau"
+ },
+ {
+  "value": "DLG",
+  "label": "Dolgarrog"
+ },
+ {
+  "value": "DWD",
+  "label": "Dolwyddelan"
+ },
+ {
+  "value": "DVY",
+  "label": "Dovey Junction"
+ },
+ {
+  "value": "DYF",
+  "label": "Dyffryn Ardudwy"
+ },
+ {
+  "value": "EBK",
+  "label": "Eastbrook"
+ },
+ {
+  "value": "EBV",
+  "label": "Ebbw Vale Parkway"
+ },
+ {
+  "value": "EBB",
+  "label": "Ebbw Vale Town"
+ },
+ {
+  "value": "ECP",
+  "label": "Energlyn & Churchill Park"
+ },
+ {
+  "value": "FRB",
+  "label": "Fairbourne"
+ },
+ {
+  "value": "FRW",
+  "label": "Fairwater"
+ },
+ {
+  "value": "FER",
+  "label": "Fernhill"
+ },
+ {
+  "value": "FYS",
+  "label": "Ferryside"
+ },
+ {
+  "value": "FFA",
+  "label": "Ffairfach"
+ },
+ {
+  "value": "FGW",
+  "label": "Fishguard & Goodwick"
+ },
+ {
+  "value": "FGH",
+  "label": "Fishguard Harbour"
+ },
+ {
+  "value": "FLN",
+  "label": "Flint"
+ },
+ {
+  "value": "GMG",
+  "label": "Garth (Bridgend)"
+ },
+ {
+  "value": "GTH",
+  "label": "Garth (Powys)"
+ },
+ {
+  "value": "GFF",
+  "label": "Gilfach Fargoed"
+ },
+ {
+  "value": "GCW",
+  "label": "Glan Conwy"
+ },
+ {
+  "value": "GWN",
+  "label": "Gowerton"
+ },
+ {
+  "value": "GTN",
+  "label": "Grangetown (Cardiff)"
+ },
+ {
+  "value": "GWE",
+  "label": "Gwersyllt"
+ },
+ {
+  "value": "HRL",
+  "label": "Harlech"
+ },
+ {
+  "value": "HVF",
+  "label": "Haverfordwest"
+ },
+ {
+  "value": "HWD",
+  "label": "Hawarden"
+ },
+ {
+  "value": "HWB",
+  "label": "Hawarden Bridge"
+ },
+ {
+  "value": "HHL",
+  "label": "Heath High Level"
+ },
+ {
+  "value": "HLL",
+  "label": "Heath Low Level"
+ },
+ {
+  "value": "HNG",
+  "label": "Hengoed"
+ },
+ {
+  "value": "HHD",
+  "label": "Holyhead"
+ },
+ {
+  "value": "HPE",
+  "label": "Hope (Flintshire)"
+ },
+ {
+  "value": "JOH",
+  "label": "Johnston (Pembrokeshire)"
+ },
+ {
+  "value": "KWL",
+  "label": "Kidwelly"
+ },
+ {
+  "value": "KGT",
+  "label": "Kilgetty"
+ },
+ {
+  "value": "KNU",
+  "label": "Knucklas"
+ },
+ {
+  "value": "LAM",
+  "label": "Lamphey"
+ },
+ {
+  "value": "LVT",
+  "label": "Lisvane & Thornhill"
+ },
+ {
+  "value": "LLA",
+  "label": "Llanaber"
+ },
+ {
+  "value": "LBR",
+  "label": "Llanbedr"
+ },
+ {
+  "value": "LLT",
+  "label": "Llanbister Road"
+ },
+ {
+  "value": "LNB",
+  "label": "Llanbradach"
+ },
+ {
+  "value": "LLN",
+  "label": "Llandaf"
+ },
+ {
+  "value": "LDN",
+  "label": "Llandanwg"
+ },
+ {
+  "value": "LLC",
+  "label": "Llandecwyn"
+ },
+ {
+  "value": "LLL",
+  "label": "Llandeilo"
+ },
+ {
+  "value": "LLV",
+  "label": "Llandovery"
+ },
+ {
+  "value": "LLO",
+  "label": "Llandrindod"
+ },
+ {
+  "value": "LLD",
+  "label": "Llandudno"
+ },
+ {
+  "value": "LLJ",
+  "label": "Llandudno Junction"
+ },
+ {
+  "value": "LLI",
+  "label": "Llandybie"
+ },
+ {
+  "value": "LLE",
+  "label": "Llanelli"
+ },
+ {
+  "value": "LLF",
+  "label": "Llanfairfechan"
+ },
+ {
+  "value": "LPG",
+  "label": "Llanfairpwll"
+ },
+ {
+  "value": "LLG",
+  "label": "Llangadog"
+ },
+ {
+  "value": "LLM",
+  "label": "Llangammarch"
+ },
+ {
+  "value": "LLH",
+  "label": "Llangennech"
+ },
+ {
+  "value": "LGO",
+  "label": "Llangynllo"
+ },
+ {
+  "value": "LLR",
+  "label": "Llanharan"
+ },
+ {
+  "value": "LTH",
+  "label": "Llanhilleth"
+ },
+ {
+  "value": "LLS",
+  "label": "Llanishen"
+ },
+ {
+  "value": "LWR",
+  "label": "Llanrwst"
+ },
+ {
+  "value": "LAS",
+  "label": "Llansamlet"
+ },
+ {
+  "value": "LWM",
+  "label": "Llantwit Major"
+ },
+ {
+  "value": "LNR",
+  "label": "Llanwrda"
+ },
+ {
+  "value": "LNW",
+  "label": "Llanwrtyd"
+ },
+ {
+  "value": "LLW",
+  "label": "Llwyngwril"
+ },
+ {
+  "value": "LLY",
+  "label": "Llwynypia"
+ },
+ {
+  "value": "MCN",
+  "label": "Machynlleth"
+ },
+ {
+  "value": "MST",
+  "label": "Maesteg"
+ },
+ {
+  "value": "MEW",
+  "label": "Maesteg (Ewenny Road)"
+ },
+ {
+  "value": "MRB",
+  "label": "Manorbier"
+ },
+ {
+  "value": "MER",
+  "label": "Merthyr Tydfil"
+ },
+ {
+  "value": "MEV",
+  "label": "Merthyr Vale"
+ },
+ {
+  "value": "MFH",
+  "label": "Milford Haven"
+ },
+ {
+  "value": "MFF",
+  "label": "Minffordd"
+ },
+ {
+  "value": "MFD",
+  "label": "Minffordd Ffestiniog"
+ },
+ {
+  "value": "MFA",
+  "label": "Morfa Mawddach"
+ },
+ {
+  "value": "MTA",
+  "label": "Mountain Ash"
+ },
+ {
+  "value": "NAR",
+  "label": "Narberth"
+ },
+ {
+  "value": "NTH",
+  "label": "Neath"
+ },
+ {
+  "value": "NBE",
+  "label": "Newbridge"
+ },
+ {
+  "value": "NWP",
+  "label": "Newport (S Wales)"
+ },
+ {
+  "value": "NWT",
+  "label": "Newtown (Powys)"
+ },
+ {
+  "value": "NNP",
+  "label": "Ninian Park"
+ },
+ {
+  "value": "NLR",
+  "label": "North Llanrwst"
+ },
+ {
+  "value": "PTF",
+  "label": "Pantyffynnon"
+ },
+ {
+  "value": "PBY",
+  "label": "Pembrey & Burry Port"
+ },
+ {
+  "value": "PMB",
+  "label": "Pembroke"
+ },
+ {
+  "value": "PMD",
+  "label": "Pembroke Dock"
+ },
+ {
+  "value": "PNY",
+  "label": "Pen-y-Bont"
+ },
+ {
+  "value": "PNA",
+  "label": "Penally"
+ },
+ {
+  "value": "PEN",
+  "label": "Penarth"
+ },
+ {
+  "value": "PCD",
+  "label": "Pencoed"
+ },
+ {
+  "value": "PGM",
+  "label": "Pengam"
+ },
+ {
+  "value": "PHG",
+  "label": "Penhelig"
+ },
+ {
+  "value": "PMW",
+  "label": "Penmaenmawr"
+ },
+ {
+  "value": "PER",
+  "label": "Penrhiwceiber"
+ },
+ {
+  "value": "PRH",
+  "label": "Penrhyndeudraeth"
+ },
+ {
+  "value": "PES",
+  "label": "Pensarn (Gwynedd)"
+ },
+ {
+  "value": "PTB",
+  "label": "Pentre-Bach"
+ },
+ {
+  "value": "PNC",
+  "label": "Penychain"
+ },
+ {
+  "value": "PNF",
+  "label": "Penyffordd"
+ },
+ {
+  "value": "PYP",
+  "label": "Pont-y-Pant"
+ },
+ {
+  "value": "PTD",
+  "label": "Pontarddulais"
+ },
+ {
+  "value": "PLT",
+  "label": "Pontlottyn"
+ },
+ {
+  "value": "PYC",
+  "label": "Pontyclun"
+ },
+ {
+  "value": "PPL",
+  "label": "Pontypool & New Inn"
+ },
+ {
+  "value": "PPD",
+  "label": "Pontypridd"
+ },
+ {
+  "value": "PTA",
+  "label": "Port Talbot Parkway"
+ },
+ {
+  "value": "POR",
+  "label": "Porth"
+ },
+ {
+  "value": "PTM",
+  "label": "Porthmadog"
+ },
+ {
+  "value": "PMG",
+  "label": "Porthmadog Harbour Ffestiniog"
+ },
+ {
+  "value": "PRT",
+  "label": "Prestatyn"
+ },
+ {
+  "value": "PWL",
+  "label": "Pwllheli"
+ },
+ {
+  "value": "PYE",
+  "label": "Pye Corner"
+ },
+ {
+  "value": "PYL",
+  "label": "Pyle"
+ },
+ {
+  "value": "QYD",
+  "label": "Quakers Yard"
+ },
+ {
+  "value": "RDR",
+  "label": "Radyr"
+ },
+ {
+  "value": "RHI",
+  "label": "Rhiwbina"
+ },
+ {
+  "value": "RIA",
+  "label": "Rhoose"
+ },
+ {
+  "value": "RHO",
+  "label": "Rhosneigr"
+ },
+ {
+  "value": "RHL",
+  "label": "Rhyl"
+ },
+ {
+  "value": "RHY",
+  "label": "Rhymney"
+ },
+ {
+  "value": "RCA",
+  "label": "Risca & Pontymister"
+ },
+ {
+  "value": "ROR",
+  "label": "Rogerstone"
+ },
+ {
+  "value": "RMB",
+  "label": "Roman Bridge"
+ },
+ {
+  "value": "RUA",
+  "label": "Ruabon"
+ },
+ {
+  "value": "SRR",
+  "label": "Sarn"
+ },
+ {
+  "value": "SDF",
+  "label": "Saundersfoot"
+ },
+ {
+  "value": "STJ",
+  "label": "Severn Tunnel Junction"
+ },
+ {
+  "value": "SHT",
+  "label": "Shotton"
+ },
+ {
+  "value": "SKE",
+  "label": "Skewen"
+ },
+ {
+  "value": "SUG",
+  "label": "Sugar Loaf"
+ },
+ {
+  "value": "SWA",
+  "label": "Swansea"
+ },
+ {
+  "value": "TAF",
+  "label": "Taffs Well"
+ },
+ {
+  "value": "TLC",
+  "label": "Tal-y-Cafn"
+ },
+ {
+  "value": "TAL",
+  "label": "Talsarnau"
+ },
+ {
+  "value": "TLB",
+  "label": "Talybont"
+ },
+ {
+  "value": "TYB",
+  "label": "Tan-y-Bwlch Ffestiniog"
+ },
+ {
+  "value": "TEN",
+  "label": "Tenby"
+ },
+ {
+  "value": "TIR",
+  "label": "Tir-phil"
+ },
+ {
+  "value": "TPN",
+  "label": "Ton Pentre"
+ },
+ {
+  "value": "TDU",
+  "label": "Tondu"
+ },
+ {
+  "value": "TNF",
+  "label": "Tonfanau"
+ },
+ {
+  "value": "TNP",
+  "label": "Tonypandy"
+ },
+ {
+  "value": "TRF",
+  "label": "Trefforest"
+ },
+ {
+  "value": "TRE",
+  "label": "Trefforest Estate"
+ },
+ {
+  "value": "TRH",
+  "label": "Trehafod"
+ },
+ {
+  "value": "TRB",
+  "label": "Treherbert"
+ },
+ {
+  "value": "TRY",
+  "label": "Treorchy"
+ },
+ {
+  "value": "TRD",
+  "label": "Troed-y-Rhiw"
+ },
+ {
+  "value": "TYC",
+  "label": "Ty Croes"
+ },
+ {
+  "value": "TGS",
+  "label": "Ty Glas"
+ },
+ {
+  "value": "TYG",
+  "label": "Tygwyn"
+ },
+ {
+  "value": "TYW",
+  "label": "Tywyn"
+ },
+ {
+  "value": "VAL",
+  "label": "Valley"
+ },
+ {
+  "value": "WNG",
+  "label": "Waun-gron Park"
+ },
+ {
+  "value": "WLP",
+  "label": "Welshpool"
+ },
+ {
+  "value": "WHT",
+  "label": "Whitchurch (Cardiff)"
+ },
+ {
+  "value": "WTL",
+  "label": "Whitland"
+ },
+ {
+  "value": "WMI",
+  "label": "Wildmill"
+ },
+ {
+  "value": "WXC",
+  "label": "Wrexham Central"
+ },
+ {
+  "value": "WRX",
+  "label": "Wrexham General"
+ },
+ {
+  "value": "YNW",
+  "label": "Ynyswen"
+ },
+ {
+  "value": "YSM",
+  "label": "Ystrad Mynach"
+ },
+ {
+  "value": "YSR",
+  "label": "Ystrad Rhondda"
+ }
+]

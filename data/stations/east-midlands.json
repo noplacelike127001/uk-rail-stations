@@ -1,0 +1,522 @@
+[
+ {
+  "value": "ALF",
+  "label": "Alfreton"
+ },
+ {
+  "value": "ALP",
+  "label": "Althorpe"
+ },
+ {
+  "value": "AMB",
+  "label": "Ambergate"
+ },
+ {
+  "value": "ANC",
+  "label": "Ancaster"
+ },
+ {
+  "value": "ALK",
+  "label": "Aslockton"
+ },
+ {
+  "value": "ATB",
+  "label": "Attenborough"
+ },
+ {
+  "value": "BAM",
+  "label": "Bamford"
+ },
+ {
+  "value": "BTB",
+  "label": "Barnetby"
+ },
+ {
+  "value": "BAV",
+  "label": "Barrow Haven"
+ },
+ {
+  "value": "BWS",
+  "label": "Barrow upon Soar"
+ },
+ {
+  "value": "BAU",
+  "label": "Barton-on-Humber"
+ },
+ {
+  "value": "BEE",
+  "label": "Beeston"
+ },
+ {
+  "value": "BLP",
+  "label": "Belper"
+ },
+ {
+  "value": "BIN",
+  "label": "Bingham"
+ },
+ {
+  "value": "BSB",
+  "label": "Bleasby"
+ },
+ {
+  "value": "BSN",
+  "label": "Boston"
+ },
+ {
+  "value": "BTF",
+  "label": "Bottesford"
+ },
+ {
+  "value": "BGG",
+  "label": "Brigg"
+ },
+ {
+  "value": "BLW",
+  "label": "Bulwell"
+ },
+ {
+  "value": "BUJ",
+  "label": "Burton Joyce"
+ },
+ {
+  "value": "BUX",
+  "label": "Buxton"
+ },
+ {
+  "value": "CTO",
+  "label": "Carlton"
+ },
+ {
+  "value": "CEF",
+  "label": "Chapel-en-le-Frith"
+ },
+ {
+  "value": "CHD",
+  "label": "Chesterfield"
+ },
+ {
+  "value": "CLY",
+  "label": "Chinley"
+ },
+ {
+  "value": "CLE",
+  "label": "Cleethorpes"
+ },
+ {
+  "value": "CLM",
+  "label": "Collingham"
+ },
+ {
+  "value": "COR",
+  "label": "Corby"
+ },
+ {
+  "value": "CWD",
+  "label": "Creswell (Derbys)"
+ },
+ {
+  "value": "CMF",
+  "label": "Cromford"
+ },
+ {
+  "value": "CWE",
+  "label": "Crowle"
+ },
+ {
+  "value": "DBY",
+  "label": "Derby"
+ },
+ {
+  "value": "DTG",
+  "label": "Dinting"
+ },
+ {
+  "value": "DVH",
+  "label": "Dove Holes"
+ },
+ {
+  "value": "DRO",
+  "label": "Dronfield"
+ },
+ {
+  "value": "DFI",
+  "label": "Duffield"
+ },
+ {
+  "value": "EMD",
+  "label": "East Midlands Parkway"
+ },
+ {
+  "value": "EDL",
+  "label": "Edale"
+ },
+ {
+  "value": "ELO",
+  "label": "Elton & Orston"
+ },
+ {
+  "value": "FSK",
+  "label": "Fiskerton"
+ },
+ {
+  "value": "FNV",
+  "label": "Furness Vale"
+ },
+ {
+  "value": "GNB",
+  "label": "Gainsborough Central"
+ },
+ {
+  "value": "GBL",
+  "label": "Gainsborough Lea Road"
+ },
+ {
+  "value": "GLO",
+  "label": "Glossop"
+ },
+ {
+  "value": "GOX",
+  "label": "Goxhill"
+ },
+ {
+  "value": "GRA",
+  "label": "Grantham"
+ },
+ {
+  "value": "GCT",
+  "label": "Great Coates"
+ },
+ {
+  "value": "GMD",
+  "label": "Grimsby Docks"
+ },
+ {
+  "value": "GMB",
+  "label": "Grimsby Town"
+ },
+ {
+  "value": "GRN",
+  "label": "Grindleford"
+ },
+ {
+  "value": "HAB",
+  "label": "Habrough"
+ },
+ {
+  "value": "HDF",
+  "label": "Hadfield"
+ },
+ {
+  "value": "HSG",
+  "label": "Hathersage"
+ },
+ {
+  "value": "HVN",
+  "label": "Havenhouse"
+ },
+ {
+  "value": "HLI",
+  "label": "Healing"
+ },
+ {
+  "value": "HEC",
+  "label": "Heckington"
+ },
+ {
+  "value": "HNK",
+  "label": "Hinckley"
+ },
+ {
+  "value": "HOP",
+  "label": "Hope (Derbyshire)"
+ },
+ {
+  "value": "HBB",
+  "label": "Hubberts Bridge"
+ },
+ {
+  "value": "HKN",
+  "label": "Hucknall"
+ },
+ {
+  "value": "HKM",
+  "label": "Hykeham"
+ },
+ {
+  "value": "ILN",
+  "label": "Ilkeston"
+ },
+ {
+  "value": "KET",
+  "label": "Kettering"
+ },
+ {
+  "value": "KGS",
+  "label": "Kings Sutton"
+ },
+ {
+  "value": "KKB",
+  "label": "Kirkby in Ashfield"
+ },
+ {
+  "value": "KTL",
+  "label": "Kirton Lindsey"
+ },
+ {
+  "value": "LGM",
+  "label": "Langley Mill"
+ },
+ {
+  "value": "LAG",
+  "label": "Langwith - Whaley Thorns"
+ },
+ {
+  "value": "LEI",
+  "label": "Leicester"
+ },
+ {
+  "value": "LCN",
+  "label": "Lincoln Central"
+ },
+ {
+  "value": "LBK",
+  "label": "Long Buckby"
+ },
+ {
+  "value": "LGE",
+  "label": "Long Eaton"
+ },
+ {
+  "value": "LBO",
+  "label": "Loughborough (Leics)"
+ },
+ {
+  "value": "LOW",
+  "label": "Lowdham"
+ },
+ {
+  "value": "MFT",
+  "label": "Mansfield"
+ },
+ {
+  "value": "MSW",
+  "label": "Mansfield Woodhouse"
+ },
+ {
+  "value": "MHR",
+  "label": "Market Harborough"
+ },
+ {
+  "value": "MKR",
+  "label": "Market Rasen"
+ },
+ {
+  "value": "MAT",
+  "label": "Matlock"
+ },
+ {
+  "value": "MTB",
+  "label": "Matlock Bath"
+ },
+ {
+  "value": "MMO",
+  "label": "Melton Mowbray"
+ },
+ {
+  "value": "MGM",
+  "label": "Metheringham"
+ },
+ {
+  "value": "NBR",
+  "label": "Narborough"
+ },
+ {
+  "value": "NET",
+  "label": "Netherfield"
+ },
+ {
+  "value": "NCE",
+  "label": "New Clee"
+ },
+ {
+  "value": "NHL",
+  "label": "New Holland"
+ },
+ {
+  "value": "NMC",
+  "label": "New Mills Central"
+ },
+ {
+  "value": "NMN",
+  "label": "New Mills Newtown"
+ },
+ {
+  "value": "NCT",
+  "label": "Newark Castle"
+ },
+ {
+  "value": "NNG",
+  "label": "Newark North Gate"
+ },
+ {
+  "value": "NSD",
+  "label": "Newstead"
+ },
+ {
+  "value": "NMP",
+  "label": "Northampton"
+ },
+ {
+  "value": "NOT",
+  "label": "Nottingham"
+ },
+ {
+  "value": "OKM",
+  "label": "Oakham"
+ },
+ {
+  "value": "PEA",
+  "label": "Peartree"
+ },
+ {
+  "value": "PBO",
+  "label": "Peterborough"
+ },
+ {
+  "value": "RDF",
+  "label": "Radcliffe (Notts)"
+ },
+ {
+  "value": "RAU",
+  "label": "Rauceby"
+ },
+ {
+  "value": "RET",
+  "label": "Retford"
+ },
+ {
+  "value": "REL",
+  "label": "Retford Low Level"
+ },
+ {
+  "value": "ROL",
+  "label": "Rolleston"
+ },
+ {
+  "value": "RKT",
+  "label": "Ruskington"
+ },
+ {
+  "value": "SXY",
+  "label": "Saxilby"
+ },
+ {
+  "value": "SCU",
+  "label": "Scunthorpe"
+ },
+ {
+  "value": "SHB",
+  "label": "Shirebrook"
+ },
+ {
+  "value": "SRO",
+  "label": "Shireoaks"
+ },
+ {
+  "value": "SIL",
+  "label": "Sileby"
+ },
+ {
+  "value": "SKG",
+  "label": "Skegness"
+ },
+ {
+  "value": "SLR",
+  "label": "Sleaford"
+ },
+ {
+  "value": "SWS",
+  "label": "South Wigston"
+ },
+ {
+  "value": "SPA",
+  "label": "Spalding"
+ },
+ {
+  "value": "SPO",
+  "label": "Spondon"
+ },
+ {
+  "value": "SLL",
+  "label": "Stallingborough"
+ },
+ {
+  "value": "SMD",
+  "label": "Stamford"
+ },
+ {
+  "value": "SPK",
+  "label": "Sutton Parkway"
+ },
+ {
+  "value": "SWD",
+  "label": "Swinderby"
+ },
+ {
+  "value": "SWE",
+  "label": "Swineshead"
+ },
+ {
+  "value": "SYS",
+  "label": "Syston"
+ },
+ {
+  "value": "TNA",
+  "label": "Thornton Abbey"
+ },
+ {
+  "value": "TPC",
+  "label": "Thorpe Culvert"
+ },
+ {
+  "value": "THU",
+  "label": "Thurgarton"
+ },
+ {
+  "value": "TUT",
+  "label": "Tutbury & Hatton"
+ },
+ {
+  "value": "ULC",
+  "label": "Ulceby"
+ },
+ {
+  "value": "WFL",
+  "label": "Wainfleet"
+ },
+ {
+  "value": "WEL",
+  "label": "Wellingborough"
+ },
+ {
+  "value": "WBR",
+  "label": "Whaley Bridge"
+ },
+ {
+  "value": "WTS",
+  "label": "Whatstandwell"
+ },
+ {
+  "value": "WWL",
+  "label": "Whitwell (Derbys)"
+ },
+ {
+  "value": "WIL",
+  "label": "Willington"
+ },
+ {
+  "value": "WRK",
+  "label": "Worksop"
+ }
+]

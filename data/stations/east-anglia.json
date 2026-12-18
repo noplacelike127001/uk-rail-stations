@@ -1,0 +1,310 @@
+[
+ {
+  "value": "ACL",
+  "label": "Acle"
+ },
+ {
+  "value": "AWM",
+  "label": "Ashwell & Morden"
+ },
+ {
+  "value": "ATL",
+  "label": "Attleborough"
+ },
+ {
+  "value": "BCC",
+  "label": "Beccles"
+ },
+ {
+  "value": "BYA",
+  "label": "Berney Arms"
+ },
+ {
+  "value": "BRP",
+  "label": "Brampton (Suffolk)"
+ },
+ {
+  "value": "BND",
+  "label": "Brandon"
+ },
+ {
+  "value": "BDA",
+  "label": "Brundall"
+ },
+ {
+  "value": "BGA",
+  "label": "Brundall Gardens"
+ },
+ {
+  "value": "BUC",
+  "label": "Buckenham"
+ },
+ {
+  "value": "BSE",
+  "label": "Bury St Edmunds"
+ },
+ {
+  "value": "CBG",
+  "label": "Cambridge"
+ },
+ {
+  "value": "CMB",
+  "label": "Cambridge North"
+ },
+ {
+  "value": "CMS",
+  "label": "Cambridge South"
+ },
+ {
+  "value": "CNY",
+  "label": "Cantley"
+ },
+ {
+  "value": "CMR",
+  "label": "Cromer"
+ },
+ {
+  "value": "DSM",
+  "label": "Darsham"
+ },
+ {
+  "value": "DBR",
+  "label": "Derby Road (Ipswich)"
+ },
+ {
+  "value": "DIS",
+  "label": "Diss"
+ },
+ {
+  "value": "DOW",
+  "label": "Downham Market"
+ },
+ {
+  "value": "DUL",
+  "label": "Dullingham"
+ },
+ {
+  "value": "ECS",
+  "label": "Eccles Road"
+ },
+ {
+  "value": "ESW",
+  "label": "Elmswell"
+ },
+ {
+  "value": "ELY",
+  "label": "Ely"
+ },
+ {
+  "value": "FLX",
+  "label": "Felixstowe"
+ },
+ {
+  "value": "FXN",
+  "label": "Foxton"
+ },
+ {
+  "value": "GYM",
+  "label": "Great Yarmouth"
+ },
+ {
+  "value": "GNT",
+  "label": "Gunton"
+ },
+ {
+  "value": "HAD",
+  "label": "Haddiscoe"
+ },
+ {
+  "value": "HAS",
+  "label": "Halesworth"
+ },
+ {
+  "value": "HRD",
+  "label": "Harling Road"
+ },
+ {
+  "value": "HXM",
+  "label": "Hoveton & Wroxham"
+ },
+ {
+  "value": "HUN",
+  "label": "Huntingdon"
+ },
+ {
+  "value": "IPS",
+  "label": "Ipswich"
+ },
+ {
+  "value": "KNE",
+  "label": "Kennett"
+ },
+ {
+  "value": "KLN",
+  "label": "Kings Lynn"
+ },
+ {
+  "value": "LAK",
+  "label": "Lakenheath"
+ },
+ {
+  "value": "LGD",
+  "label": "Lingwood"
+ },
+ {
+  "value": "LTP",
+  "label": "Littleport"
+ },
+ {
+  "value": "LWT",
+  "label": "Lowestoft"
+ },
+ {
+  "value": "MNE",
+  "label": "Manea"
+ },
+ {
+  "value": "MCH",
+  "label": "March"
+ },
+ {
+  "value": "MEL",
+  "label": "Meldreth"
+ },
+ {
+  "value": "MES",
+  "label": "Melton (Suffolk)"
+ },
+ {
+  "value": "NMT",
+  "label": "Needham Market"
+ },
+ {
+  "value": "NMK",
+  "label": "Newmarket"
+ },
+ {
+  "value": "NWA",
+  "label": "North Walsham"
+ },
+ {
+  "value": "NRW",
+  "label": "Norwich"
+ },
+ {
+  "value": "OUN",
+  "label": "Oulton Broad North"
+ },
+ {
+  "value": "OUS",
+  "label": "Oulton Broad South"
+ },
+ {
+  "value": "REE",
+  "label": "Reedham (Norfolk)"
+ },
+ {
+  "value": "RNR",
+  "label": "Roughton Road"
+ },
+ {
+  "value": "SAH",
+  "label": "Salhouse"
+ },
+ {
+  "value": "SAX",
+  "label": "Saxmundham"
+ },
+ {
+  "value": "SED",
+  "label": "Shelford (Cambs)"
+ },
+ {
+  "value": "STH",
+  "label": "Shepreth"
+ },
+ {
+  "value": "SHM",
+  "label": "Sheringham"
+ },
+ {
+  "value": "SPP",
+  "label": "Shippea Hill"
+ },
+ {
+  "value": "SOJ",
+  "label": "Soham"
+ },
+ {
+  "value": "SYT",
+  "label": "Somerleyton"
+ },
+ {
+  "value": "SPN",
+  "label": "Spooner Row"
+ },
+ {
+  "value": "SNO",
+  "label": "St Neots"
+ },
+ {
+  "value": "SMK",
+  "label": "Stowmarket"
+ },
+ {
+  "value": "SUY",
+  "label": "Sudbury (Suffolk)"
+ },
+ {
+  "value": "TTF",
+  "label": "Thetford"
+ },
+ {
+  "value": "TRS",
+  "label": "Thurston"
+ },
+ {
+  "value": "TRM",
+  "label": "Trimley"
+ },
+ {
+  "value": "WBC",
+  "label": "Waterbeach"
+ },
+ {
+  "value": "WTG",
+  "label": "Watlington"
+ },
+ {
+  "value": "WRN",
+  "label": "West Runton"
+ },
+ {
+  "value": "WFI",
+  "label": "Westerfield"
+ },
+ {
+  "value": "WLE",
+  "label": "Whittlesea"
+ },
+ {
+  "value": "WLF",
+  "label": "Whittlesford Parkway"
+ },
+ {
+  "value": "WCM",
+  "label": "Wickham Market"
+ },
+ {
+  "value": "WDB",
+  "label": "Woodbridge"
+ },
+ {
+  "value": "WRT",
+  "label": "Worstead"
+ },
+ {
+  "value": "WMD",
+  "label": "Wymondham"
+ }
+]

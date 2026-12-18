@@ -1,0 +1,666 @@
+[
+ {
+  "value": "ACG",
+  "label": "Acocks Green"
+ },
+ {
+  "value": "ADD",
+  "label": "Adderley Park"
+ },
+ {
+  "value": "ALB",
+  "label": "Albrighton"
+ },
+ {
+  "value": "ALV",
+  "label": "Alvechurch"
+ },
+ {
+  "value": "AST",
+  "label": "Aston"
+ },
+ {
+  "value": "ATH",
+  "label": "Atherstone"
+ },
+ {
+  "value": "BRT",
+  "label": "Barlaston"
+ },
+ {
+  "value": "BTG",
+  "label": "Barnt Green"
+ },
+ {
+  "value": "BER",
+  "label": "Bearley"
+ },
+ {
+  "value": "BEH",
+  "label": "Bedworth"
+ },
+ {
+  "value": "BKW",
+  "label": "Berkswell"
+ },
+ {
+  "value": "BEP",
+  "label": "Bermuda Park"
+ },
+ {
+  "value": "BSC",
+  "label": "Bescot Stadium"
+ },
+ {
+  "value": "BBK",
+  "label": "Bilbrook"
+ },
+ {
+  "value": "BHI",
+  "label": "Birmingham International"
+ },
+ {
+  "value": "BMO",
+  "label": "Birmingham Moor Street"
+ },
+ {
+  "value": "BHM",
+  "label": "Birmingham New Street"
+ },
+ {
+  "value": "BSW",
+  "label": "Birmingham Snow Hill"
+ },
+ {
+  "value": "BKT",
+  "label": "Blake Street"
+ },
+ {
+  "value": "BKD",
+  "label": "Blakedown"
+ },
+ {
+  "value": "BLX",
+  "label": "Bloxwich"
+ },
+ {
+  "value": "BWN",
+  "label": "Bloxwich North"
+ },
+ {
+  "value": "BYB",
+  "label": "Blythe Bridge"
+ },
+ {
+  "value": "BBS",
+  "label": "Bordesley"
+ },
+ {
+  "value": "BRV",
+  "label": "Bournville"
+ },
+ {
+  "value": "BMV",
+  "label": "Bromsgrove"
+ },
+ {
+  "value": "BME",
+  "label": "Broome"
+ },
+ {
+  "value": "BUK",
+  "label": "Bucknell"
+ },
+ {
+  "value": "BUT",
+  "label": "Burton-on-Trent"
+ },
+ {
+  "value": "BUL",
+  "label": "Butlers Lane"
+ },
+ {
+  "value": "CNL",
+  "label": "Canley"
+ },
+ {
+  "value": "CAO",
+  "label": "Cannock"
+ },
+ {
+  "value": "CRD",
+  "label": "Chester Road"
+ },
+ {
+  "value": "CTT",
+  "label": "Church Stretton"
+ },
+ {
+  "value": "CLV",
+  "label": "Claverdon"
+ },
+ {
+  "value": "CSL",
+  "label": "Codsall"
+ },
+ {
+  "value": "CEH",
+  "label": "Coleshill Parkway"
+ },
+ {
+  "value": "CWL",
+  "label": "Colwall"
+ },
+ {
+  "value": "CSY",
+  "label": "Coseley"
+ },
+ {
+  "value": "COS",
+  "label": "Cosford"
+ },
+ {
+  "value": "COV",
+  "label": "Coventry"
+ },
+ {
+  "value": "CAA",
+  "label": "Coventry Arena"
+ },
+ {
+  "value": "CRA",
+  "label": "Cradley Heath"
+ },
+ {
+  "value": "CRV",
+  "label": "Craven Arms"
+ },
+ {
+  "value": "DZY",
+  "label": "Danzey"
+ },
+ {
+  "value": "DAS",
+  "label": "Darlaston"
+ },
+ {
+  "value": "DDG",
+  "label": "Dorridge"
+ },
+ {
+  "value": "DTW",
+  "label": "Droitwich Spa"
+ },
+ {
+  "value": "DUD",
+  "label": "Duddeston"
+ },
+ {
+  "value": "DDP",
+  "label": "Dudley Port"
+ },
+ {
+  "value": "EWD",
+  "label": "Earlswood (West Midlands)"
+ },
+ {
+  "value": "ERD",
+  "label": "Erdington"
+ },
+ {
+  "value": "EVE",
+  "label": "Evesham"
+ },
+ {
+  "value": "FWY",
+  "label": "Five Ways"
+ },
+ {
+  "value": "FOK",
+  "label": "Four Oaks"
+ },
+ {
+  "value": "GOB",
+  "label": "Gobowen"
+ },
+ {
+  "value": "GVH",
+  "label": "Gravelly Hill"
+ },
+ {
+  "value": "GMV",
+  "label": "Great Malvern"
+ },
+ {
+  "value": "HAG",
+  "label": "Hagley"
+ },
+ {
+  "value": "HLG",
+  "label": "Hall Green"
+ },
+ {
+  "value": "HIA",
+  "label": "Hampton-in-Arden"
+ },
+ {
+  "value": "HSD",
+  "label": "Hamstead (Birmingham)"
+ },
+ {
+  "value": "HBY",
+  "label": "Hartlebury"
+ },
+ {
+  "value": "HTN",
+  "label": "Hatton (Warks)"
+ },
+ {
+  "value": "HNF",
+  "label": "Hednesford"
+ },
+ {
+  "value": "HNL",
+  "label": "Henley-in-Arden"
+ },
+ {
+  "value": "HFD",
+  "label": "Hereford"
+ },
+ {
+  "value": "HYB",
+  "label": "Honeybourne"
+ },
+ {
+  "value": "HPT",
+  "label": "Hopton Heath"
+ },
+ {
+  "value": "JEQ",
+  "label": "Jewellery Quarter"
+ },
+ {
+  "value": "KNW",
+  "label": "Kenilworth"
+ },
+ {
+  "value": "KID",
+  "label": "Kidderminster"
+ },
+ {
+  "value": "KDG",
+  "label": "Kidsgrove"
+ },
+ {
+  "value": "KIH",
+  "label": "Kings Heath"
+ },
+ {
+  "value": "KNN",
+  "label": "Kings Norton"
+ },
+ {
+  "value": "KNI",
+  "label": "Knighton"
+ },
+ {
+  "value": "LAW",
+  "label": "Landywood"
+ },
+ {
+  "value": "LGG",
+  "label": "Langley Green"
+ },
+ {
+  "value": "LPW",
+  "label": "Lapworth"
+ },
+ {
+  "value": "LEH",
+  "label": "Lea Hall"
+ },
+ {
+  "value": "LMS",
+  "label": "Leamington Spa"
+ },
+ {
+  "value": "LED",
+  "label": "Ledbury"
+ },
+ {
+  "value": "LEO",
+  "label": "Leominster"
+ },
+ {
+  "value": "LIC",
+  "label": "Lichfield City"
+ },
+ {
+  "value": "LTV",
+  "label": "Lichfield Trent Valley"
+ },
+ {
+  "value": "LIF",
+  "label": "Lichfield Trent Valley High Level"
+ },
+ {
+  "value": "LOB",
+  "label": "Longbridge"
+ },
+ {
+  "value": "LPT",
+  "label": "Longport"
+ },
+ {
+  "value": "LGN",
+  "label": "Longton"
+ },
+ {
+  "value": "LUD",
+  "label": "Ludlow"
+ },
+ {
+  "value": "LYE",
+  "label": "Lye (West Midlands)"
+ },
+ {
+  "value": "MVL",
+  "label": "Malvern Link"
+ },
+ {
+  "value": "MGN",
+  "label": "Marston Green"
+ },
+ {
+  "value": "MOV",
+  "label": "Moseley Village"
+ },
+ {
+  "value": "NFD",
+  "label": "Northfield"
+ },
+ {
+  "value": "NTB",
+  "label": "Norton Bridge"
+ },
+ {
+  "value": "NUN",
+  "label": "Nuneaton"
+ },
+ {
+  "value": "OKN",
+  "label": "Oakengates"
+ },
+ {
+  "value": "OHL",
+  "label": "Old Hill"
+ },
+ {
+  "value": "OLT",
+  "label": "Olton"
+ },
+ {
+  "value": "PKG",
+  "label": "Penkridge"
+ },
+ {
+  "value": "PRY",
+  "label": "Perry Barr"
+ },
+ {
+  "value": "PSH",
+  "label": "Pershore"
+ },
+ {
+  "value": "PIR",
+  "label": "Pineapple Road"
+ },
+ {
+  "value": "PSW",
+  "label": "Polesworth"
+ },
+ {
+  "value": "PRS",
+  "label": "Prees"
+ },
+ {
+  "value": "RDC",
+  "label": "Redditch"
+ },
+ {
+  "value": "ROW",
+  "label": "Rowley Regis"
+ },
+ {
+  "value": "RUG",
+  "label": "Rugby"
+ },
+ {
+  "value": "RGT",
+  "label": "Rugeley Town"
+ },
+ {
+  "value": "RGL",
+  "label": "Rugeley Trent Valley"
+ },
+ {
+  "value": "SAD",
+  "label": "Sandwell & Dudley"
+ },
+ {
+  "value": "SLY",
+  "label": "Selly Oak"
+ },
+ {
+  "value": "SEN",
+  "label": "Shenstone"
+ },
+ {
+  "value": "SFN",
+  "label": "Shifnal"
+ },
+ {
+  "value": "SRL",
+  "label": "Shirley"
+ },
+ {
+  "value": "SHR",
+  "label": "Shrewsbury"
+ },
+ {
+  "value": "SMA",
+  "label": "Small Heath"
+ },
+ {
+  "value": "SGB",
+  "label": "Smethwick Galton Bridge"
+ },
+ {
+  "value": "SMR",
+  "label": "Smethwick Rolfe Street"
+ },
+ {
+  "value": "SOL",
+  "label": "Solihull"
+ },
+ {
+  "value": "SRI",
+  "label": "Spring Road"
+ },
+ {
+  "value": "STA",
+  "label": "Stafford"
+ },
+ {
+  "value": "SCF",
+  "label": "Stechford"
+ },
+ {
+  "value": "SOT",
+  "label": "Stoke-on-Trent"
+ },
+ {
+  "value": "SNE",
+  "label": "Stone"
+ },
+ {
+  "value": "SBJ",
+  "label": "Stourbridge Junction"
+ },
+ {
+  "value": "SBT",
+  "label": "Stourbridge Town"
+ },
+ {
+  "value": "SAV",
+  "label": "Stratford-upon-Avon"
+ },
+ {
+  "value": "STY",
+  "label": "Stratford-upon-Avon Parkway"
+ },
+ {
+  "value": "SUT",
+  "label": "Sutton Coldfield"
+ },
+ {
+  "value": "TAB",
+  "label": "Tame Bridge Parkway"
+ },
+ {
+  "value": "TAM",
+  "label": "Tamworth"
+ },
+ {
+  "value": "TAH",
+  "label": "Tamworth High Level"
+ },
+ {
+  "value": "TFC",
+  "label": "Telford Central"
+ },
+ {
+  "value": "THW",
+  "label": "The Hawthorns"
+ },
+ {
+  "value": "TLK",
+  "label": "The Lakes"
+ },
+ {
+  "value": "THL",
+  "label": "Tile Hill"
+ },
+ {
+  "value": "TIP",
+  "label": "Tipton"
+ },
+ {
+  "value": "TYS",
+  "label": "Tyseley"
+ },
+ {
+  "value": "UNI",
+  "label": "University"
+ },
+ {
+  "value": "UTT",
+  "label": "Uttoxeter"
+ },
+ {
+  "value": "WSL",
+  "label": "Walsall"
+ },
+ {
+  "value": "WRW",
+  "label": "Warwick"
+ },
+ {
+  "value": "WRP",
+  "label": "Warwick Parkway"
+ },
+ {
+  "value": "WTO",
+  "label": "Water Orton"
+ },
+ {
+  "value": "WED",
+  "label": "Wedgwood"
+ },
+ {
+  "value": "WLN",
+  "label": "Wellington (Shropshire)"
+ },
+ {
+  "value": "WEM",
+  "label": "Wem"
+ },
+ {
+  "value": "WTC",
+  "label": "Whitchurch (Shrops)"
+ },
+ {
+  "value": "WTE",
+  "label": "Whitlocks End"
+ },
+ {
+  "value": "WMR",
+  "label": "Widney Manor"
+ },
+ {
+  "value": "WIA",
+  "label": "Willenhall"
+ },
+ {
+  "value": "WMC",
+  "label": "Wilmcote"
+ },
+ {
+  "value": "WNE",
+  "label": "Wilnecote (Staffs)"
+ },
+ {
+  "value": "WTT",
+  "label": "Witton (West Midlands)"
+ },
+ {
+  "value": "WVH",
+  "label": "Wolverhampton"
+ },
+ {
+  "value": "WDE",
+  "label": "Wood End"
+ },
+ {
+  "value": "WWW",
+  "label": "Wootton Wawen"
+ },
+ {
+  "value": "WOF",
+  "label": "Worcester Foregate Street"
+ },
+ {
+  "value": "WOS",
+  "label": "Worcester Shrub Hill"
+ },
+ {
+  "value": "WOP",
+  "label": "Worcestershire Parkway"
+ },
+ {
+  "value": "WYL",
+  "label": "Wylde Green"
+ },
+ {
+  "value": "WYT",
+  "label": "Wythall"
+ },
+ {
+  "value": "YRD",
+  "label": "Yardley Wood"
+ },
+ {
+  "value": "YRT",
+  "label": "Yorton"
+ }
+]

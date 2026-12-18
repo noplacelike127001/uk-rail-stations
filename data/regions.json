@@ -1,0 +1,50 @@
+[
+ {
+  "value": "east-anglia",
+  "label": "East Anglia (77 stations)"
+ },
+ {
+  "value": "east-midlands",
+  "label": "East Midlands (130 stations)"
+ },
+ {
+  "value": "london",
+  "label": "London (346 stations)"
+ },
+ {
+  "value": "north-east",
+  "label": "North East (70 stations)"
+ },
+ {
+  "value": "north-west",
+  "label": "North West (340 stations)"
+ },
+ {
+  "value": "scotland",
+  "label": "Scotland (367 stations)"
+ },
+ {
+  "value": "south-east",
+  "label": "South East (503 stations)"
+ },
+ {
+  "value": "south-west",
+  "label": "South West (246 stations)"
+ },
+ {
+  "value": "wales",
+  "label": "Wales (227 stations)"
+ },
+ {
+  "value": "west-midlands",
+  "label": "West Midlands (166 stations)"
+ },
+ {
+  "value": "yorkshire",
+  "label": "Yorkshire (167 stations)"
+ },
+ {
+  "value": "all",
+  "label": "All of Great Britain (2,639 stations, slower)"
+ }
+]
