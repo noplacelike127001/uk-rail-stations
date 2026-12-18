@@ -32,7 +32,7 @@ The script uses only the Python standard library: `python3 scripts/build_station
 
 ## Homarr widget
 
-`homarr/uk-rail-departures.json` is a Homarr 2.x custom widget (schema `homarr-custom-widget-v2`) that shows live departures with searchable **From** and **To** station pickers that show names only and reload the board as soon as you pick.
+`homarr/uk-rail-departures.json` is a Homarr 2.x custom widget (schema `homarr-custom-widget-v2`) that shows live departures with searchable **From** and **To** station pickers that show names only and reload the board as soon as you pick. An optional **Disruptions** tab (switched on in the widget settings) shows current disruptions and station messages for the From station.
 
 To use it:
 
@@ -40,11 +40,13 @@ To use it:
 2. In Homarr: **Management → Custom Widgets → Import**, choose `uk-rail-departures.json`.
 3. Enter your Rail Data Marketplace consumer key in the source called *RDM Live Departure Board*. The station list source needs no key.
 4. Add the widget to a board and choose a **Region** in its settings, then the default From and (optional) To stations.
+5. Optional: to use the Disruptions tab, subscribe to **NationalRail Disruptions API** (Rail Delivery Group) on the Rail Data Marketplace, enter that product's own consumer key in the source called *RDM Disruptions API*, and turn on **Show Disruptions tab** in the widget settings.
 
 ### Limitations
 
 - **Region is required.** Pick the region you travel in. You can only pick stations from that region in the widget, but the board still shows every train and destination.
 - **All of Great Britain** is available as a region but is a much bigger list (about 2,600 stations, around 130 KB), so it is slower to load and search. Regional lists are 3–25 KB.
+- **Disruptions** times are shown exactly as National Rail sends them (UK local time, no time zone in the data). Cleared disruptions are hidden.
 - **Live boards only:** the Live Departure Board covers roughly the next two hours from now. It cannot show other dates or a full timetable.
 - **Station data is refreshed monthly**, so a brand-new station can take up to a month to appear (or run the workflow by hand).
 - A very small number of stations (for example Windsor & Eton Central and Riverside) point to a place missing from the gazetteer; they are placed in the region of the nearest station. These are listed in `last-checked.json`.
