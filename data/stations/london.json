@@ -1,9 +1,5 @@
 [
  {
-  "value": "ABX",
-  "label": "Abbey Wood"
- },
- {
   "value": "ABW",
   "label": "Abbey Wood (London)"
  },
@@ -34,10 +30,6 @@
  {
   "value": "BKG",
   "label": "Barking"
- },
- {
-  "value": "BGV",
-  "label": "Barking Riverside"
  },
  {
   "value": "BNH",
@@ -108,10 +100,6 @@
   "label": "Blackhorse Road"
  },
  {
-  "value": "BDS",
-  "label": "Bond Street"
- },
- {
   "value": "BOP",
   "label": "Bowes Park"
  },
@@ -174,10 +162,6 @@
  {
   "value": "ZCW",
   "label": "Canada Water"
- },
- {
-  "value": "CWX",
-  "label": "Canary Wharf"
  },
  {
   "value": "CNN",
@@ -292,10 +276,6 @@
   "label": "Crystal Palace"
  },
  {
-  "value": "CUS",
-  "label": "Custom House"
- },
- {
   "value": "DDK",
   "label": "Dagenham Dock"
  },
@@ -390,10 +370,6 @@
  {
   "value": "FCN",
   "label": "Falconwood"
- },
- {
-  "value": "FDX",
-  "label": "Farringdon"
  },
  {
   "value": "ZFD",
@@ -696,10 +672,6 @@
   "label": "Limehouse"
  },
  {
-  "value": "LSX",
-  "label": "Liverpool Street"
- },
- {
   "value": "BFR",
   "label": "London Blackfriars"
  },
@@ -898,10 +870,6 @@
  {
   "value": "ORP",
   "label": "Orpington"
- },
- {
-  "value": "PDX",
-  "label": "Paddington"
  },
  {
   "value": "PAL",
@@ -1192,10 +1160,6 @@
   "label": "Tooting"
  },
  {
-  "value": "TCR",
-  "label": "Tottenham Court Road"
- },
- {
   "value": "TOM",
   "label": "Tottenham Hale"
  },
@@ -1328,12 +1292,8 @@
   "label": "White Hart Lane"
  },
  {
-  "value": "WHX",
-  "label": "Whitechapel (WHX)"
- },
- {
   "value": "ZLW",
-  "label": "Whitechapel (ZLW)"
+  "label": "Whitechapel"
  },
  {
   "value": "WTN",
@@ -1366,10 +1326,6 @@
  {
   "value": "WME",
   "label": "Woodmansterne"
- },
- {
-  "value": "WWC",
-  "label": "Woolwich"
  },
  {
   "value": "WWA",

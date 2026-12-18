@@ -172,6 +172,12 @@ def build():
         if cur is None or name_rank(s) < name_rank(cur):
             by_crs[s["crs"]] = s
 
+    # Entries without map coordinates are extra Elizabeth line codes (e.g. LSX
+    # for Liverpool Street, PDX for Paddington) that the Live Departure Board
+    # rejects with HTTP 400, so they are left out.
+    no_location = sorted(f"{s['crs']} {s['name']}" for s in by_crs.values() if s["lat"] is None or s["lon"] is None)
+    by_crs = {crs: s for crs, s in by_crs.items() if s["lat"] is not None and s["lon"] is not None}
+
     stations = []
     for s in by_crs.values():
         loc = localities.get(s["locality"] or "")
@@ -221,7 +227,7 @@ def build():
     if problems:
         raise RuntimeError("Sanity checks failed: " + "; ".join(problems))
 
-    return stations, by_region, fallbacks
+    return stations, by_region, fallbacks, no_location
 
 
 def write_json(path: str, obj) -> bool:
@@ -255,7 +261,7 @@ def write_csv(path: str, stations) -> bool:
 
 
 def main() -> int:
-    stations, by_region, fallbacks = build()
+    stations, by_region, fallbacks, no_location = build()
     changed = False
 
     regions = []
@@ -283,6 +289,7 @@ def main() -> int:
         "stationCount": len(stations),
         "regions": {slug: len(items) for slug, items in sorted(by_region.items())},
         "locationFallbacks": fallbacks,
+        "excludedNoLocation": no_location,
         "source": "Department for Transport NaPTAN and NPTG (Open Government Licence v3.0)",
         "sourceUrls": [URL_RAIL_XML, URL_NPTG_XML, URL_LOCALITIES_CSV],
     }

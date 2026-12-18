@@ -7,7 +7,6 @@ ABD,Aberdeen,Scotland,Aberdeen,,57.14370402316,-2.0986851221
 ABE,Aber,Wales,Caerphilly,,51.5749655354,-3.22982847743
 ABH,Abererch,Wales,Gwynedd,,52.89858306624,-4.37417543673
 ABW,Abbey Wood (London),London,Greater London,Greenwich,51.49106246827,0.12139411536
-ABX,Abbey Wood,London,Greater London,Greenwich,,
 ABY,Ashburys,North West,Greater Manchester,Manchester,53.47163781038,-2.19443633042
 ACB,Acton Bridge,North West,Cheshire West & Chester,,53.26650719553,-2.6031265241
 ACC,Acton Central,London,Greater London,Ealing,51.50871627818,-0.26297061476
@@ -179,7 +178,6 @@ BDL,Birkdale,North West,Merseyside,Sefton,53.63404958229,-3.01444960865
 BDM,Bedford,South East,Bedford,,52.13618736103,-0.47944229968
 BDN,Brading,South West,Isle of Wight,,50.67837192899,-1.13872233248
 BDQ,Bradford Forster Square,Yorkshire,West Yorkshire,Bradford,53.79692441269,-1.7529615389
-BDS,Bond Street,London,Greater London,Westminster City of,,
 BDT,Bridlington,Yorkshire,East Riding of Yorkshire,,54.08413126708,-0.1987203099
 BDW,Bedwyn,South West,Wiltshire,,51.37964003023,-1.59878609614
 BDY,Bredbury,North West,Greater Manchester,Stockport,53.42315332003,-2.11048803686
@@ -217,7 +215,6 @@ BGL,Bugle,South West,Cornwall,,50.40034870413,-4.79210020003
 BGM,Bellingham,London,Greater London,Lewisham,51.43291305851,-0.01933072445
 BGN,Bridgend,Wales,Bridgend,,51.50697351056,-3.57527568317
 BGS,Bogston,Scotland,Inverclyde,,55.93704156552,-4.71140097637
-BGV,Barking Riverside,London,Greater London,Barking and Dagenham,,
 BGY,Balgray,Scotland,East Renfrewshire,,55.787299,-4.381326
 BHC,Balloch,Scotland,West Dunbartonshire,,56.00293367261,-4.5834854062
 BHD,Brithdir,Wales,Caerphilly,,51.7103024867,-3.22872020561
@@ -641,7 +638,6 @@ CUF,Cuffley,South East,Hertfordshire,Welwyn Hatfield,51.70872172407,-0.109783331
 CUH,Curriehill,Scotland,Edinburgh,,55.90056536548,-3.31875136611
 CUM,Culham,South East,Oxfordshire,South Oxfordshire,51.65379323402,-1.23651370733
 CUP,Cupar,Scotland,Fife,,56.31698720928,-3.00875616642
-CUS,Custom House,London,Greater London,Newham,,
 CUW,Clunderwen,Wales,Pembrokeshire,,51.84053980452,-4.73184180642
 CUX,Cuxton,South East,Medway,,51.37392659985,0.46170869678
 CWB,Colwyn Bay,Wales,Conwy,,53.29635884135,-3.72541657289
@@ -654,7 +650,6 @@ CWM,Cwmbran,Wales,Torfaen,,51.65658593297,-3.01620333634
 CWN,Cowden,South East,Kent,Sevenoaks,51.15563724209,0.11003281206
 CWS,Caersws,Wales,Powys,,52.5161240085,-3.43249814791
 CWU,Crowhurst,South East,East Sussex,Rother,50.88857934933,0.50133662835
-CWX,Canary Wharf,London,Greater London,Tower Hamlets,,
 CYB,Cefn-y-Bedd,Wales,Flintshire,,53.09879997593,-3.03105272941
 CYK,Clydebank,Scotland,West Dunbartonshire,,55.90069113461,-4.4044138717
 CYN,Cynghordy,Wales,Carmarthenshire,,52.05149782227,-3.74821056332
@@ -865,7 +860,6 @@ FAV,Faversham,South East,Kent,Swale,51.31171374444,0.89104501636
 FAZ,Fazakerley,North West,Merseyside,Liverpool,53.46908477784,-2.93672322211
 FBY,Formby,North West,Merseyside,Sefton,53.55347711615,-3.07090769388
 FCN,Falconwood,London,Greater London,Bexley,51.45915447314,0.07930456484
-FDX,Farringdon,London,Greater London,Islington,,
 FEA,Featherstone,Yorkshire,West Yorkshire,Wakefield,53.67906634458,-1.35844410227
 FEL,Feltham,London,Greater London,Hounslow,51.44789837785,-0.40983816198
 FEN,Fenny Stratford,South East,Milton Keynes,,52.00006885984,-0.7159972744
@@ -1482,7 +1476,6 @@ LSK,Liskeard,South West,Cornwall,,50.4468646139,-4.46957504492
 LSN,Livingston North,Scotland,West Lothian,,55.9013836374,-3.54435085169
 LST,London Liverpool Street,London,Greater London,City of London,51.51799102983,-0.08142594391
 LSW,Leasowe,North West,Merseyside,Wirral,53.40804575435,-3.09959370195
-LSX,Liverpool Street,London,Greater London,City of London,,
 LSY,Lower Sydenham,London,Greater London,Lewisham,51.42483076435,-0.03334540405
 LTG,Lostock Gralam,North West,Cheshire West & Chester,,53.26766467471,-2.46520298229
 LTH,Llanhilleth,Wales,Blaenau Gwent,,51.70030092493,-3.1351875865
@@ -1785,7 +1778,6 @@ PCD,Pencoed,Wales,Bridgend,,51.52460791221,-3.50047901065
 PCN,Paisley Canal,Scotland,Renfrewshire,,55.84007706237,-4.42411738368
 PDG,Padgate,North West,Warrington,,53.4057889109,-2.55681065071
 PDW,Paddock Wood,South East,Kent,Tunbridge Wells,51.18226680266,0.38914870228
-PDX,Paddington,London,Greater London,Westminster City of,,
 PEA,Peartree,East Midlands,Derby,,52.89699504519,-1.47321386252
 PEB,Pevensey Bay,South East,East Sussex,Wealden,50.81746069847,0.34290666276
 PEG,Pegswood,North East,Northumberland,,55.17812915628,-1.64416577816
@@ -2306,7 +2298,6 @@ TAY,Taynuilt,Scotland,Argyll & Bute,,56.43080777687,-5.23960997075
 TBD,Three Bridges,South East,West Sussex,Crawley,51.11692375092,-0.16118400331
 TBW,Tunbridge Wells,South East,Kent,Tunbridge Wells,51.13023394426,0.26281039988
 TBY,Thornaby,North East,Stockton-on-Tees,,54.5592704004,-1.30141193572
-TCR,Tottenham Court Road,London,Greater London,Westminster City of,,
 TDU,Tondu,Wales,Bridgend,,51.54736215098,-3.59554947156
 TEA,Tees-side Airport,North East,Darlington,,54.51813251577,-1.42531140906
 TED,Teddington,London,Greater London,Richmond upon Thames,51.42448068252,-0.33270591296
@@ -2488,7 +2479,6 @@ WHP,West Hampstead Thameslink,London,Greater London,Camden,51.54847583561,-0.191
 WHR,West Horndon,South East,Essex,Brentwood,51.56794531573,0.34064374154
 WHS,Whyteleafe South,South East,Surrey,Tandridge,51.30338684618,-0.07691765127
 WHT,Whitchurch (Cardiff),Wales,Cardiff,,51.52075048994,-3.22325036959
-WHX,Whitechapel,London,Greater London,Tower Hamlets,,
 WHY,Whyteleafe,South East,Surrey,Tandridge,51.30995809232,-0.08114829764
 WIA,Willenhall,West Midlands,West Midlands,Walsall,52.581899,-2.055095
 WIC,Wickford,South East,Essex,Basildon,51.61502314242,0.51918514821
@@ -2605,7 +2595,6 @@ WTY,Witley,South East,Surrey,Waverley,51.13316197752,-0.64578296622
 WVF,Wivelsfield,South East,West Sussex,Mid Sussex,50.96429671279,-0.1207899385
 WVH,Wolverhampton,West Midlands,West Midlands,Wolverhampton,52.58784476301,-2.11951450933
 WWA,Woolwich Arsenal,London,Greater London,Greenwich,51.48990893607,0.06919399379
-WWC,Woolwich,London,Greater London,Greenwich,,
 WWD,Woolwich Dockyard,London,Greater London,Greenwich,51.49112705717,0.05464203127
 WWI,West Wickham,London,Greater London,Bromley,51.38130142586,-0.01443186658
 WWL,Whitwell (Derbys),East Midlands,Derbyshire,Bolsover,53.27996047263,-1.20020711092

@@ -48,6 +48,7 @@ To use it:
 - **Live boards only:** the Live Departure Board covers roughly the next two hours from now. It cannot show other dates or a full timetable.
 - **Station data is refreshed monthly**, so a brand-new station can take up to a month to appear (or run the workflow by hand).
 - A very small number of stations (for example Windsor & Eton Central and Riverside) point to a place missing from the gazetteer; they are placed in the region of the nearest station. These are listed in `last-checked.json`.
+- Codes in the DfT data that have no map location are left out. They are extra Elizabeth line codes (for example `LSX` Liverpool Street, `PDX` Paddington) that the Live Departure Board rejects; the main station (`LST`, `PAD`) is listed instead. They are listed in `last-checked.json`.
 - Some heritage or special stations have codes that the Live Departure Board does not serve; picking one shows no trains.
 
 ## Licences and attribution

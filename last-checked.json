@@ -1,11 +1,11 @@
 {
- "checkedAt": "2026-12-18T18:53:00+00:00",
- "dataChanged": false,
- "stationCount": 2639,
+ "checkedAt": "2026-12-18T19:10:59+00:00",
+ "dataChanged": true,
+ "stationCount": 2628,
  "regions": {
   "east-anglia": 77,
   "east-midlands": 130,
-  "london": 346,
+  "london": 335,
   "north-east": 70,
   "north-west": 340,
   "scotland": 367,
@@ -18,6 +18,19 @@
  "locationFallbacks": [
   "WNC Windsor & Eton Central -> South East (near Datchet)",
   "WNR Windsor & Eton Riverside -> South East (near Datchet)"
+ ],
+ "excludedNoLocation": [
+  "ABX Abbey Wood",
+  "BDS Bond Street",
+  "BGV Barking Riverside",
+  "CUS Custom House",
+  "CWX Canary Wharf",
+  "FDX Farringdon",
+  "LSX Liverpool Street",
+  "PDX Paddington",
+  "TCR Tottenham Court Road",
+  "WHX Whitechapel",
+  "WWC Woolwich"
  ],
  "source": "Department for Transport NaPTAN and NPTG (Open Government Licence v3.0)",
  "sourceUrls": [

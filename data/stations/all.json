@@ -1,9 +1,5 @@
 [
  {
-  "value": "ABX",
-  "label": "Abbey Wood"
- },
- {
   "value": "ABW",
   "label": "Abbey Wood (London)"
  },
@@ -616,10 +612,6 @@
   "label": "Barking"
  },
  {
-  "value": "BGV",
-  "label": "Barking Riverside"
- },
- {
   "value": "BRT",
   "label": "Barlaston"
  },
@@ -1208,10 +1200,6 @@
   "label": "Bolton-Upon-Dearne"
  },
  {
-  "value": "BDS",
-  "label": "Bond Street"
- },
- {
   "value": "BKA",
   "label": "Bookham"
  },
@@ -1790,10 +1778,6 @@
  {
   "value": "ZCW",
   "label": "Canada Water"
- },
- {
-  "value": "CWX",
-  "label": "Canary Wharf"
  },
  {
   "value": "CNL",
@@ -2622,10 +2606,6 @@
  {
   "value": "CUH",
   "label": "Curriehill"
- },
- {
-  "value": "CUS",
-  "label": "Custom House"
  },
  {
   "value": "CUX",
@@ -3502,10 +3482,6 @@
  {
   "value": "FNW",
   "label": "Farnworth"
- },
- {
-  "value": "FDX",
-  "label": "Farringdon"
  },
  {
   "value": "ZFD",
@@ -5736,10 +5712,6 @@
   "label": "Liverpool South Parkway"
  },
  {
-  "value": "LSX",
-  "label": "Liverpool Street"
- },
- {
   "value": "LSN",
   "label": "Livingston North"
  },
@@ -7130,10 +7102,6 @@
  {
   "value": "OXT",
   "label": "Oxted"
- },
- {
-  "value": "PDX",
-  "label": "Paddington"
  },
  {
   "value": "PDW",
@@ -9468,10 +9436,6 @@
   "label": "Totnes"
  },
  {
-  "value": "TCR",
-  "label": "Tottenham Court Road"
- },
- {
   "value": "TOM",
   "label": "Tottenham Hale"
  },
@@ -10120,12 +10084,8 @@
   "label": "White Notley"
  },
  {
-  "value": "WHX",
-  "label": "Whitechapel (WHX)"
- },
- {
   "value": "ZLW",
-  "label": "Whitechapel (ZLW)"
+  "label": "Whitechapel"
  },
  {
   "value": "WCR",
@@ -10394,10 +10354,6 @@
  {
   "value": "WLS",
   "label": "Woolston"
- },
- {
-  "value": "WWC",
-  "label": "Woolwich"
  },
  {
   "value": "WWA",

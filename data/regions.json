@@ -9,7 +9,7 @@
  },
  {
   "value": "london",
-  "label": "London (346 stations)"
+  "label": "London (335 stations)"
  },
  {
   "value": "north-east",
@@ -45,6 +45,6 @@
  },
  {
   "value": "all",
-  "label": "All of Great Britain (2,639 stations, slower)"
+  "label": "All of Great Britain (2,628 stations, slower)"
  }
 ]
