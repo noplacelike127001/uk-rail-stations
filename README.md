@@ -32,9 +32,9 @@ The script uses only the Python standard library: `python3 scripts/build_station
 
 ## Homarr widget
 
-`homarr/uk-rail-departures.json` is a Homarr 2.x custom widget (schema `homarr-custom-widget-v2`) that shows live departures with searchable **From** and **To** station pickers that show names only and reload the board as soon as you pick.
+`homarr/uk-rail-departures.json` is a Homarr 2.x custom widget (schema `homarr-custom-widget-v2`) that shows live departures, with optional Arrivals and Disruptions tabs. Searchable **From** and **To** station pickers show names only and reload the board as soon as you pick; a refresh button sits top right, and an **Updated** time under the station name shows when the board was last generated.
 
-What each train shows:
+What each departure shows:
 
 - departure time, destination and a status badge (**On time**, **+N min** late in orange, red from 15 minutes, **Cancelled**);
 - platform, operator and number of coaches;
@@ -43,24 +43,28 @@ What each train shows:
 - delay or cancellation reasons;
 - calling points in a **Next: Richmond 20:45 · 4 stops ▸** strip that opens the full list of stops.
 
-An optional **Disruptions** tab (switched on in the widget settings) shows current disruptions for the From station with category, severity and dates, plus station messages. Above the departures, one line says how many disruptions there are at the From station. Departures are loaded separately, so if the Disruptions API is unavailable the trains still show.
+Optional extras, each with its own switch in the widget settings:
 
-Every extra (pickers, Disruptions tab, station messages, reasons, leave-in, coaches, collapsed calling points) has its own on/off switch in the widget settings.
+- **Arrivals tab:** trains arriving at the From station, with origin, delay badge, platform, where the train goes next (or *terminates here*) and its earlier stops. On this tab the second picker becomes **Coming from**.
+- **Later trains:** a second list under the departures for about 2 to 4 hours ahead (the furthest the live board reaches).
+- **Disruptions tab:** current disruptions for the From station with category, severity and dates, plus station messages. Above the trains, one line says how many disruptions there are at the From station. Departures are loaded separately, so if the Disruptions API is unavailable the trains still show.
+- Station pickers, station messages, reasons, leave-in, coaches and collapsed calling points can each be turned off.
 
 To use it:
 
-1. Get a free account on the [Rail Data Marketplace](https://raildata.org.uk) and subscribe to **Live Departure Board** (Rail Delivery Group).
+1. Get a free account on the [Rail Data Marketplace](https://raildata.org.uk) and subscribe to **Live Arrival and Departure Boards** (Rail Delivery Group). One key covers departures, arrivals and later trains.
 2. In Homarr: **Management → Custom Widgets → Import**, choose `uk-rail-departures.json`.
-3. Enter your Rail Data Marketplace consumer key in the source called *RDM Live Departure Board*. The station list source needs no key.
+3. Enter that product's consumer key in the source called *RDM Live Arrival and Departure Boards*. The station list source needs no key.
 4. Add the widget to a board and choose a **Region** in its settings, then the default From and (optional) To stations.
-5. Optional: to use the Disruptions tab, subscribe to **NationalRail Disruptions API** (Rail Delivery Group) on the Rail Data Marketplace, enter that product's own consumer key in the source called *RDM Disruptions API*, and turn on **Show Disruptions tab** in the widget settings.
+5. Optional: to use the Disruptions tab, subscribe to **NationalRail Disruptions API** (Rail Delivery Group), enter that product's own consumer key in the source called *RDM Disruptions API*, and turn on **Show Disruptions tab**.
 
 ### Limitations
 
 - **Region is required.** Pick the region you travel in. You can only pick stations from that region in the widget, but the board still shows every train and destination.
 - **All of Great Britain** is available as a region but is a much bigger list (about 2,600 stations, around 130 KB), so it is slower to load and search. Regional lists are 3–25 KB.
 - **Disruptions** times are shown exactly as National Rail sends them (UK local time, no time zone in the data). Cleared disruptions are hidden, and a notice that National Rail sends twice is shown once.
-- **Live boards only:** the Live Departure Board covers roughly the next two hours from now. It cannot show other dates or a full timetable.
+- **Live boards only:** the board covers roughly the next two hours (about four with *Later trains* on). It cannot show other dates or a full timetable.
+- **Number of trains** counts arrivals and departures together, so the widget shows fewer departures than the number set; the default is 25.
 - **Station data is refreshed monthly**, so a brand-new station can take up to a month to appear (or run the workflow by hand).
 - A very small number of stations (for example Windsor & Eton Central and Riverside) point to a place missing from the gazetteer; they are placed in the region of the nearest station. These are listed in `last-checked.json`.
 - Codes in the DfT data that have no map location are left out. They are extra Elizabeth line codes (for example `LSX` Liverpool Street, `PDX` Paddington) that the Live Departure Board rejects; the main station (`LST`, `PAD`) is listed instead. They are listed in `last-checked.json`.
