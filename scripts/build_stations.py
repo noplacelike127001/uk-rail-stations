@@ -45,7 +45,7 @@ MIN_STATIONS_PER_REGION = 20
 MAX_LOCATION_FALLBACKS = 25
 MUST_HAVE = {"TWI": "london", "WAT": "london", "EDB": "scotland", "CDF": "wales"}
 
-USER_AGENT = "uk-rail-stations/1.0 (+https://github.com/ellanaj/uk-rail-stations)"
+USER_AGENT = "uk-rail-stations/1.0 (+https://github.com/noplacelike127001/uk-rail-stations)"
 
 
 def fetch(url: str) -> bytes:

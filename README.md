@@ -16,8 +16,8 @@ Every station in Great Britain that has a CRS code (the three-letter code used b
 
 Direct links (no key needed), for example:
 
-- `https://raw.githubusercontent.com/ellanaj/uk-rail-stations/main/data/regions.json`
-- `https://raw.githubusercontent.com/ellanaj/uk-rail-stations/main/data/stations/london.json`
+- `https://raw.githubusercontent.com/noplacelike127001/uk-rail-stations/main/data/regions.json`
+- `https://raw.githubusercontent.com/noplacelike127001/uk-rail-stations/main/data/stations/london.json`
 
 ## How it stays up to date
 

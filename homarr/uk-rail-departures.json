@@ -1,7 +1,7 @@
 {
   "$schema": "homarr-custom-widget-v2",
   "name": "UK Rail Departures",
-  "description": "Live National Rail departures, with optional Arrivals and Disruptions tabs and later trains (2 to 4 hours ahead). Searchable From/To station pickers (names only) reload instantly; refresh button and Updated time. Choose a region in the settings. Needs your own free Rail Data Marketplace key for Live Arrival and Departure Boards (Disruptions needs its own key). Station lists: github.com/ellanaj/uk-rail-stations (DfT NaPTAN, OGL v3).",
+  "description": "Live National Rail departures, with optional Arrivals and Disruptions tabs and later trains (2 to 4 hours ahead). Searchable From/To station pickers (names only) reload instantly; refresh button and Updated time. Choose a region in the settings. Needs your own free Rail Data Marketplace key for Live Arrival and Departure Boards (Disruptions needs its own key). Station lists: github.com/noplacelike127001/uk-rail-stations (DfT NaPTAN, OGL v3).",
   "sources": {
     "default": {
       "name": "RDM Live Arrival and Departure Boards (your API key)",
@@ -13,7 +13,7 @@
     },
     "stations": {
       "name": "UK station lists (public, no key)",
-      "baseUrl": "https://raw.githubusercontent.com/ellanaj/uk-rail-stations/main",
+      "baseUrl": "https://raw.githubusercontent.com/noplacelike127001/uk-rail-stations/main",
       "auth": "none"
     },
     "disruptions": {
@@ -32,7 +32,7 @@
       "trigger": "load",
       "cacheSeconds": 3600,
       "headers": {
-        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/noplacelike127001/uk-rail-stations)"
       }
     },
     "stations": {
@@ -41,7 +41,7 @@
       "trigger": "load",
       "cacheSeconds": 3600,
       "headers": {
-        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/noplacelike127001/uk-rail-stations)"
       }
     },
     "board": {
@@ -61,7 +61,7 @@
         }
       },
       "headers": {
-        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/noplacelike127001/uk-rail-stations)"
       }
     },
     "disruptions": {
@@ -75,7 +75,7 @@
         }
       },
       "headers": {
-        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/noplacelike127001/uk-rail-stations)"
       }
     },
     "arrivals": {
@@ -92,7 +92,7 @@
         "filterType": "from"
       },
       "headers": {
-        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/noplacelike127001/uk-rail-stations)"
       }
     },
     "boardLater": {
@@ -111,7 +111,7 @@
         "timeWindow": 120
       },
       "headers": {
-        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/noplacelike127001/uk-rail-stations)"
       }
     }
   },
