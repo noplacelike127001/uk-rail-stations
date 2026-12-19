@@ -1,149 +1,177 @@
 {
- "$schema": "homarr-custom-widget-v2",
- "name": "UK Rail Departures",
- "description": "Live National Rail departures, plus an optional Disruptions tab, with searchable From/To station pickers (names only) that reload instantly. Choose a region in the settings. Needs your own free Rail Data Marketplace key for the Live Departure Board. Station lists: github.com/ellanaj/uk-rail-stations (DfT NaPTAN, OGL v3).",
- "sources": {
-  "default": {
-   "name": "RDM Live Departure Board (your API key)",
-   "baseUrl": "https://api1.raildata.org.uk/1010-live-departure-board-dep1_2/LDBWS/api/20220120",
-   "auth": {
-    "type": "apiKeyHeader",
-    "name": "x-apikey"
-   }
-  },
-  "stations": {
-   "name": "UK station lists (public, no key)",
-   "baseUrl": "https://raw.githubusercontent.com/ellanaj/uk-rail-stations/main",
-   "auth": "none"
-  },
-  "disruptions": {
-   "name": "RDM Disruptions API (your API key, only if the Disruptions tab is on)",
-   "baseUrl": "https://api1.raildata.org.uk/1010-disruptions-experience-api-12_1",
-   "auth": {
-    "type": "apiKeyHeader",
-    "name": "x-apikey"
-   }
-  }
- },
- "requests": {
-  "regions": {
-   "source": "stations",
-   "path": "/data/regions.json",
-   "trigger": "load",
-   "cacheSeconds": 3600,
-   "headers": {
-    "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
-   }
-  },
-  "stations": {
-   "source": "stations",
-   "path": "/data/stations/{option:region}.json",
-   "trigger": "load",
-   "cacheSeconds": 3600,
-   "headers": {
-    "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
-   }
-  },
-  "board": {
-   "path": "/GetDepBoardWithDetails/{param:from}",
-   "trigger": "manual",
-   "cacheSeconds": 0,
-   "query": {
-    "numRows": {
-     "$option": "rows"
+  "$schema": "homarr-custom-widget-v2",
+  "name": "UK Rail Departures",
+  "description": "Live National Rail departures, plus an optional Disruptions tab, with searchable From/To station pickers (names only) that reload instantly. Choose a region in the settings. Needs your own free Rail Data Marketplace key for the Live Departure Board. Station lists: github.com/ellanaj/uk-rail-stations (DfT NaPTAN, OGL v3).",
+  "sources": {
+    "default": {
+      "name": "RDM Live Departure Board (your API key)",
+      "baseUrl": "https://api1.raildata.org.uk/1010-live-departure-board-dep1_2/LDBWS/api/20220120",
+      "auth": {
+        "type": "apiKeyHeader",
+        "name": "x-apikey"
+      }
     },
-    "filterCrs": {
-     "$param": "to"
+    "stations": {
+      "name": "UK station lists (public, no key)",
+      "baseUrl": "https://raw.githubusercontent.com/ellanaj/uk-rail-stations/main",
+      "auth": "none"
     },
-    "filterType": "to"
-   },
-   "headers": {
-    "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
-   }
-  },
-  "disruptions": {
-   "source": "disruptions",
-   "path": "/stations/disruptions",
-   "trigger": "manual",
-   "cacheSeconds": 60,
-   "query": {
-    "crsCode": {
-     "$param": "crs"
+    "disruptions": {
+      "name": "RDM Disruptions API (your API key, only if the Disruptions tab is on)",
+      "baseUrl": "https://api1.raildata.org.uk/1010-disruptions-experience-api-12_1",
+      "auth": {
+        "type": "apiKeyHeader",
+        "name": "x-apikey"
+      }
     }
-   },
-   "headers": {
-    "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
-   }
-  }
- },
- "options": {
-  "region": {
-   "label": "Region",
-   "description": "Required. Which stations the pickers offer. 'All of Great Britain' works but the list is larger and slower to load.",
-   "control": "select",
-   "default": "london",
-   "choicesFrom": {
-    "request": "regions",
-    "valuePath": "value",
-    "labelPath": "label"
-   }
   },
-  "station": {
-   "label": "Default From station",
-   "description": "Shown when the widget loads. List follows the Region above.",
-   "control": "select",
-   "default": "TWI",
-   "choicesFrom": {
-    "request": "stations",
-    "valuePath": "value",
-    "labelPath": "label"
-   }
+  "requests": {
+    "regions": {
+      "source": "stations",
+      "path": "/data/regions.json",
+      "trigger": "load",
+      "cacheSeconds": 3600,
+      "headers": {
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+      }
+    },
+    "stations": {
+      "source": "stations",
+      "path": "/data/stations/{option:region}.json",
+      "trigger": "load",
+      "cacheSeconds": 3600,
+      "headers": {
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+      }
+    },
+    "board": {
+      "path": "/GetDepBoardWithDetails/{param:from}",
+      "trigger": "manual",
+      "cacheSeconds": 0,
+      "query": {
+        "numRows": {
+          "$option": "rows"
+        },
+        "filterCrs": {
+          "$param": "to"
+        },
+        "filterType": "to",
+        "timeOffset": {
+          "$option": "walkMinutes"
+        }
+      },
+      "headers": {
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+      }
+    },
+    "disruptions": {
+      "source": "disruptions",
+      "path": "/stations/disruptions",
+      "trigger": "manual",
+      "cacheSeconds": 60,
+      "query": {
+        "crsCode": {
+          "$param": "crs"
+        }
+      },
+      "headers": {
+        "User-Agent": "uk-rail-departures-homarr-widget (+https://github.com/ellanaj/uk-rail-stations)"
+      }
+    }
   },
-  "toStation": {
-   "label": "Default To station (optional)",
-   "description": "Only show trains calling here. Leave empty for all trains.",
-   "control": "select",
-   "default": "",
-   "choicesFrom": {
-    "request": "stations",
-    "valuePath": "value",
-    "labelPath": "label"
-   }
+  "options": {
+    "region": {
+      "label": "Region",
+      "description": "Required. Which stations the pickers offer. 'All of Great Britain' works but the list is larger and slower to load.",
+      "control": "select",
+      "default": "london",
+      "choicesFrom": {
+        "request": "regions",
+        "valuePath": "value",
+        "labelPath": "label"
+      }
+    },
+    "station": {
+      "label": "Default From station",
+      "description": "Shown when the widget loads. List follows the Region above.",
+      "control": "select",
+      "default": "TWI",
+      "choicesFrom": {
+        "request": "stations",
+        "valuePath": "value",
+        "labelPath": "label"
+      }
+    },
+    "toStation": {
+      "label": "Default To station (optional)",
+      "description": "Only show trains calling here. Leave empty for all trains.",
+      "control": "select",
+      "default": "",
+      "choicesFrom": {
+        "request": "stations",
+        "valuePath": "value",
+        "labelPath": "label"
+      }
+    },
+    "rows": {
+      "label": "Number of trains",
+      "control": "number",
+      "default": 15,
+      "min": 1,
+      "max": 30,
+      "step": 1
+    },
+    "walkMinutes": {
+      "label": "Walk time to the station (minutes)",
+      "description": "Hides trains you can no longer catch and shows when to leave. 0 = off.",
+      "control": "number",
+      "default": 0,
+      "min": 0,
+      "max": 60,
+      "step": 1
+    },
+    "showPickers": {
+      "label": "Show From/To station pickers",
+      "control": "switch",
+      "default": true
+    },
+    "showDisruptions": {
+      "label": "Show Disruptions tab",
+      "description": "Adds a Departures / Disruptions switch. Needs the NationalRail Disruptions API on the Rail Data Marketplace (paste your key in the Disruptions source).",
+      "control": "switch",
+      "default": false
+    },
+    "showStationMessages": {
+      "label": "Show station messages in the Disruptions tab",
+      "control": "switch",
+      "default": true
+    },
+    "showAlerts": {
+      "label": "Show station alert messages",
+      "control": "switch",
+      "default": true
+    },
+    "showReasons": {
+      "label": "Show delay and cancellation reasons",
+      "control": "switch",
+      "default": true
+    },
+    "showLeaveIn": {
+      "label": "Show \"Leave in X min\"",
+      "control": "switch",
+      "default": true
+    },
+    "showCoaches": {
+      "label": "Show number of coaches",
+      "control": "switch",
+      "default": true
+    },
+    "showCallingPoints": {
+      "label": "Collapse calling points into a 'Next stop' strip (tap to show)",
+      "description": "Off shows every stop in full.",
+      "control": "switch",
+      "default": true
+    }
   },
-  "rows": {
-   "label": "Number of trains",
-   "control": "number",
-   "default": 15,
-   "min": 1,
-   "max": 30,
-   "step": 1
-  },
-  "showPickers": {
-   "label": "Show From/To station pickers",
-   "control": "switch",
-   "default": true
-  },
-  "showDisruptions": {
-   "label": "Show Disruptions tab",
-   "description": "Adds a Departures / Disruptions switch. Needs the NationalRail Disruptions API on the Rail Data Marketplace (paste your key in the Disruptions source).",
-   "control": "switch",
-   "default": false
-  },
-  "showStationMessages": {
-   "label": "Show station messages in the Disruptions tab",
-   "control": "switch",
-   "default": true
-  },
-  "showAlerts": {
-   "label": "Show station alert messages",
-   "control": "switch",
-   "default": true
-  },
-  "showReasons": {
-   "label": "Show delay and cancellation reasons",
-   "control": "switch",
-   "default": true
-  }
- },
- "template": "<Stack gap=\"xs\" p=\"xs\" h=\"100%\">\n  {options.showPickers ? (\n    <Group gap=\"xs\" grow wrap=\"nowrap\" align=\"flex-end\">\n      <Select bind=\"from\" label=\"From\" defaultValue={options.station || null} resetKey={String(options.region) + \"|\" + String(options.station)} data={data.stations ?? []} searchable allowDeselect={false} limit={50} maxDropdownHeight={280} nothingFoundMessage=\"No station found\" placeholder={status.stations?.loading ? \"Loading stations…\" : \"Search station\"} />\n      <Select bind=\"to\" label=\"To (optional)\" defaultValue={options.toStation || null} resetKey={String(options.region) + \"|\" + String(options.toStation)} data={data.stations ?? []} searchable clearable limit={50} maxDropdownHeight={280} nothingFoundMessage=\"No station found\" placeholder=\"Any destination\" />\n    </Group>\n  ) : null}\n  {options.showPickers && status.stations?.ok === false ? <Text size=\"xs\" c=\"red\">Station list could not be loaded. Check the Region setting.</Text> : null}\n  {options.showDisruptions ? (\n    <SegmentedControl bind=\"view\" defaultValue=\"departures\" fullWidth size=\"xs\" data={[{ value: \"departures\", label: \"Departures\" }, { value: \"disruptions\", label: \"Disruptions\" }]} />\n  ) : null}\n  {options.showDisruptions && inputs.view === \"disruptions\" ? (\n    (options.showPickers ? inputs.from : options.station) ? (\n      <SubFetch requestId=\"disruptions\" trigger=\"auto\" refreshInterval={120} loadingLabel=\"Loading disruptions…\" params={{ crs: String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase() }}>\n        {(result) => (\n          <ScrollArea h=\"100%\" type=\"auto\">\n            <Stack gap={6}>\n              {(result ?? []).flatMap((st) => st?.disruptions ?? st?.stationDisruptions ?? []).filter((d) => !d?.isCleared).length === 0 ? (\n                <Text size=\"sm\" c=\"dimmed\">No current disruptions for this station</Text>\n              ) : (\n                (result ?? []).flatMap((st) => st?.disruptions ?? st?.stationDisruptions ?? []).filter((d) => !d?.isCleared).map((d, i) => (\n                  <Alert key={String(d?.id ?? i)} color={d?.isServiceDisruption ? \"red\" : \"yellow\"} p=\"xs\">\n                    <Stack gap={2}>\n                      <Group gap={6} wrap=\"nowrap\">\n                        {d?.severity ? <Badge size=\"xs\" color={d?.isServiceDisruption ? \"red\" : \"yellow\"} variant=\"filled\">{String(d.severity)}</Badge> : null}\n                        {d?.category ? <Text size=\"xs\" fw={700} lineClamp={1}>{String(d.category)}</Text> : null}\n                      </Group>\n                      <Text size=\"xs\">{String(d?.description ?? \"\").replace(/<[^<>]{0,200}>/g, \"\")}</Text>\n                      <Text size=\"xs\" c=\"dimmed\">{(d?.startDateTime ? \"From \" + String(d.startDateTime).replace(\"T\", \" \").slice(0, 16) : \"\") + (d?.expiryDateTime ? \" · until \" + String(d.expiryDateTime).replace(\"T\", \" \").slice(0, 16) : \"\")}</Text>\n                      {(d?.affectedOperators ?? []).length > 0 ? <Text size=\"xs\" c=\"dimmed\" lineClamp={1}>{(d.affectedOperators ?? []).map((o) => o?.tocName ?? o?.tocCode ?? \"\").join(\", \")}</Text> : null}\n                    </Stack>\n                  </Alert>\n                ))\n              )}\n              {options.showStationMessages ? (\n                (result ?? []).map((st) => String(st?.stationAlerts ?? \"\").replace(/<[^<>]{0,200}>/g, \" \").replace(/&nbsp;/g, \" \").replace(/&amp;/g, \"&\").replace(/\\s+/g, \" \").trim()).filter((a) => a !== \"\").map((a, i) => (\n                  <Alert key={\"sa\" + i} color=\"blue\" p=\"xs\">\n                    <Text size=\"xs\">{a}</Text>\n                  </Alert>\n                ))\n              ) : null}\n              <Text size=\"xs\" c=\"dimmed\">Powered by National Rail Enquiries</Text>\n            </Stack>\n          </ScrollArea>\n        )}\n      </SubFetch>\n    ) : (\n      <Text size=\"sm\" c=\"dimmed\">Pick a From station to see disruptions.</Text>\n    )\n  ) : (options.showPickers ? inputs.from : options.station) ? (\n    <SubFetch requestId=\"board\" trigger=\"auto\" refreshInterval={60} loadingLabel=\"Loading departures…\" params={{ from: String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase(), to: String((options.showPickers ? inputs.to : options.toStation) ?? \"\").toUpperCase() }}>\n      {(result) => (\n        <ScrollArea h=\"100%\" type=\"auto\">\n          <Stack gap={6}>\n            <Text fw={700} size=\"sm\">{(result?.locationName ?? \"\") + (result?.filterLocationName ? \" → \" + result.filterLocationName : \"\")}</Text>\n            {(options.showAlerts ? (result?.nrccMessages ?? []) : []).map((m, i) => (\n              <Alert key={\"msg\" + i} color=\"yellow\" p=\"xs\">\n                <Text size=\"xs\">{String(m?.Value ?? m?.value ?? \"\").replace(/<[^<>]{0,200}>/g, \"\")}</Text>\n              </Alert>\n            ))}\n            {(result?.trainServices ?? []).length === 0 ? (\n              <Text size=\"sm\" c=\"dimmed\">No departures in the next 2 hours</Text>\n            ) : (\n              (result?.trainServices ?? []).map((s) => (\n                <Group key={s.serviceID ?? s.std} justify=\"space-between\" wrap=\"nowrap\" gap=\"xs\">\n                  <Group gap=\"xs\" wrap=\"nowrap\">\n                    <Text fw={700} size=\"sm\" w={44}>{s.std ?? \"—\"}</Text>\n                    <Stack gap={0}>\n                      <Text size=\"sm\" lineClamp={1}>{(s.destination ?? []).map((d) => d.locationName).join(\" & \") || \"—\"}</Text>\n                      <Text size=\"xs\" c=\"dimmed\" lineClamp={1}>{\"Plat \" + (s.platform ?? \"–\") + \" · \" + (s.operator ?? \"\")}</Text>\n                      {options.showReasons && s.isCancelled && s.cancelReason ? <Text size=\"xs\" c=\"red\" lineClamp={2}>{s.cancelReason}</Text> : null}\n                      {options.showReasons && !s.isCancelled && s.delayReason ? <Text size=\"xs\" c=\"orange\" lineClamp={2}>{s.delayReason}</Text> : null}\n                    </Stack>\n                  </Group>\n                  {s.isCancelled ? (\n                    <Badge color=\"red\" variant=\"filled\">Cancelled</Badge>\n                  ) : s.etd === \"On time\" ? (\n                    <Badge color=\"green\" variant=\"light\">On time</Badge>\n                  ) : s.etd === \"Delayed\" ? (\n                    <Badge color=\"orange\" variant=\"filled\">Delayed</Badge>\n                  ) : (\n                    <Badge color=\"orange\" variant=\"light\">{\"Exp \" + (s.etd ?? \"?\")}</Badge>\n                  )}\n                </Group>\n              ))\n            )}\n            <Text size=\"xs\" c=\"dimmed\">Powered by National Rail Enquiries · Stations: DfT NaPTAN (OGL)</Text>\n          </Stack>\n        </ScrollArea>\n      )}\n    </SubFetch>\n  ) : (\n    <Text size=\"sm\" c=\"dimmed\">Pick a From station to see departures.</Text>\n  )}\n</Stack>\n"
+  "template": "<Stack gap=\"xs\" p=\"xs\" h=\"100%\">\n  {options.showPickers ? (\n    <Group gap=\"xs\" grow wrap=\"nowrap\" align=\"flex-end\">\n      <Select bind=\"from\" label=\"From\" defaultValue={options.station || null} resetKey={String(options.region) + \"|\" + String(options.station)} data={data.stations ?? []} searchable allowDeselect={false} limit={50} maxDropdownHeight={280} nothingFoundMessage=\"No station found\" placeholder={status.stations?.loading ? \"Loading stations…\" : \"Search station\"} />\n      <Select bind=\"to\" label=\"To (optional)\" defaultValue={options.toStation || null} resetKey={String(options.region) + \"|\" + String(options.toStation)} data={data.stations ?? []} searchable clearable limit={50} maxDropdownHeight={280} nothingFoundMessage=\"No station found\" placeholder=\"Any destination\" />\n    </Group>\n  ) : null}\n  {options.showPickers && status.stations?.ok === false ? <Text size=\"xs\" c=\"red\">Station list could not be loaded. Check the Region setting.</Text> : null}\n  {options.showDisruptions ? <SegmentedControl bind=\"view\" defaultValue=\"departures\" fullWidth size=\"xs\" data={[{ value: \"departures\", label: \"Departures\" }, { value: \"disruptions\", label: \"Disruptions\" }]} /> : null}\n  {options.showDisruptions && inputs.view !== \"disruptions\" && (options.showPickers ? inputs.from : options.station) ? (\n    <SubFetch requestId=\"disruptions\" trigger=\"auto\" refreshInterval={120} loadingLabel=\"Checking disruptions…\" errorMessage=\"Disruptions unavailable right now\" params={{ crs: String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase() }}>\n      {(dr) => [(dr ?? []).flatMap((st) => st?.disruptions ?? st?.stationDisruptions ?? [])].map((all) => all.filter((d) => !d?.isCleared && (d?.id || !all.some((x) => x?.id && x?.description === d?.description)))).map((dl) => (dl.length > 0\n        ? <Text key=\"dm\" size=\"xs\" c=\"orange\" fw={700} px={6} py={2} bd=\"1px solid var(--mantine-color-orange-light-color)\" bdrs=\"sm\">{`⚠ ${dl.length} ${dl.length === 1 ? \"disruption\" : \"disruptions\"} at ${((data.stations ?? []).find((o) => o?.value === String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase())?.label ?? String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase())} · see the Disruptions tab`}</Text>\n        : <Text key=\"dm\" size=\"xs\" c=\"dimmed\">{`No current disruptions at ${((data.stations ?? []).find((o) => o?.value === String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase())?.label ?? String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase())}`}</Text>))}\n    </SubFetch>\n  ) : null}\n  {options.showDisruptions && inputs.view === \"disruptions\" && (options.showPickers ? inputs.from : options.station) ? (\n    <SubFetch requestId=\"disruptions\" trigger=\"auto\" refreshInterval={120} loadingLabel=\"Loading disruptions…\" params={{ crs: String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase() }}>\n      {(dr) => [(dr ?? []).flatMap((st) => st?.disruptions ?? st?.stationDisruptions ?? [])].map((all) => all.filter((d) => !d?.isCleared && (d?.id || !all.some((x) => x?.id && x?.description === d?.description)))).map((dl) => (\n          <ScrollArea h=\"100%\" type=\"auto\">\n            <Stack gap={6}>\n              {dl.length === 0 ? <Text size=\"sm\" c=\"dimmed\">No current disruptions for this station</Text> : dl.map((d, i) => (\n                <Alert key={String(d?.id ?? i)} color={d?.isServiceDisruption ? \"red\" : \"yellow\"} p=\"xs\">\n                  <Stack gap={2}>\n                    <Group gap={6} wrap=\"nowrap\">\n                      {d?.category ? <Badge size=\"xs\" color={d?.isServiceDisruption ? \"red\" : String(d.category) === \"Accessibility\" ? \"blue\" : \"yellow\"} variant=\"light\">{String(d.category)}</Badge> : null}\n                      {d?.severity ? <Badge size=\"xs\" color=\"gray\" variant=\"outline\">{String(d.severity)}</Badge> : null}\n                      {d?.expiryDateTime ? <Text size=\"xs\" c=\"dimmed\">{\"until \" + (String(d.expiryDateTime).slice(8, 10) + \"/\" + String(d.expiryDateTime).slice(5, 7) + \" \" + String(d.expiryDateTime).slice(11, 16))}</Text> : null}\n                    </Group>\n                    <Text size=\"xs\">{String(d?.description ?? d?.summary ?? \"\").replace(/<[^<>]{0,200}>/g, \"\")}</Text>\n                    {d?.startDateTime ? <Text size=\"xs\" c=\"dimmed\">{\"from \" + (String(d.startDateTime).slice(8, 10) + \"/\" + String(d.startDateTime).slice(5, 7) + \" \" + String(d.startDateTime).slice(11, 16))}</Text> : null}\n                    {(d?.affectedOperators ?? []).length > 0 ? <Text size=\"xs\" c=\"dimmed\" lineClamp={1}>{(d.affectedOperators ?? []).map((o) => o?.tocName ?? o?.tocCode ?? \"\").join(\", \")}</Text> : null}\n                  </Stack>\n                </Alert>\n              ))}\n              {options.showStationMessages ? (dr ?? []).map((st) => String(st?.stationAlerts ?? \"\").replace(/<[^<>]{0,200}>/g, \" \").replace(/&nbsp;/g, \" \").replace(/&amp;/g, \"&\").replace(/\\s+/g, \" \").trim()).filter((a) => a !== \"\").map((a, i) => (<Alert key={\"sa\" + i} color=\"blue\" p=\"xs\"><Text size=\"xs\">{a}</Text></Alert>)) : null}\n              <Text size=\"xs\" c=\"dimmed\">Powered by National Rail Enquiries</Text>\n            </Stack>\n          </ScrollArea>\n      ))}\n    </SubFetch>\n  ) : null}\n  {!(options.showDisruptions && inputs.view === \"disruptions\") && (options.showPickers ? inputs.from : options.station) ? (\n    <SubFetch requestId=\"board\" trigger=\"auto\" refreshInterval={60} loadingLabel=\"Loading departures…\" params={{ from: String((options.showPickers ? inputs.from : options.station) ?? \"\").toUpperCase(), to: String((options.showPickers ? inputs.to : options.toStation) ?? \"\").toUpperCase() }}>\n      {(result) => (\n        <ScrollArea h=\"100%\" type=\"auto\">\n          <Text fw={700} size=\"sm\">{`${result.locationName ?? \"\"}${result.filterLocationName ? \" → \" + result.filterLocationName : \"\"}`}</Text>\n          {result.filtercrs ? [(result.trainServices ?? []).map((s) => ({ s: s, f: (s.subsequentCallingPoints?.[0]?.callingPoint ?? []).find((c) => c.crs === result.filtercrs) })).map((x) => ({ s: x.s, f: x.f, fa: x.f ? (x.f.et.length === 5 ? x.f.et : x.f.st) : \"\", d: x.s.etd.length === 5 ? x.s.etd : x.s.std, t: Date.toLocaleTimeString(Date.now(), \"en-GB\", \"Europe/London\") })).map((x) => ({ s: x.s, f: x.f, dly: ((parseInt(x.d) * 60 + parseInt(x.d.slice(3))) - (parseInt(x.s.std) * 60 + parseInt(x.s.std.slice(3))) + 1440) % 1440, lv: ((parseInt(x.d) * 60 + parseInt(x.d.slice(3))) - (parseInt(x.t) * 60 + parseInt(x.t.slice(3))) - (options.walkMinutes ?? 0) + 1440) % 1440, jt: x.f ? ((parseInt(x.fa) * 60 + parseInt(x.fa.slice(3))) - (parseInt(x.d) * 60 + parseInt(x.d.slice(3))) + 1440) % 1440 : -1 })).filter((x) => !x.s.isCancelled && x.jt >= 0).reduce((a, x) => (x.jt < a.jt ? x : a), { s: null, jt: 9999 })].map((b) => (b.s ? <Text size=\"xs\" c=\"teal\" fw={700}>{`Fastest to ${result.filterLocationName}: ${b.s.std} · ${b.jt} min`}</Text> : null)) : null}\n          {(options.showAlerts ? (result.nrccMessages ?? []) : []).map((m, i) => (<Text key={\"msg\" + i} size=\"xs\" c=\"yellow\">{String(m.Value ?? m.value ?? \"\").replace(/<[^<>]{0,200}>/g, \"\")}</Text>))}\n          {(result.trainServices ?? []).length === 0 ? <Text size=\"sm\" c=\"dimmed\">No departures in the next 2 hours</Text> : null}\n          {(result.trainServices ?? []).map((s) => ({ s: s, f: (s.subsequentCallingPoints?.[0]?.callingPoint ?? []).find((c) => c.crs === result.filtercrs) })).map((x) => ({ s: x.s, f: x.f, fa: x.f ? (x.f.et.length === 5 ? x.f.et : x.f.st) : \"\", d: x.s.etd.length === 5 ? x.s.etd : x.s.std, t: Date.toLocaleTimeString(Date.now(), \"en-GB\", \"Europe/London\") })).map((x) => ({ s: x.s, f: x.f, dly: ((parseInt(x.d) * 60 + parseInt(x.d.slice(3))) - (parseInt(x.s.std) * 60 + parseInt(x.s.std.slice(3))) + 1440) % 1440, lv: ((parseInt(x.d) * 60 + parseInt(x.d.slice(3))) - (parseInt(x.t) * 60 + parseInt(x.t.slice(3))) - (options.walkMinutes ?? 0) + 1440) % 1440, jt: x.f ? ((parseInt(x.fa) * 60 + parseInt(x.fa.slice(3))) - (parseInt(x.d) * 60 + parseInt(x.d.slice(3))) + 1440) % 1440 : -1 })).map((x) => (\n            <Stack key={x.s.serviceID ?? x.s.std} gap={2} mt={6}>\n              <Group justify=\"space-between\" wrap=\"nowrap\" gap=\"xs\">\n                <Text fw={700} size=\"sm\" lineClamp={1}>{`${x.s.std}  ${(x.s.destination ?? []).map((d) => d.locationName).join(\" & \")}`}</Text>\n                <Badge variant=\"filled\" color={x.s.isCancelled ? \"red\" : x.s.etd === \"On time\" ? \"green\" : x.s.etd === \"Delayed\" ? \"orange\" : x.s.etd.length !== 5 ? \"gray\" : x.dly >= 15 ? \"red\" : \"orange\"}>{x.s.isCancelled ? \"Cancelled\" : x.s.etd.length === 5 ? `+${x.dly} min` : x.s.etd}</Badge>\n              </Group>\n              <Text size=\"xs\" c=\"dimmed\" lineClamp={1}>{`Plat ${x.s.platform ?? \"–\"} · ${x.s.operator ?? \"\"}${options.showCoaches && x.s.length ? \" · \" + x.s.length + \" coaches\" : \"\"}`}</Text>\n              {x.jt >= 0 && !x.s.isCancelled ? <Text size=\"xs\">{`Arr ${x.f.et.length === 5 ? x.f.et : x.f.st} · ${x.jt} min`}</Text> : null}\n              {options.showLeaveIn && !x.s.isCancelled && x.lv <= 720 ? <Text size=\"xs\" c={x.lv <= 2 ? \"red\" : \"blue\"}>{x.lv <= 0 ? \"Leave now\" : `Leave in ${x.lv} min`}</Text> : null}\n              {options.showReasons && (x.s.cancelReason || x.s.delayReason) ? <Text size=\"xs\" c={x.s.isCancelled ? \"red\" : \"orange\"} lineClamp={2}>{x.s.isCancelled ? x.s.cancelReason : x.s.delayReason}</Text> : null}\n              \n              {(x.s.subsequentCallingPoints?.[0]?.callingPoint ?? []).length === 0 ? null : options.showCallingPoints ? <Spoiler maxHeight={0} showLabel={<Text size=\"xs\" c=\"blue\" px={6} py={2} bg=\"var(--mantine-color-default-hover)\" bd=\"1px solid var(--mantine-color-default-border)\" bdrs=\"sm\">{`Next: ${(x.s.subsequentCallingPoints?.[0]?.callingPoint ?? [])[0].locationName} ${(x.s.subsequentCallingPoints?.[0]?.callingPoint ?? [])[0].st} · ${(x.s.subsequentCallingPoints?.[0]?.callingPoint ?? []).length} stops ▸`}</Text>} hideLabel={<Text size=\"xs\" c=\"blue\">Hide stops ▴</Text>}><Text size=\"xs\" c=\"dimmed\" px={6} py={4} bd=\"1px solid var(--mantine-color-default-border)\" bdrs=\"sm\" style={{ whiteSpace: \"pre-line\" }}>{(x.s.subsequentCallingPoints?.[0]?.callingPoint ?? []).map((c) => `${c.st}  ${c.locationName}${c.isCancelled ? \" (cancelled)\" : c.et.length === 5 && c.et !== c.st ? \" (exp \" + c.et + \")\" : \"\"}`).join(\"\\n\")}</Text></Spoiler> : <Text size=\"xs\" c=\"dimmed\" px={6} py={4} bd=\"1px solid var(--mantine-color-default-border)\" bdrs=\"sm\" style={{ whiteSpace: \"pre-line\" }}>{(x.s.subsequentCallingPoints?.[0]?.callingPoint ?? []).map((c) => `${c.st}  ${c.locationName}${c.isCancelled ? \" (cancelled)\" : c.et.length === 5 && c.et !== c.st ? \" (exp \" + c.et + \")\" : \"\"}`).join(\"\\n\")}</Text>}\n            </Stack>\n          ))}\n          <Text size=\"xs\" c=\"dimmed\" mt={6}>Powered by National Rail Enquiries · Stations: DfT NaPTAN (OGL)</Text>\n        </ScrollArea>\n      )}\n    </SubFetch>\n  ) : null}\n  {(options.showPickers ? inputs.from : options.station) ? null : <Text size=\"sm\" c=\"dimmed\">Pick a From station to see departures.</Text>}\n</Stack>"
 }
