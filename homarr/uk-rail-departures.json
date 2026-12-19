@@ -1,7 +1,7 @@
 {
   "$schema": "homarr-custom-widget-v2",
   "name": "UK Rail Departures",
-  "description": "Live National Rail departures, plus an optional Disruptions tab, with searchable From/To station pickers (names only) that reload instantly. Choose a region in the settings. Needs your own free Rail Data Marketplace key for the Live Departure Board. Station lists: github.com/ellanaj/uk-rail-stations (DfT NaPTAN, OGL v3).",
+  "description": "Live National Rail departures, with optional Arrivals and Disruptions tabs and later trains (2 to 4 hours ahead). Searchable From/To station pickers (names only) reload instantly; refresh button and Updated time. Choose a region in the settings. Needs your own free Rail Data Marketplace key for Live Arrival and Departure Boards (Disruptions needs its own key). Station lists: github.com/ellanaj/uk-rail-stations (DfT NaPTAN, OGL v3).",
   "sources": {
     "default": {
       "name": "RDM Live Arrival and Departure Boards (your API key)",
