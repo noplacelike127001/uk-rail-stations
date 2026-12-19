@@ -131,7 +131,7 @@
       "label": "Default From station",
       "description": "Shown when the widget loads. List follows the Region above.",
       "control": "select",
-      "default": "TWI",
+      "default": "WAT",
       "choicesFrom": {
         "request": "stations",
         "valuePath": "value",
